@@ -1,0 +1,280 @@
+A|b|Japon çizgi filmi ve animasyonu|Anime
+A|b|Katsuhiro Otomo'nun Neo-Tokyo'da geçen 1988 yapımı kült anime filmi|Akira
+A|b|Hachiko'nun da ait olduğu, adını kuzey Japonya'daki bir bölgeden alan köpek ırkı|Akita/Akita İnu/Akita Inu
+A|b|Japonca "teşekkürler" anlamına gelen kelime|Arigato/Arigatou/Arigatō
+A|b|Tokyo merkezli, "Super Dry" ürünüyle ünlü Japon bira markası|Asahi
+A|b|Morihei Ueshiba'nın kurduğu, rakibin gücünü kullanan Japon savunma sanatı|Aikido
+A|b|İnsanlığın dev duvarlar ardında devlere karşı hayatta kalmaya çalıştığı anime|Attack on Titan/Shingeki no Kyojin
+A|b|Şinto inancında güneş tanrıçası; imparator ailesinin atası sayılır|Amaterasu
+A|b|Hokkaido'nun yerli halkı|Ainu/Aynu
+A|b|Elektronik mağazaları, anime ve otaku kültürüyle ünlü Tokyo semti|Akihabara
+B|b|Saksıda minyatür ağaç yetiştirme sanatı|Bonsai
+B|b|Bölmeli kutuda taşınan Japon öğle yemeği|Bento
+B|b|"Savaşçının yolu" anlamına gelen samuray onur kuralları|Bushido/Buşido
+B|b|Nara'daki Todai-ji tapınağında bulunan dev bronz heykel kimi tasvir eder|Buda/Buddha/Daibutsu
+B|b|Tamagotchi'yi üreten ünlü Japon oyuncak şirketi|Bandai
+B|b|"On bin yıl" anlamına gelen, coşkuyla bağırılan Japon naraşı|Banzai
+B|b|Shiga vilayetindeki Japonya'nın en büyük gölü|Biwa/Biwa Gölü
+B|b|Osaka'da gelişen geleneksel Japon kukla tiyatrosu|Bunraku
+B|b|Animelerde sık duyulan, "aptal" anlamına gelen Japonca kelime|Baka
+B|b|Ichigo Kurosaki'nin ölüm tanrısı gücü kazandığı ünlü anime ve manga|Bleach
+C|i|Sahibini yıllarca istasyonda bekleyen sadık Akita köpeği|Hachiko/Haçiko/Hachikō
+C|b|Anime ve oyun karakterlerinin kostümüyle giyinme hobisi; adı Japonya'da türetildi|Cosplay/Kosupure
+C|b|EOS serisiyle tanınan Japon fotoğraf makinesi ve yazıcı markası|Canon
+C|b|G-Shock saatleri ve hesap makineleriyle ünlü Japon elektronik markası|Casio
+C|b|Street Fighter ve Mega Man oyunlarını yaratan Osaka merkezli şirket|Capcom
+C|b|Uzayda ödül avcısı Spike Spiegel'i anlatan caz müzikli anime|Cowboy Bebop
+C|b|Karakterleri iri kafalı, küçük ve sevimli gösteren çizim tarzı|Chibi/Çibi
+C|b|Nissin'in kurucusu Momofuku Ando'nun 1971'de çıkardığı bardakta hazır erişte|Cup Noodles/Cup Noodle
+C|b|"Ruhların Kaçışı" filminin ruhlar dünyasına düşen kahraman kızı|Chihiro/Çihiro
+C|b|Küçülen lise dedektifinin vakaları çözdüğü anime: Dedektif ...|Conan/Konan
+Ç|b|"Sado" seremonisiyle hazırlanan içecek|Çay/Yeşil çay/Matcha
+Ç|b|Japonların yemek yerken kullandığı "hashi"nin Türkçe adı|Çubuk/Yemek çubuğu
+Ç|b|İkebana sanatında ne düzenlenir|Çiçek/Çiçekler
+Ç|b|Japonya'nın kanji yazı karakterlerini aldığı komşu ülke|Çin
+Ç|b|Miso ezmesiyle yapılan ve çoğu Japon öğününe eşlik eden yemek türü|Çorba/Miso çorbası
+Ç|b|"Manga" kelimesinin Türkçe karşılığı|Çizgi roman
+Ç|b|Sashimi denen Japon yemeğinin temel malzemesi|Çiğ balık/Balık
+Ç|b|Japonya'da 5 Mayıs'ta kutlanan ve sazan bayrakları asılan gün|Çocuk Bayramı/Çocuk Günü/Kodomo no Hi
+Ç|b|Geleneksel katana yapımında kullanılan tamahagane nedir|Çelik
+Ç|b|Yılbaşı gecesi Budist tapınaklarında 108 kez çalınan şey|Çan
+D|b|Cebinden her şeyi çıkaran mavi robot kedi|Doraemon
+D|b|Dilek tutulunca bir gözü boyanan yuvarlak Japon bebeği|Daruma
+D|b|Goku'nun yedi sihirli küreyi aradığı efsane anime serisi|Dragon Ball
+D|b|İçine adı yazılan kişiyi öldüren defteri konu alan anime|Death Note
+D|b|Feodal Japonya'da şoguna bağlı toprak sahibi derebeyi|Daimyo/Daimyō/Daimyou
+D|b|Şişe dizilerek sunulan Japon pirinç unu topları|Dango
+D|b|Japon dövüş sanatlarının çalışıldığı salon|Dojo/Dojō/Doco
+D|b|Kombu yosunu ve palamut talaşından yapılan Japon temel et suyu|Dashi
+D|b|Tanjiro Kamado'nun iblislerle savaştığı anime: Kimetsu no Yaiba'nın İngilizce adı|Demon Slayer
+D|b|"İnsanlığımı Yitirirken" romanının yazarı Japon edebiyatçı Osamu ...|Dazai/Osamu Dazai
+E|b|Tokyo'nun eski adı|Edo
+E|b|Japonya'da tren istasyonlarında satılan yemek kutusu|Ekiben
+E|b|Mesajlarda kullanılan, adı Japonca "resim karakter" anlamına gelen simgeler|Emoji
+E|b|Tempurada sık kullanılan karidesin Japonca adı|Ebi
+E|b|Kabuğuyla haşlanıp tuzlanarak sunulan genç soya fasulyesi|Edamame
+E|b|Shinji Ikari'nin dev robota bindiği "Neon Genesis" animesi|Evangelion/Neon Genesis Evangelion
+E|b|İnce uzun beyaz saplı Japon mantarı|Enoki
+E|b|Hokkaido adasının eski adı|Ezo/Ezochi
+E|b|Duygusal baladlarıyla bilinen nostaljik Japon popüler müzik türü|Enka
+E|b|FromSoftware'in Hidetaka Miyazaki yönetiminde yaptığı 2022 açık dünya oyunu|Elden Ring
+F|b|Japonya'nın en yüksek dağı ve simgesi|Fuji/Fuji Dağı/Fujiyama
+F|b|Yere serilip katlanarak kaldırılan Japon yer yatağı|Futon
+F|b|2011 tsunamisiyle nükleer santrali hasar gören Japon vilayeti|Fukuşima/Fukushima
+F|b|Yanlış hazırlanırsa öldürücü olan zehirli Japon balon balığı|Fugu
+F|b|Eşya sarıp taşımaya yarayan geleneksel Japon kumaş bohçası|Furoshiki
+F|b|Square Enix'in uzun soluklu rol yapma oyunu serisi|Final Fantasy
+F|b|Kyuşu adasının en kalabalık şehri|Fukuoka
+F|b|Nintendo'nun ilk ev konsolunun Japonya'daki adı|Famicom/Family Computer
+F|b|Fotoğraf filmi ve Instax kameralarıyla bilinen Japon markası|Fujifilm/Fuji
+F|b|Kyoto'da binlerce turuncu torii kapısıyla ünlü tapınak|Fushimi Inari/Fushimi İnari
+G|b|Japon filmlerinin radyoaktif dev canavarı|Godzilla/Gojira
+G|b|Dans, müzik ve sohbetle misafir ağırlayan geleneksel Japon sanatçı kadın|Geyşa/Geisha
+G|b|Lüks mağazalarıyla ünlü Tokyo alışveriş semti|Ginza
+G|b|Siyah ve beyaz taşlarla ızgarada oynanan strateji oyununun Japonca adı|Go/Igo
+G|b|Tavada kızartılan yarım ay şeklinde Japon hamur böreği|Gyoza/Gyōza
+G|b|Hayao Miyazaki'nin kurucuları arasında olduğu animasyon stüdyosu|Ghibli/Studio Ghibli/Stüdyo Ghibli
+G|b|Dev insansı savaş robotlarını anlatan "Mobile Suit" anime serisi|Gundam
+G|b|Dragon Ball'un Saiyan ırkından kahramanı|Goku/Son Goku
+G|b|Tahtadan yapılan geleneksel Japon takunyası|Geta
+G|b|Japonca "yabancı" ya da "dışarıdan gelen" anlamında kullanılan kelime|Gaijin
+H|b|1945'te atom bombası atılan ilk şehir|Hiroşima/Hiroshima
+H|b|5-7-5 heceli üç dizeden oluşan kısa Japon şiiri|Haiku/Hayku
+H|b|Samurayların karnını yararak yaptığı ritüel intihar|Harakiri/Seppuku
+H|b|Japonya'nın en kuzeydeki büyük adası|Hokkaido
+H|b|Tokyo'nun da bulunduğu Japonya'nın en büyük adası|Honşu/Honshu
+H|b|Civic ve Accord modelleriyle tanınan Japon otomobil ve motosiklet markası|Honda
+H|b|"Komşum Totoro" ve "Ruhların Kaçışı"nın yönetmeni|Hayao Miyazaki/Miyazaki
+H|b|Baharda kiraz çiçeklerini seyretme geleneği|Hanami
+H|b|"Kanagawa'nın Büyük Dalgası" baskısının sanatçısı|Hokusai/Katsuşika Hokusai
+H|b|Japonların yuvarlak hatlı hece alfabesi (katakananın kardeşi)|Hiragana
+I|b|Kahramanın başka bir dünyaya düştüğü anime türü|Isekai
+I|b|Yakitori, tavuk parçalarının şişte nasıl pişirilmesiyle yapılır|Izgara/Izgarada
+I|i|Samurayların taşıdığı katana nedir|Kılıç/Samuray kılıcı
+I|i|Fugu ne tür bir canlıdır|Balık/Balon balığı
+I|i|Japon bayrağındaki dairenin rengi|Kırmızı
+I|i|Japonların sıcak su kaynağında yıkandığı "onsen" nedir|Kaplıca
+I|i|Kinkaku-ji ve Kiyomizu-dera ne tür yapılardır|Tapınak/Budist tapınağı
+I|i|Origamide ve şoji kapılarda kullanılan "washi" nedir|Kağıt/Japon kağıdı
+I|i|Japonların en önemli bayramı sayılan "Oshogatsu" hangi gündür|Yılbaşı/Yeni yıl
+I|i|Ninjaların fırlattığı "shuriken" silahının Türkçe adı|Ninja yıldızı/Shuriken
+İ|b|Japonya'nın tahttaki hükümdarının unvanı|İmparator/Tenno
+İ|b|Japon çiçek düzenleme sanatı|İkebana/Ikebana
+İ|b|Tilkileri haberci sayılan Şinto pirinç ve bereket tanrısı|İnari/Inari
+İ|b|Japonların yemeğe başlamadan önce söylediği teşekkür sözü|İtadakimasu/Itadakimasu
+İ|b|Kokichi Mikimoto'nun 1893'te ilk kez kültür yoluyla ürettiği değerli taş|İnci
+İ|b|Japon tarzı içki ve meze sunan meyhane|İzakaya/Izakaya
+İ|b|Amaterasu'ya adanmış, Japonya'nın en kutsal Şinto tapınağının bulunduğu şehir|İse/Ise
+İ|b|1945'te ABD askerlerinin bayrak dikme fotoğrafıyla ünlü Japon adası|İwo Jima/Iwo Jima/İvo Cima/Iwo To
+İ|b|Yarı iblis yarı insan köpek kahramanın anime serisi|İnuyasha/Inuyasha
+İ|b|"Yaşama sebebi" anlamına gelen Japon yaşam felsefesi kavramı|İkigai/Ikigai
+J|b|"Esnek yol" anlamına gelen Japon dövüş sporu|Judo/Cudo
+J|b|Samurayların silahsız yakın dövüş sanatı; Brezilya versiyonu da ünlüdür|Jujutsu/Jiu-jitsu/Jujitsu
+J|b|Japon popüler müziğinin kısa adı|J-pop/Jpop
+J|b|Şinto tapınağının Japonca genel adı|Jinja
+J|b|Japonya'nın ip desenli çanak çömlekleriyle bilinen tarih öncesi dönemi|Jomon/Jōmon
+J|b|Joestar ailesinin kuşaklar boyu maceralarını anlatan "Bizarre Adventure" serisi|JoJo/JoJo no Kimyou na Bouken
+J|b|Çocukların ve yolcuların koruyucusu, kırmızı önlüklü Budist taş heykeller|Jizo/Jizō
+J|b|VHS video formatını geliştiren Japon elektronik şirketi|JVC/Victor
+J|b|Japonya'nın profesyonel futbol ligi|J-League/J League/J1 League/J Lig
+J|b|Japonya'nın ulusal uzay ajansı|JAXA
+K|b|Japonların geleneksel uzun giysisi|Kimono
+K|b|"Boş el" anlamına gelen, Okinawa kökenli dövüş sanatı|Karate
+K|b|Samurayların kavisli, tek ağızlı uzun kılıcı|Katana
+K|b|Abartılı makyajlı erkek oyuncularla oynanan Japon tiyatrosu|Kabuki
+K|b|Bin yılı aşkın süre başkentlik yapmış tapınaklar şehri|Kyoto/Kyōto/Kiyoto
+K|b|Japonca "boş orkestra" anlamına gelen eşlik müziğiyle şarkı söyleme eğlencesi|Karaoke
+K|b|Japon yazısında kullanılan Çin kökenli karakterler|Kanji
+K|b|"İlahi rüzgar" anlamına gelen intihar pilotlarının adı|Kamikaze
+K|b|Mermer desenli bifteği ve 1995 depremiyle bilinen liman şehri|Kobe
+K|b|"Yedi Samuray" ve "Raşomon" filmlerinin yönetmeni Akira ...|Kurosawa/Akira Kurosawa
+L|i|Sanrio'nun ağzı olmayan, fiyonklu beyaz kedisi|Hello Kitty
+L|b|Toyota'nın lüks otomobil markası|Lexus
+L|b|Ünlü hırsızın torunu kurnaz soyguncunun anime kahramanı: ... III|Lupin/Lupin III
+L|b|Nintendo'nun Zelda serisinde yeşil giysili kahraman|Link
+L|b|One Piece'in lastik vücutlu korsan kahramanı Monkey D. ...|Luffy
+L|b|Death Note'u bulan dahi lise öğrencisi|Light Yagami/Light/Yagami Light
+L|i|Şinto inancında İnari'nin habercisi sayılan "kitsune" hangi hayvandır|Tilki
+L|i|Himeji, Osaka ve Matsumoto'daki tarihi yapılar ne tür binalardır|Kale/Şato
+L|i|Japonya'nın uluslararası tepki çeken avcılığıyla bilinen deniz memelisi|Balina
+L|i|Tokyo'nun 1964 ve 2021'de ev sahipliği yaptığı spor organizasyonu|Olimpiyat/Olimpiyat Oyunları/Olimpiyatlar
+M|b|Japon çizgi romanı|Manga
+M|b|Nintendo'nun kırmızı şapkalı, bıyıklı tesisatçısı|Mario/Süper Mario
+M|b|Fermente soya fasulyesinden yapılan Japon ezmesi|Miso
+M|b|Dövülmüş yapışkan pirinçten yapılan Japon tatlısı|Mochi/Moçi
+M|b|Logosu üç elmastan oluşan Japon sanayi devi|Mitsubishi/Mitsubişi
+M|b|MX-5 Miata ve rotary motorlarıyla bilinen Hiroşima merkezli otomobil markası|Mazda
+M|b|1868'de imparatorluk yönetimini yeniden kuran restorasyon|Meiji/Meiji Restorasyonu
+M|b|"İmkansızın Şarkısı" ve "Sahilde Kafka" romanlarının yazarı Haruki ...|Murakami/Haruki Murakami
+M|b|"Beş Çember Kitabı"nı yazan efsanevi kılıç ustası Miyamoto ...|Musaşi/Musashi/Miyamoto Musashi
+M|b|1970'te seppuku yaparak ölen ünlü Japon yazar Yukio ...|Mishima/Yukio Mishima/Mişima
+N|b|Siyah giysili, gizlilikle bilinen Japon casus savaşçı|Ninja
+N|b|Mario ve Switch'in yaratıcısı Kyoto merkezli oyun şirketi|Nintendo
+N|b|1945'te atom bombası atılan ikinci şehir|Nagasaki
+N|b|Hokage olmayı hayal eden turuncu giysili ninjanın animesi|Naruto
+N|b|Serbest dolaşan geyikleriyle ünlü, Japonya'nın ilk kalıcı başkenti|Nara
+N|b|GT-R ve Qashqai modelleriyle bilinen Japon otomobil markası|Nissan
+N|b|Fotoğraf makineleri ve optik ürünleriyle ünlü Tokyo merkezli marka|Nikon
+N|b|Suşi sarmak için kullanılan kurutulmuş deniz yosunu yaprağı|Nori
+N|b|Japonların kendi ülkelerine verdiği ad|Nippon/Nihon
+N|b|Maskeli oyuncularla sahnelenen, 14. yüzyıldan kalma ağır tempolu Japon tiyatrosu|Noh/No/Nō
+O|b|Kâğıt katlama sanatı|Origami
+O|b|Japonya'nın Tokyo'dan sonraki büyük ticaret ve yemek şehri, Kansai'nin merkezi|Osaka/Ōsaka
+O|b|Ryukyu Krallığı'nın toprağı, Japonya'nın en güneydeki vilayeti|Okinawa
+O|b|Japon sıcak su kaynağı ve kaplıca hamamı|Onsen
+O|b|Japon folklorunda boynuzlu, sopalı iblis|Oni
+O|b|Kimononun beline bağlanan geniş kuşak|Obi
+O|b|Suşi restoranında menüyü tamamen şefe bırakma usulü|Omakase
+O|b|Hasır şapkalı korsanların hazine arayışını anlatan anime ve manga|One Piece
+O|b|"Tokyo Hikayesi" filminin yönetmeni Yasujiro ...|Ozu/Yasujiro Ozu
+O|b|Japonya'yı birleştirme sürecini başlatan 16. yüzyıl savaş beyi|Oda Nobunaga/Nobunaga
+Ö|i|Japonya'nın ana ada sayısı (Honşu, Hokkaido, Kyuşu, Şikoku)|Dört/4
+Ö|b|Japonca "sensei" kelimesinin Türkçe karşılığı|Öğretmen/Hoca/Usta
+Ö|b|Japonca "gomen nasai" ifadesinin Türkçe karşılığı|Özür dilerim/Özür
+Ö|b|Bento kutusu genellikle hangi öğün için hazırlanır|Öğle yemeği/Öğlen yemeği
+Ö|i|Biwa, Japonya'nın en büyük ... (doğal su kütlesi)|Göl
+Ö|i|Akashi Kaikyo, dünyanın en uzun açıklıklı asma ... biridir|Köprü
+Ö|i|Efsanevi Japon kılıç ustası Zatoichi'nin bedensel engeli|Körlük/Kör/Görme engeli
+Ö|i|Akita İnu ve Şiba İnu hangi hayvanın cinsleridir|Köpek
+Ö|i|Akira Kurosawa ve Yasujiro Ozu'nun ortak mesleği|Yönetmen/Film yönetmeni
+Ö|i|Meiji, Taisho, Showa ve Heisei Japon tarihinde neyin adlarıdır|Dönem/İmparatorluk dönemi/Çağ
+P|b|Pikachu'nun dahil olduğu dünyaca ünlü oyun ve anime serisi|Pokemon/Pokémon
+P|b|Namco'nun hayaletlerden kaçarak nokta yiyen sarı arcade kahramanı|Pac-Man/Pacman
+P|b|Eski adı Matsushita olan Osaka merkezli elektronik markası|Panasonic
+P|b|Sony'nin 1994'te çıkardığı oyun konsolu|PlayStation/Playstation
+P|b|Japon salonlarında oynanan dikey çelik bilyeli kumar makinesi|Pachinko/Paçinko
+P|b|Sake hangi tahıldan yapılır|Pirinç
+P|b|Narenciye ve soya sosuyla yapılan ekşimsi Japon sosu|Ponzu
+P|b|Japonya'nın 7 Aralık 1941'de saldırdığı Hawaii'deki ABD üssü|Pearl Harbor
+P|b|1853'te "kara gemiler"le gelip Japonya'yı dışa açılmaya zorlayan ABD komodoru|Perry/Matthew Perry
+P|b|Budist tapınaklarında görülen çok katlı kule|Pagoda
+R|b|Japon erişte çorbası|Ramen
+R|b|Tatamili odaları ve kaplıcasıyla geleneksel Japon hanı|Ryokan
+R|b|Efendisini kaybetmiş başıboş samuray|Ronin/Rōnin
+R|b|19. yüzyılda Japonya'da yaygınlaşan, insanın çektiği iki tekerlekli araba|Rikşa/Jinrikisha
+R|b|Capcom'un zombi temalı korku oyunu serisi (Japonya'da Biohazard)|Resident Evil/Biohazard
+R|b|Street Fighter'ın beyaz giysili, "Hadouken" atan karate ustası|Ryu
+R|b|Bir olayın farklı tanıklarca anlatıldığı 1950 yapımı Kurosawa filmi|Raşomon/Rashomon
+R|b|Hayao Miyazaki'ye Oscar kazandıran 2001 filminin Türkçe adı|Ruhların Kaçışı/Spirited Away
+R|b|Okinawa'da 1879'a dek varlığını sürdüren krallığın adı|Ryukyu/Ryūkyū
+R|b|"Son İmparator" film müziğiyle Oscar kazanan Japon besteci|Ryuichi Sakamoto/Sakamoto
+S|b|Feodal Japonya'nın kılıçlı savaşçı sınıfı|Samuray/Samurai
+S|b|Sirkeli pirinç ve çiğ balıkla yapılan en ünlü Japon yemeği|Suşi/Sushi
+S|b|Pirinçten mayalanan geleneksel Japon alkollü içkisi|Sake
+S|b|Dev cüsseli güreşçilerin daire şeklindeki ringde yaptığı Japon ulusal sporu|Sumo
+S|b|Japonya'nın simgesi kiraz çiçeği|Sakura
+S|b|Walkman ve PlayStation'ın üreticisi Japon elektronik devi|Sony
+S|b|Sonic the Hedgehog'un yaratıcısı oyun şirketi|Sega
+S|b|1964'te hizmete giren Japon hızlı treni|Shinkansen/Şinkansen
+S|b|Kar festivali ve birasıyla ünlü Hokkaido'nun başkenti|Sapporo
+S|b|Pirinçsiz, ince dilimlenmiş çiğ balık yemeği|Sashimi/Saşimi
+Ş|b|Feodal Japonya'da ülkeyi yöneten askeri lider|Şogun/Shogun
+Ş|b|"Tanrıların yolu" anlamına gelen yerli Japon dini|Şinto/Shinto/Şintoizm
+Ş|b|Japonya'nın dört ana adasından en küçüğü|Şikoku/Shikoku
+Ş|b|Tilkiye benzeyen, internet memleriyle ünlü küçük Japon köpek ırkı|Şiba İnu/Shiba Inu/Şiba
+Ş|b|Üç telli, uzun saplı geleneksel Japon çalgısı|Şamisen/Shamisen
+Ş|b|İnce et dilimlerinin kaynar suda çalkalanarak pişirildiği Japon güveci|Şabu şabu/Shabu shabu/Shabu-shabu
+Ş|b|Ninjaların fırlattığı yıldız biçimli silah|Şuriken/Shuriken
+Ş|b|Dünyanın en kalabalık yaya geçidi ve Hachiko heykeliyle ünlü Tokyo semti|Şibuya/Shibuya
+Ş|b|Asya mutfağında çok kullanılan kahverengi şapkalı Japon mantarı|Şiitake/Shiitake
+Ş|b|Dünyanın en yoğun tren istasyonuna sahip Tokyo semti|Şinjuku/Shinjuku
+T|b|Japonya'nın başkenti|Tokyo
+T|b|Corolla ve Prius modelleriyle dünyanın en büyük otomobil üreticilerinden Japon marka|Toyota
+T|b|Hamura bulanıp kızartılan sebze ve deniz ürünleri|Tempura
+T|b|Japonca "liman dalgası" anlamına gelen dev deniz dalgası|Tsunami/Tsunami dalgası
+T|b|Soya sütünün pıhtılaştırılmasıyla yapılan beyaz peynir benzeri gıda|Tofu
+T|b|Ghibli'nin büyük, gri, sevimli orman ruhu|Totoro
+T|b|1996'da çıkan, bakımı yapılan elektronik sanal evcil hayvan|Tamagotchi/Tamagoçi
+T|b|Şinto tapınaklarının girişindeki kırmızı kapı|Torii/Tori
+T|b|1603-1868 arasında Japonya'yı yöneten şogunluk ailesi|Tokugawa
+T|b|Soya sosu ve mirinle yapılan parlak tatlı Japon sosu|Teriyaki
+U|b|Japonca "lezzetli" anlamına gelen beşinci temel tat|Umami
+U|b|Kalın buğday unu Japon eriştesi|Udon
+U|b|Edo döneminin "yüzen dünya resimleri" denen tahta baskı sanatı|Ukiyo-e/Ukiyoe
+U|b|Tuzlanıp kurutulmuş ekşi Japon erik turşusu|Umeboshi
+U|b|Fast Retailing'e ait, basic giyimiyle ünlü Japon giyim markası|Uniqlo
+U|b|Sailor Moon'un kahramanının asıl adı ... Tsukino|Usagi/Usagi Tsukino
+U|b|Pandalarıyla bilinen hayvanat bahçesine ev sahipliği yapan Tokyo parkı|Ueno/Ueno Parkı
+U|b|Japon mutfağında ızgarası yapılan yılan balığı|Unagi
+U|b|1966'dan beri dev canavarlarla savaşan Japon dizi süper kahramanı|Ultraman
+U|b|Suşide kullanılan deniz kestanesinin Japonca adı|Uni
+Ü|i|Japonya için "Doğan …'in Ülkesi" denir|Güneş
+Ü|b|Japon imparatorluk hazineleri kılıç, ayna ve mücevher olmak üzere kaç tanedir|Üç/3
+Ü|b|Japon okullarında "seifuku" denen, kızlarda denizci yakalı olabilen okul giysisi|Üniforma/Okul üniforması
+Ü|b|"Todai" kısaltmasıyla bilinen Tokyo'daki ünlü kurum ne tür bir okuldur|Üniversite
+Ü|i|Kyoto'daki Ginkaku-ji tapınağının adındaki "gin" hangi metaldir|Gümüş
+Ü|i|Sumo ne tür bir spordur|Güreş
+Ü|i|Japonca "ongaku" kelimesinin Türkçe karşılığı|Müzik
+Ü|i|Hokusai'nin en ünlü baskısı: Kanagawa'nın ...|Büyük Dalga/Büyük Dalgası
+Ü|i|Japon "sumi-e" resim sanatında kullanılan temel boya|Mürekkep/Çini mürekkebi
+Ü|i|1890'da Japonya'dan dönerken batan Ertuğrul Fırkateyni'nin ülkesi; Japonlarla dostluğun simgesi|Türkiye/Osmanlı/Osmanlı İmparatorluğu
+V|i|Japonca "kawaii" kelimesinin Türkçe karşılığı|Sevimli/Tatlı
+V|b|Suşiyle sunulan acı yeşil Japon bayırturpu ezmesi (Türkçe okunuşuyla)|Vasabi/Wasabi
+V|b|Fuji Dağı jeolojik olarak ne tür bir dağdır|Volkan/Yanardağ
+V|b|Yamazaki ve Hibiki gibi markalarla Japonya'nın ödüllü damıtılmış içkisi|Viski
+V|i|Japonca "hanabi" (ateş çiçeği) yaz festivallerinde neyi ifade eder|Havai fişek
+V|i|Yakitori şişleri genellikle hangi etten yapılır|Tavuk
+V|i|Japon "taiko" nedir|Davul
+V|i|Japonya'da açık artırmada çok yüksek fiyatlara satılan Yubari ... (meyve)|Kavun
+V|b|Kobe bifteğinin de dahil olduğu, yoğun yağ damarlı Japon sığır eti (Türkçe okunuşuyla)|Vagyu/Wagyu
+V|i|Samuraylar Orta Çağ Avrupa'sındaki hangi zırhlı savaşçı sınıfına benzetilir|Şövalye
+Y|b|Japon para birimi|Yen
+Y|b|Vücut dövmeleriyle bilinen Japon organize suç örgütü üyeleri|Yakuza
+Y|b|Tokyo'nun güneyindeki, Japonya'nın en büyük liman şehirlerinden biri|Yokohama
+Y|b|Logosunda üç diyapazon bulunan Japon müzik aleti ve motosiklet markası|Yamaha
+Y|b|Şişe dizilip ızgarada pişirilen Japon tavuk şişi|Yakitori
+Y|b|Yazın ve festivallerde giyilen ince pamuklu kimono|Yukata
+Y|b|Japon mutfağında kullanılan aromatik, ekşi narenciye meyvesi|Yuzu
+Y|b|John Lennon'ın Japon sanatçı eşi|Yoko Ono/Ono
+Y|b|Kart düellolarını konu alan, Kazuki Takahashi'nin manga ve kart oyunu serisi|Yu-Gi-Oh/Yugioh
+Y|b|Mario'nun sırtına bindiği yeşil dinozor|Yoshi/Yoşi
+Z|b|Meditasyona dayalı Japon Budizmi akımı|Zen
+Z|b|Hasır veya kumaştan yapılan, parmak arası geleneksel Japon sandaleti|Zori/Zōri
+Z|b|Mitsui ve Mitsubishi gibi savaş öncesi dev Japon aile holdinglerine verilen ad|Zaibatsu
+Z|b|Japon sinemasının kör, kılıç ustası gezgin masörü|Zatoichi/Zatoiçi
+Z|b|Nintendo'nun "The Legend of ..." serisinde adı geçen prenses|Zelda
+Z|b|Tatami üzerinde oturmak için kullanılan Japon yer minderi|Zabuton
+Z|b|İkinci Dünya Savaşı'nın ünlü Mitsubishi A6M savaş uçağının lakabı|Zero/Sıfır
+Z|b|Samurayların savaşta giydiği "yoroi" nedir|Zırh/Samuray zırhı
+Z|i|Geyşaların dansında kullandığı katlanır "sensu" nedir|Yelpaze
+Z|i|Sumo güreşçileri ringi arındırmak için havaya ne serper|Tuz

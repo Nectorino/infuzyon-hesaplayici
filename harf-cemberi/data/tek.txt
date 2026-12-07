@@ -1,0 +1,280 @@
+A|b|Bilgisayarın ana devre kartı, İngilizcesi motherboard|Anakart/Ana kart
+A|b|Google'ın geliştirdiği, maskotu yeşil bir robot olan mobil işletim sistemi|Android
+A|b|Steve Wozniak'ın kurucuları arasında yer aldığı, logosu ısırılmış elma olan şirket|Apple
+A|b|Jeff Bezos'un kurduğu, AWS bulut hizmetinin de sahibi olan e-ticaret devi|Amazon
+A|b|Pong oyunuyla tanınan, 1972'de kurulan öncü video oyun şirketi|Atari
+A|b|Ryzen işlemcileri ve Radeon ekran kartlarını üreten ABD'li şirket|AMD
+A|b|Uzay gemisindeki mürettebatın aralarındaki gizli sahtekârı bulmaya çalıştığı çok oyunculu oyun|Among Us
+A|b|Altair ve Ezio gibi suikastçıların başrolde olduğu Ubisoft oyun serisi|Assassin's Creed/Assassins Creed
+A|b|Sapanla kuşların domuzlara fırlatıldığı Rovio yapımı mobil oyun|Angry Birds
+A|b|Bir problemi çözmek için izlenen adım adım işlem dizisi|Algoritma/Algorithm
+B|b|Kablosuz kulaklıkların kullandığı kısa mesafe bağlantı teknolojisi|Bluetooth/Bluetut
+B|b|Bilgisayardaki en küçük veri birimi, değeri 0 ya da 1 olabilir|Bit
+B|b|8 bitten oluşan veri birimi|Bayt/Byte
+B|b|Verilerin internetteki uzak sunucularda saklanması, İngilizcesi cloud|Bulut/Bulut bilişim/Cloud
+B|b|Bilgisayar açılırken donanımı başlatan anakart yazılımının kısaltması|BIOS
+B|b|EA ve DICE'ın büyük ölçekli savaş temalı FPS serisi|Battlefield
+B|b|Mario'nun baş düşmanı, kaplumbağa görünümlü kötü kral|Bowser
+B|b|World of Warcraft ve Diablo serilerinin yapımcısı ABD'li oyun şirketi|Blizzard/Blizzard Entertainment
+B|b|Microsoft'un arama motoru|Bing
+B|b|Satoshi Nakamoto takma adlı kişinin yarattığı ilk kripto para|Bitcoin/BTC
+C|b|Google'ın web tarayıcısı|Chrome/Krom/Google Chrome
+C|b|Teröristler ile anti-teröristlerin karşı karşıya geldiği Valve FPS serisi|Counter-Strike/Counter Strike/CS/CS2/CS GO
+C|b|Activision'ın Modern Warfare alt serisiyle bilinen savaş FPS serisi|Call of Duty/COD
+C|b|Aynı renk şekerleri yan yana getirerek patlattığınız King yapımı mobil oyun|Candy Crush/Candy Crush Saga
+C|b|OpenAI'ın 2022 sonunda yayımladığı yapay zekâ sohbet robotu|ChatGPT/Chat GPT
+C|b|Merkezi işlem biriminin İngilizce kısaltması|CPU
+C|b|Street Fighter ve Monster Hunter serilerinin Japon yapımcısı|Capcom
+C|b|İlk PlayStation'ın gayriresmi maskotu sayılan turuncu keseli hayvan karakter|Crash Bandicoot/Crash
+C|b|CD Projekt Red'in Night City'de geçen bilimkurgu rol yapma oyunu|Cyberpunk 2077/Cyberpunk
+C|b|Supercell'in köy kurup klanlarla savaştığı mobil strateji oyunu|Clash of Clans/COC
+Ç|b|Sitelerin tarayıcıda sakladığı küçük veri dosyaları, İngilizcesi cookie|Çerez/Çerezler
+Ç|b|Entegre devrenin halk arasındaki adı, Türkçe karşılığı yonga|Çip/Yonga/Chip/Mikroçip
+Ç|b|İnternete bağlı olma durumu, İngilizcesi online|Çevrimiçi/Online
+Ç|b|İnternete bağlı olmama durumu, İngilizcesi offline|Çevrimdışı/Offline
+Ç|b|Ekrandaki piksel sayısını belirten değer, örneğin 1920x1080|Çözünürlük/Resolution
+Ç|b|İşlemcinin içindeki bağımsız işlem birimlerinin her biri, İngilizcesi core|Çekirdek/Core
+Ç|b|Birden fazla kişinin aynı oyunu birlikte oynadığı mod, İngilizcesi multiplayer|Çok oyunculu/Çoklu oyuncu/Multiplayer
+Ç|b|Klavye, fare ve yazıcı gibi bilgisayara bağlanan aygıtların genel adı|Çevre birimi/Çevre birimleri
+Ç|b|Bir programın aniden kapanması ya da donması, İngilizcesi crash|Çökme/Crash
+Ç|b|Bir dosyayı açmak için fareyle art arda iki kez basma|Çift tıklama/Çift tık/Double click
+D|b|Oyuncuların sesli ve yazılı sohbet ettiği, sunucu tabanlı platform|Discord
+D|b|Blizzard'ın cehennem temalı aksiyon rol yapma oyunu serisi|Diablo
+D|b|Mario'nun ilk kez göründüğü 1981 yapımı arcade oyunundaki dev goril|Donkey Kong
+D|b|Valve'ın beşe beş oynanan MOBA oyunu|Dota 2/Dota
+D|b|Alienware markasının sahibi olan ABD'li bilgisayar üreticisi|Dell
+D|b|Bilgisayarın fiziksel, elle tutulabilen parçalarının genel adı|Donanım/Hardware
+D|b|Lordran, Drangleic ve Lothric diyarlarında geçen, zorluğuyla ünlü FromSoftware serisi|Dark Souls
+D|b|Yeşil baykuş maskotlu dil öğrenme uygulaması|Duolingo
+D|b|Microsoft'un Windows'tan önce yaygın olan komut satırlı işletim sistemi|DOS/MS-DOS
+D|b|Eskiden veri saklamak için kullanılan 3,5 inçlik manyetik depolama ortamı|Disket/Floppy disk
+E|b|Rekabetçi video oyunlarının profesyonel spor olarak oynanması|E-spor/Espor/Esports/E-sports
+E|b|Microsoft Office paketindeki elektronik tablo programı|Excel/Microsoft Excel
+E|b|RJ45 uçlu kablolarla kurulan kablolu yerel ağ standardı|Ethernet
+E|b|Görüntü işlemeyi üstlenen, anakarta takılan kart|Ekran kartı/Grafik kartı
+E|b|The Sims serisinin yayıncısı, kısaltması EA olan şirket|Electronic Arts/EA
+E|b|Fortnite'ın yapımcısı ABD'li oyun şirketi|Epic Games/Epic
+E|b|George R. R. Martin'in katkı verdiği 2022 tarihli FromSoftware oyunu|Elden Ring
+E|b|Adreslerinde @ işareti bulunan dijital mektuplaşma hizmeti|E-posta/Eposta/E-mail/Email
+E|b|Mesajlarda duygu ifade etmek için kullanılan küçük renkli simgeler|Emoji
+E|b|Microsoft'un Internet Explorer'ın yerini alan tarayıcısı|Edge/Microsoft Edge
+F|b|Oyunlarda saniyede gösterilen kare sayısı, kısaltma|FPS
+F|b|2004'te Harvard'da bir yurt odasında kurulan sosyal ağ|Facebook
+F|b|Epic Games'in 100 oyunculu battle royale oyunu|Fortnite
+F|b|Ekrandaki imleci yönlendiren el aygıtı, İngilizcesi mouse|Fare/Mouse
+F|b|Mozilla'nın açık kaynak web tarayıcısı|Firefox/Mozilla Firefox
+F|b|Bilgisayar kasasında parçaları soğutan pervaneli parça|Fan
+F|b|EA'nın 2023'te adı EA Sports FC olarak değişen futbol oyunu serisi|FIFA
+F|b|Square Enix'in Cloud Strife'ın da yer aldığı rol yapma oyunu serisi|Final Fantasy/FF
+F|b|Nükleer savaş sonrası dünyada geçen, Vault Boy maskotlu oyun serisi|Fallout
+F|b|USB girişine takılan küçük taşınabilir depolama aygıtı|Flash bellek/Flash disk/USB bellek
+G|b|Ekran kartının İngilizce kısaltması|GPU
+G|b|Larry Page ve Sergey Brin'in kurduğu arama motoru şirketi|Google
+G|b|Rockstar'ın Los Santos'ta geçen açık dünya suç oyunu serisi|GTA/Grand Theft Auto
+G|b|Nintendo'nun 1989'da çıkardığı, Tetris ile özdeşleşen el konsolu|Game Boy/Gameboy
+G|b|Yunan ve İskandinav mitolojisinde geçen, Santa Monica Studio yapımı Sony oyun serisi|God of War
+G|b|Google'ın ücretsiz e-posta hizmeti|Gmail
+G|b|Microsoft'un 2018'de satın aldığı kod barındırma platformu|GitHub/Github
+G|b|1024 megabayta eşit veri birimi|Gigabayt/Gigabyte/GB
+G|b|The Witcher serisinin Rivyalı ana karakteri|Geralt/Rivyalı Geralt
+G|b|Zelda serisinin baş kötüsü olan Gerudo kralı|Ganon/Ganondorf
+H|b|Sistemlere izinsiz sızan bilgisayar korsanı|Hacker/Hekır
+H|b|Gordon Freeman'ın başrolde olduğu Valve FPS serisi|Half-Life/Half Life
+H|b|Microsoft'un 1997'de satın aldığı ücretsiz web tabanlı e-posta servisi|Hotmail
+H|b|Görüntü ve sesi tek kabloyla aktaran dijital bağlantı standardı|HDMI
+H|b|ABD yaptırımlarına maruz kalan, P ve Mate serisi telefonlarıyla bilinen Çinli şirket|Huawei
+H|b|Web sayfalarının iskeletini oluşturan işaretleme dili, kısaltma|HTML
+H|b|Manyetik plakalarla çalışan klasik depolama birimi, kısaltması HDD|Harddisk/Hard disk/Sabit disk/HDD
+H|b|Harry Potter dünyasındaki büyücülük okulunda geçen 2023 tarihli oyun|Hogwarts Legacy
+H|b|Hanzade Doğan Boyner'in kurduğu Türk e-ticaret sitesi|Hepsiburada
+H|b|Bir garajda kurulan, yazıcılarıyla bilinen, adı iki kurucusunun soyadından gelen şirket|HP/Hewlett-Packard
+I|i|Donanımın karşıtı, bilgisayar programlarının genel adı|Yazılım/Software
+I|b|İşlemci ile soğutucu arasına sürülen iletken madde, diğer adıyla termal macun|Isı macunu/Termal macun
+I|b|Oyunlarda ışığın yansımalarını gerçekçi hesaplayan grafik tekniği, İngilizcesi ray tracing|Işın izleme/Ray tracing
+I|i|Web sayfalarını görüntülemeye yarayan program, İngilizcesi browser|Tarayıcı/Web tarayıcısı/Browser
+I|i|Dokunmatik ekranlı, internete bağlanabilen cep telefonu, İngilizcesi smartphone|Akıllı telefon/Smartphone
+I|i|Belgeleri kâğıda basan çevre birimi, İngilizcesi printer|Yazıcı/Printer
+I|i|Bir işlemi hızlıca yapmaya yarayan tuş kombinasyonu ya da simge, İngilizcesi shortcut|Kısayol/Kısa yol/Shortcut
+I|i|İşlemci veya ekran kartını fabrika değerlerinin üzerinde çalıştırma, İngilizcesi overclock|Hız aşırtma/Overclock
+I|i|Dosya boyutunu küçültme işlemi, ZIP ve RAR biçimleriyle yapılır|Sıkıştırma/Arşivleme
+I|i|Kopyalanan içeriği Ctrl ve V tuşlarıyla yerleştirme işlemi|Yapıştırma/Yapıştır/Paste
+İ|b|CPU'nun Türkçesi|İşlemci
+İ|b|Dünya çapındaki bilgisayar ağlarını birbirine bağlayan küresel ağ|İnternet/Internet
+İ|b|Apple'ın 2007'de tanıttığı akıllı telefon|iPhone/İphone/Ayfon
+İ|b|Apple'ın 2010'da tanıttığı tablet bilgisayar|iPad/İpad
+İ|b|Bir dosyayı internetten cihaza aktarma, İngilizcesi download|İndirme/İndir/Download
+İ|b|Ekranda farenin konumunu gösteren işaret, İngilizcesi cursor|İmleç/Cursor
+İ|b|Windows, macOS ve Linux gibi yazılımların genel adı|İşletim sistemi/OS
+İ|b|Apple'ın iPhone'larda kullandığı mobil işletim sistemi|iOS/İOS
+İ|b|Yalnızca 0 ve 1 rakamlarını kullanan, bilgisayarların temelindeki sayı sistemi|İkili sistem/İkilik sistem/İkili taban/Binary
+İ|b|Sunucuya bağlanıp ondan hizmet alan bilgisayar veya program, İngilizcesi client|İstemci/Client
+J|b|Web sayfalarını etkileşimli yapan popüler programlama dili|JavaScript/Java Script/JS
+J|b|Sun Microsystems'in geliştirdiği, logosu kahve fincanı olan programlama dili|Java
+J|b|Fotoğraflar için yaygın kullanılan kayıplı sıkıştırmalı görüntü biçimi|JPEG/JPG
+J|b|Uçuş simülatörlerinde kullanılan, eğilerek yön veren kumanda çubuğu|Joystick/Coystik
+J|b|Apple'ın 2011'de ölen efsanevi kurucusunun soyadı|Jobs/Steve Jobs
+J|b|Nintendo Switch'in yanlarından çıkarılabilen kontrolcülerin adı|Joy-Con/Joycon/Joy Con
+J|b|iPhone'da Apple'ın yazılım kısıtlamalarını kaldırma işlemi|Jailbreak
+J|b|Web'de veri aktarımında kullanılan, süslü parantezli metin tabanlı veri biçimi|JSON
+J|b|Atlassian'ın proje ve hata takip yazılımı|Jira
+J|b|Kulaklıkların takıldığı 3,5 mm'lik ses girişinin yaygın adı|Jak/Jack/Kulaklık jakı
+K|b|Tuşlarla yazı yazmaya yarayan giriş aygıtı|Klavye
+K|b|Anakart ve diğer bilgisayar parçalarının yerleştirildiği kutu|Kasa/Bilgisayar kasası
+K|b|God of War serisinin Spartalı ana karakteri|Kratos
+K|b|Düşmanlarını yutup güçlerini kopyalayan pembe Nintendo karakteri|Kirby
+K|b|Metal Gear ve Pro Evolution Soccer serilerinin Japon yapımcısı|Konami
+K|b|Konsollarda oyunu kontrol etmeye yarayan el aygıtı, İngilizcesi controller|Kumanda/Kontrolcü/Oyun kolu/Gamepad/Controller
+K|b|Dosyaları düzenli tutmak için kullanılan dizin, İngilizcesi folder|Klasör/Dizin/Folder
+K|b|Amazon'un e-kitap okuyucu cihazı|Kindle
+K|b|Virüs, solucan ve truva atı gibi zararlı programların genel adı, İngilizcesi malware|Kötü amaçlı yazılım/Kötücül yazılım/Zararlı yazılım/Malware
+K|b|1024 bayttan oluşan veri birimi|Kilobayt/Kilobyte/KB
+L|b|Maskotu penguen olan açık kaynak işletim sistemi|Linux
+L|b|Riot Games'in 2009'da çıkardığı, Sihirdar Vadisi haritasıyla bilinen MOBA oyunu|League of Legends/LoL
+L|b|Zelda serisinin yeşil giysili, sivri kulaklı kahramanı|Link
+L|b|Tomb Raider serisinin arkeolog kahramanı|Lara Croft/Lara
+L|b|Mario'nun yeşil şapkalı kardeşi|Luigi
+L|b|IBM'in kişisel bilgisayar bölümünü 2005'te satın alan Çinli şirket|Lenovo
+L|b|Microsoft'un 2016'da satın aldığı profesyonel iş ağı platformu|LinkedIn/Linkedin
+L|b|Dizüstü bilgisayarın İngilizce adı|Laptop/Notebook
+L|b|"Life's Good" sloganlı Güney Koreli elektronik şirketi|LG
+L|b|İsviçre kökenli fare, klavye ve web kamerası üreticisi|Logitech
+M|b|Bloklarla dünya inşa edilen, tüm zamanların en çok satan oyunlarından biri|Minecraft
+M|b|Nintendo'nun bıyıklı, kırmızı şapkalı İtalyan tesisatçı karakteri|Mario/Süper Mario/Super Mario
+M|b|Bill Gates ve Paul Allen'ın kurduğu yazılım devi|Microsoft
+M|b|Bilgisayarın görüntüsünü gösteren çıkış aygıtı|Monitör/Monitor/Ekran
+M|b|"Fatality" bitirme hareketleriyle ünlü dövüş oyunu serisi|Mortal Kombat/MK
+M|b|Halo serisinin yeşil zırhlı süper asker kahramanı|Master Chief/John-117
+M|b|Telefon hattı veya kablo üzerinden internete bağlanmayı sağlayan cihaz|Modem
+M|b|Facebook şirketinin 2021'de aldığı yeni ad|Meta/Meta Platforms
+M|b|Apple'ın 1984'te tanıttığı kişisel bilgisayar serisi|Macintosh/Mac
+M|b|Sega'nın Kuzey Amerika'da Genesis adıyla satılan 16 bitlik konsolu|Mega Drive/Sega Mega Drive/Genesis
+N|b|Mario ve Zelda'nın yapımcısı Japon şirket|Nintendo
+N|b|1997'de DVD kiralama şirketi olarak kurulan dizi ve film yayın platformu|Netflix
+N|b|GeForce ekran kartlarının üreticisi ABD'li şirket|Nvidia/NVIDIA
+N|b|3310 modeliyle efsaneleşen Fin telefon üreticisi|Nokia
+N|b|EA'nın Most Wanted ve Underground oyunlarıyla bilinen yarış serisi|Need for Speed/NFS
+N|b|Uncharted serisinin hazine avcısı kahramanı|Nathan Drake/Nate/Drake
+N|b|Windows'un en basit metin düzenleyicisi|Not Defteri/Notepad
+N|b|Nintendo'nun 1985'te Kuzey Amerika'da çıkardığı 8 bitlik konsolunun kısaltması|NES/Nintendo Entertainment System
+N|b|Oyunlarda acemi oyuncu için kullanılan argo kelime|Noob/Nub/Newbie
+N|b|s1mple'ın uzun yıllar forma giydiği Ukraynalı espor takımı|Natus Vincere/NaVi/Navi
+O|b|ChatGPT'yi geliştiren yapay zekâ şirketi|OpenAI/Open AI
+O|b|Blizzard'ın kahraman tabanlı takım nişancı oyunu|Overwatch
+O|b|Facebook'un 2014'te satın aldığı sanal gerçeklik başlığı markası|Oculus/Oculus Rift
+O|b|Norveç kökenli, kırmızı "O" logolu web tarayıcısı|Opera
+O|b|Microsoft Office paketindeki e-posta ve takvim programı|Outlook/Microsoft Outlook
+O|b|Larry Ellison'ın kurduğu veritabanı yazılımı şirketi|Oracle
+O|b|Her pikselin kendi ışığını ürettiği organik diyot ekran teknolojisi, kısaltma|OLED
+O|b|Oyunların grafik, fizik ve ses altyapısını sağlayan geliştirme yazılımının genel adı|Oyun motoru/Game engine
+O|b|Bir hesaba kullanıcı adı ve şifreyle giriş yapma, İngilizcesi login|Oturum açma/Giriş yapma/Login
+O|b|CD ve DVD okuyup yazan bilgisayar sürücüsü|Optik sürücü/DVD sürücü/CD-ROM
+Ö|b|İşlemcinin sık kullanılan veriyi tuttuğu hızlı bellek, İngilizcesi cache|Önbellek/Ön bellek
+Ö|b|Bir dosyayı açmadan içeriğine göz atma özelliği, İngilizcesi preview|Önizleme/Ön izleme/Preview
+Ö|b|Kaynak kodunu kullanma, değiştirme ve dağıtma hakkı tanıyan, Richard Stallman'ın savunduğu yazılım|Özgür yazılım/Free software
+Ö|b|Bir oyunu daha çıkmadan satın alma, İngilizcesi pre-order|Ön sipariş/Önsipariş/Pre-order
+Ö|b|Eski konsol oyunlarını bilgisayarda çalıştıran yazılım, İngilizcesi emulator|Öykünücü/Emülatör/Emulator
+Ö|b|Telefonun ön kamerasıyla kişinin kendini çekmesi, İngilizcesi selfie|Özçekim/Öz çekim/Selfie
+Ö|b|Sosyal medyada yalnızca alıcının görebildiği ileti, kısaltması DM|Özel mesaj/DM/Direkt mesaj
+Ö|b|Oyunun başında kontrolleri öğreten bölüm, İngilizcesi tutorial|Öğretici/Eğitim bölümü/Tutorial
+Ö|b|Windows çöktüğünde beliren, İngilizce kısaltması BSOD olan hata ekranı|Ölümün mavi ekranı/Mavi ekran/BSOD
+Ö|b|Ekranda hiç ışık vermeyen, sürekli siyah kalan bozuk nokta|Ölü piksel/Dead pixel
+P|b|Sony'nin oyun konsolu|PlayStation/Play Station/PS/PS5
+P|b|Labirentte hayaletlerden kaçarak nokta yiyen sarı karakter|Pac-Man/Pacman/Pakman
+P|b|Ash Ketchum'ın sarı renkli, elektrik tipli sadık yol arkadaşı|Pikachu/Pikaçu
+P|b|Cep canavarı anlamına gelen, yaratıkları yakalayıp eğittiğiniz Nintendo serisi|Pokémon/Pokemon
+P|b|Guido van Rossum'un geliştirdiği, adını bir komedi grubundan alan programlama dili|Python
+P|b|Dijital görüntüyü oluşturan en küçük nokta|Piksel/Pixel
+P|b|Battle royale türünü yaygınlaştıran 2017 tarihli Güney Kore yapımı oyun|PUBG/PlayerUnknown's Battlegrounds
+P|b|Adobe'nin ünlü fotoğraf düzenleme programı|Photoshop/Adobe Photoshop
+P|b|Yapay zekâ GLaDOS'un yer aldığı Valve bulmaca oyunu|Portal
+P|b|Adobe'nin geliştirdiği, her cihazda aynı görünen taşınabilir belge biçimi|PDF
+R|b|Bilgisayarın geçici çalışma belleği, kısaltma|RAM
+R|b|GTA ve Max Payne serilerinin yayıncısı, Take-Two'ya bağlı oyun şirketi|Rockstar Games/Rockstar
+R|b|Street Fighter serisinin beyaz kimonolu ana karakteri|Ryu
+R|b|Arthur Morgan'ın başrolde olduğu vahşi batı oyunu|Red Dead Redemption 2/Red Dead Redemption/RDR2
+R|b|Ev ağındaki cihazlara internet dağıtan cihaz, Türkçesi yönlendirici|Router/Ruter/Yönlendirici
+R|b|League of Legends'ın yapımcısı ABD'li oyun şirketi|Riot Games/Riot
+R|b|Kullanıcıların kendi oyunlarını yaptığı, Türkiye'de 2024'te erişime engellenen platform|Roblox
+R|b|Capcom'un Umbrella şirketi ve zombilerle dolu korku oyunu serisi|Resident Evil/Biohazard
+R|b|Subreddit denen topluluklardan oluşan forum sitesi|Reddit
+R|b|İngiltere'de eğitim amaçlı üretilen kredi kartı boyutundaki bilgisayar|Raspberry Pi
+S|b|HDD'den çok daha hızlı, yarı iletken depolama birimi|SSD
+S|b|Dreamcast ve Mega Drive konsollarının üreticisi Japon şirket|Sega
+S|b|Yüzük toplayan süper hızlı mavi kirpi|Sonic/Sonic the Hedgehog
+S|b|Galaxy telefonlarının üreticisi Güney Koreli şirket|Samsung
+S|b|Valve'ın dijital oyun mağazası ve platformu|Steam
+S|b|The Elder Scrolls serisinin ejderhalarla dolu beşinci oyunu|Skyrim
+S|b|İsveç kökenli müzik dinleme platformu|Spotify
+S|b|Apple cihazlarındaki sesli asistan|Siri
+S|b|Sanal insanların hayatını yönettiğiniz EA simülasyon serisi|Sims/The Sims
+S|b|Ağdaki diğer bilgisayarlara hizmet veren güçlü bilgisayar, İngilizcesi server|Sunucu/Server
+Ş|b|Hesaplara girmek için kullanılan gizli karakter dizisi|Şifre/Parola
+Ş|b|Telefon veya bilgisayarın bataryasını doldurma işlemi|Şarj/Şarj etme
+Ş|b|Verilerin yetkisiz kişilerce okunamaması için kodlanması, İngilizcesi encryption|Şifreleme/Kriptolama/Encryption
+Ş|b|Belge veya sunum için hazır taslak, İngilizcesi template|Şablon/Template
+Ş|b|SimCity ve Cities Skylines'ın ait olduğu oyun türü|Şehir kurma/Şehir inşa/City builder
+Ş|b|Cep telefonunun bağlandığı operatör ağı; telefonda "çekmiyor" denen şey|Şebeke/Sinyal
+Ş|b|Diablo kelimesinin Türkçe anlamı|Şeytan
+Ş|b|Hollow Knight oyununun adındaki "knight" kelimesinin Türkçesi|Şövalye
+Ş|b|Nişancı oyunlarında silaha takılan mermi haznesi, İngilizcesi magazine|Şarjör
+Ş|b|Candy Crush'ta aynı renkten üçü yan yana getirilip patlatılan nesneler|Şeker/Şekerler
+T|b|Telefondan büyük, dokunmatik ekranlı taşınabilir cihaz|Tablet
+T|b|Sovyet programcı Aleksey Pajitnov'un yarattığı düşen bloklar oyunu|Tetris
+T|b|Elon Musk'ın satın alıp adını X olarak değiştirdiği sosyal medya platformu|Twitter/X
+T|b|ByteDance'in kısa video paylaşım uygulaması|TikTok/Tiktok
+T|b|Pavel ve Nikolay Durov kardeşlerin kurduğu mesajlaşma uygulaması|Telegram
+T|b|Dizüstü bilgisayarlarda fare yerine kullanılan dokunmatik yüzey|Touchpad/Dokunmatik yüzey/Trackpad
+T|b|Kendini yararlı bir program gibi gösteren zararlı yazılım, İngilizcesi trojan|Truva atı/Trojan
+T|b|Riot Games'i satın alan Çinli teknoloji devi|Tencent
+T|b|Joel ve Ellie'nin hikâyesini anlatan Naughty Dog oyunu|The Last of Us/TLOU
+T|b|Enigma şifresinin kırılmasında rol oynayan, bilgisayar biliminin babası sayılan İngiliz matematikçi|Turing/Alan Turing
+U|b|Bilgisayara harici cihaz takılan yaygın bağlantı standardı|USB
+U|b|Assassin's Creed ve Far Cry serilerinin Fransız yayıncısı|Ubisoft
+U|b|Danimarka kökenli, özellikle mobil oyunlarda popüler oyun motoru|Unity
+U|b|Epic Games'in Fortnite'ta da kullandığı oyun motoru|Unreal Engine/Unreal
+U|b|Telefona veya bilgisayara yüklenen program, İngilizcesi app|Uygulama/App
+U|b|Bell Laboratuvarları'nda geliştirilen, Linux ve macOS'a ilham veren işletim sistemi|Unix
+U|b|Bir web sayfasının adresini ifade eden kısaltma|URL
+U|b|Toby Fox'un geliştirdiği, düşmanları öldürmeden de bitirilebilen bağımsız rol yapma oyunu|Undertale
+U|b|Bilgisayarın düşük güçte bekletildiği mod, İngilizcesi sleep|Uyku modu/Uyku/Sleep
+U|b|Dosya adında noktadan sonra gelen exe veya jpg gibi kısım|Uzantı/Dosya uzantısı/Extension
+Ü|b|Bir siteye hesap açarak katılma durumu|Üyelik/Üye
+Ü|b|Bir yazılımı etkinleştirmek için girilen lisans kodu|Ürün anahtarı/Lisans anahtarı/Product key
+Ü|b|Kameranın karakteri arkasından gösterdiği oyun bakış açısı, İngilizcesi third-person|Üçüncü şahıs/Üçüncü kişi/Third person
+Ü|b|Oyunun bedava olup oyun içi satın alımlarla gelir elde ettiği model, free-to-play|Ücretsiz/Bedava/Free-to-play/F2P
+Ü|b|3D kısaltmasının Türkçe karşılığı|Üç boyutlu/Üç boyut/3D
+Ü|b|Metin ve görsel gibi yeni içerik oluşturan yapay zekâ türü, İngilizcesi generative AI|Üretken yapay zekâ/Üretken yapay zeka/Generative AI
+Ü|b|com, org ve tr gibi alan adı uzantılarının genel adı, kısaltması TLD|Üst düzey alan adı/TLD
+Ü|b|Word belgesinde her sayfanın en üstünde tekrarlanan alan, İngilizcesi header|Üstbilgi/Üst bilgi/Header
+Ü|b|Çalışmayan eski oyun kartuşlarını düzeltmek için yapılan meşhur hareket|Üflemek/Üfleme
+Ü|b|PlayStation kumandasındaki yeşil renkli tuşun şekli|Üçgen
+V|b|Bilgisayara zarar veren kötü amaçlı program|Virüs/Virus
+V|b|Gabe Newell'in kurucuları arasında olduğu, Steam platformunun sahibi şirket|Valve
+V|b|Riot Games'in 2020'de çıkardığı taktiksel nişancı oyunu|Valorant
+V|b|Sanal özel ağın İngilizce kısaltması|VPN
+V|b|Sanal gerçekliğin İngilizce kısaltması|VR
+V|b|Merkezi İngiltere'de olan, Türkiye'de Telsim'i satın alan mobil operatör|Vodafone
+V|b|Gönüllülerce yazılan özgür çevrimiçi ansiklopedi|Vikipedi/Wikipedia
+V|b|Sony'nin PSP'den sonra çıkardığı el konsolu|Vita/PS Vita/PlayStation Vita
+V|b|Verilerin düzenli olarak saklandığı ve sorgulandığı sistem, İngilizcesi database|Veritabanı/Veri tabanı/Database
+V|b|Monitör bağlantısında kullanılan, mavi uçlu eski analog görüntü standardı|VGA
+Y|b|Google'a ait video paylaşım platformu|YouTube/Youtube
+Y|b|Makinelerin insan gibi düşünmesini amaçlayan bilim dalı, İngilizce kısaltması AI|Yapay zekâ/Yapay zeka/AI
+Y|b|Rusya'nın en büyük arama motoru|Yandex
+Y|b|Jerry Yang ve David Filo'nun kurduğu, ünlemli adıyla bilinen internet portalı|Yahoo/Yahoo!
+Y|b|Verilerin kaybolmasına karşı kopyasının saklanması, İngilizcesi backup|Yedekleme/Yedek/Backup
+Y|b|Mario'nun sırtına bindiği yeşil dinozor|Yoshi
+Y|b|Bir programı bilgisayara kurma işlemi, İngilizcesi install|Yükleme/Kurulum/Install
+Y|b|Oyun veya yazılımdaki hataları gideren güncelleme, İngilizcesi patch|Yama/Patch
+Y|b|Twitch'te canlı oyun yayını yapan kişi, İngilizcesi streamer|Yayıncı/Streamer
+Y|b|2015'te Delivery Hero'ya satılan Türk online yemek sipariş platformu|Yemeksepeti/Yemek Sepeti
+Z|b|Pandemide yaygınlaşan görüntülü toplantı uygulaması|Zoom
+Z|b|Hyrule krallığının prensesi; ünlü Nintendo serisi onun adını taşır|Zelda
+Z|b|Yaygın sıkıştırılmış arşiv dosyası biçimi, RAR'ın rakibi|ZIP
+Z|b|Facebook'un kurucusu ve Meta'nın CEO'su|Zuckerberg/Mark Zuckerberg
+Z|b|Resident Evil ve Left 4 Dead oyunlarındaki ana düşman türü|Zombi/Zombie
+Z|b|FarmVille oyununun yapımcısı sosyal oyun şirketi|Zynga
+Z|b|God of War serisinde Kratos'un babası olan Olimpos tanrısı|Zeus
+Z|b|Sunucunun belirli sürede yanıt vermemesi durumu, İngilizcesi timeout|Zaman aşımı/Timeout
+Z|b|Telefon çaldığında duyulan melodi, İngilizcesi ringtone|Zil sesi/Ringtone
+Z|b|StarCraft'taki böcek benzeri yaratık ırkı|Zerg

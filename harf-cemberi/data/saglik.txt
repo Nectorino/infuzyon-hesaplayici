@@ -1,0 +1,280 @@
+A|b|Kalbin sol karıncığından çıkan, vücudun en büyük atardamarı|Aort
+A|b|Kör bağırsağa bağlı solucanımsı uzantının iltihaplanması|Apandisit
+A|b|Göğüs boşluğunda yer alan, kan ile hava arasında gaz alışverişinin yapıldığı organ|Akciğer/Akciğerler
+A|b|Cerrahi girişimlerde ağrı duyusunun ilaçlarla ortadan kaldırılması|Anestezi/Narkoz
+A|b|Bağışıklık sisteminin polen gibi zararsız maddelere aşırı tepki vermesi|Alerji/Allerji
+A|b|Kanda hemoglobin ya da alyuvar miktarının normalin altında olması, kansızlık|Anemi/Kansızlık
+A|b|Etken maddesi asetilsalisilik asit olan, ağrı kesici ve kan sulandırıcı ilaç|Aspirin
+A|b|Bakterileri öldüren ya da üremelerini durduran ilaç grubu|Antibiyotik/Antibiyotikler
+A|b|Baldır kaslarını topuk kemiğine bağlayan, vücudun en kalın tendonu|Aşil tendonu/Aşil
+A|b|Hava yollarının daralmasıyla hırıltı ve nefes darlığı atakları yapan kronik hastalık|Astım
+B|b|Kanı süzerek idrar üreten organ|Böbrek/Böbrekler
+B|b|Kafatası içinde yer alan, düşünme ve hafızanın merkezi olan organ|Beyin
+B|b|Akciğere hava taşıyan ana hava yollarının iltihabı|Bronşit
+B|b|Boğazın iki yanında bulunan lenfoid doku, tonsil|Bademcik/Bademcikler/Tonsil
+B|b|Hemoglobinin yıkımıyla oluşan, yükseldiğinde sarılığa yol açan sarı pigment|Bilirubin
+B|b|Denge ve hareket koordinasyonundan sorumlu, beynin arka alt kısmındaki bölüm|Beyincik/Serebellum
+B|b|Tıkalı koroner damarın ötesine başka bir damarla yeni yol oluşturan kalp ameliyatı|Baypas/Bypass/Koroner baypas
+B|b|Cerrahların kesi yapmak için kullandığı küçük, keskin bıçak|Bisturi/Neşter
+B|b|Tanı amacıyla canlı dokudan parça alınarak incelenmesi|Biyopsi
+B|b|Mideden sonra gelen, ince ve kalın olmak üzere iki bölümden oluşan sindirim kanalı|Bağırsak/Bağırsaklar/Barsak
+C|b|Vücudun en büyük organı|Cilt/Deri
+C|b|Hastalıkları ameliyatla tedavi eden tıp dalı|Cerrahi/Genel cerrahi
+C|b|Mycobacterium leprae'nin yol açtığı, deri ve sinirleri tutan bulaşıcı hastalık|Cüzzam/Cüzam/Lepra
+C|b|2019 sonunda Çin'de ortaya çıkıp pandemiye dönüşen koronavirüs hastalığı|Covid-19/Covid/Kovid-19/Kovid
+C|b|İltihaplı yaralardan gelen koyu, sarımsı akıntı|Cerahat/İrin
+C|b|Kortizolün uzun süre yüksek kalmasıyla ay yüzü ve gövdesel şişmanlık yapan sendrom|Cushing sendromu/Cushing
+C|b|Eski tip termometrelerde kullanılan, oda sıcaklığında sıvı olan zehirli metal|Cıva/Civa
+C|b|Büyüme hormonu eksikliği veya genetik nedenlerle boyun aşırı kısa kalması|Cücelik/Cüce
+C|b|Ağızdan anüse kadar sindirim kanalının her yerini tutabilen kronik iltihabi bağırsak hastalığı|Crohn hastalığı/Crohn
+C|b|Eksikliğinde skorbüt görülen, askorbik asit olarak da bilinen vitamin|C vitamini/Askorbik asit
+Ç|b|Aşıyla dünyadan tamamen yok edilen ilk hastalık|Çiçek/Çiçek hastalığı
+Ç|b|Dişlerin yerleştiği, alt kısmı hareketli yüz kemiği|Çene/Çene kemiği/Mandibula
+Ç|b|Gluten tüketimine karşı bağışıklık tepkisiyle ince bağırsağı bozan hastalık|Çölyak/Çölyak hastalığı
+Ç|b|Doğumdan ergenliğe kadar bireylerin sağlığıyla ilgilenen tıp dalı, pediatri|Çocuk hastalıkları/Çocuk sağlığı ve hastalıkları/Pediatri
+Ç|b|Kıl kökünün iltihaplanmasıyla oluşan irin dolu, ağrılı şişlik|Çıban/Fronkül
+Ç|b|Kalp atışlarının hızlı veya düzensiz olarak hissedilmesi, palpitasyon|Çarpıntı/Palpitasyon
+Ç|b|Bağışıklık ve yara iyileşmesinde rol oynayan, simgesi Zn olan eser element|Çinko
+Ç|b|Diş minesinin bakterilerin ürettiği asitlerle aşınması|Çürük/Diş çürüğü
+Ç|b|Eklemi oluşturan kemiklerin birbirinden ayrılarak yerinden çıkması, luksasyon|Çıkık/Luksasyon
+Ç|b|Apandisin bağlı olduğu, kalın bağırsağın ilk bölümü|Çekum/Kör bağırsak
+D|b|Kan şekerinin sürekli yüksek seyrettiği kronik hastalık|Diyabet/Diabet/Şeker hastalığı
+D|b|Karnın sol üst bölgesinde yer alan, yaşlı alyuvarları parçalayan organ|Dalak
+D|b|Böbrek yetmezliğinde kanın makine veya karın zarı yoluyla temizlenmesi|Diyaliz
+D|b|Deri hastalıklarıyla ilgilenen tıp dalı|Dermatoloji/Cildiye
+D|b|Göğüs ve karın boşluğunu ayıran, kubbe biçimli ana solunum kası|Diyafram
+D|b|Güneş ışığıyla deride sentezlenen, eksikliğinde raşitizm görülen vitamin|D vitamini/Kalsiferol
+D|b|Kalbe elektrik şoku vererek ritmi düzeltmeye yarayan cihaz|Defibrilatör/Şok cihazı
+D|b|Boğazda gri zar oluşturan, karma aşıyla önlenen bakteriyel hastalık, kuşpalazı|Difteri/Kuşpalazı
+D|b|Parkinson hastalığında eksikliği görülen nörotransmitter|Dopamin
+D|b|Diz ekleminin önünde yer alan, vücudun en büyük susam kemiği|Diz kapağı/Dizkapağı/Patella
+E|b|Oksijen taşıyan kırmızı kan hücresi|Eritrosit/Eritrositler/Alyuvar
+E|b|Beyindeki anormal elektriksel boşalmalarla tekrarlayan nöbetler, sara|Epilepsi/Sara
+E|b|Ucunda ışık ve kamera bulunan esnek tüple vücut boşluklarının içinin incelenmesi|Endoskopi
+E|b|Kan akımının kesilmesi sonucu doku ölümü, kalp krizinin tıbbi adında geçen terim|Enfarktüs/Miyokard enfarktüsü/Enfarktus
+E|b|Derinin en dış katmanı|Epidermis/Üst deri
+E|b|Vücuttaki kimyasal tepkimeleri hızlandıran protein yapılı katalizör|Enzim/Enzimler
+E|b|Kalbin elektriksel aktivitesini kaydeden tetkik|EKG/Elektrokardiyografi/Elektrokardiyogram
+E|b|Doğum yaptıran ve gebelik takibi yapan sağlık meslek mensubu|Ebe
+E|b|İki ya da daha fazla kemiğin birleştiği yer|Eklem/Eklemler
+E|b|Kuru, kaşıntılı, kızarık lekelerle seyreden deri iltihabı, atopik dermatit|Egzama/Ekzema/Egzema
+F|b|Vücudun en uzun kemiği|Femur/Uyluk kemiği
+F|b|Ağız ve burun boşluğunun arkasında, solunum ve sindirim yollarının ortak kanalı|Farenks/Farinks/Yutak
+F|b|Hareket kısıtlılıklarının egzersiz, ısı ve elektrik gibi fiziksel yöntemlerle tedavisi|Fizik tedavi/Fizyoterapi
+F|b|Bacakta kaval kemiğinin dış yanında uzanan ince kemik|Fibula/Kamış kemiği
+F|b|Gebelikte nöral tüp defektlerini önlemek için önerilen B9 vitamini|Folik asit/Folat/B9 vitamini
+F|b|Bir organın bulunduğu boşluğun duvarındaki zayıf noktadan dışarı taşması, herni|Fıtık/Herni
+F|b|Toplardamar duvarının iltihaplanması|Flebit
+F|b|Pıhtılaşma sırasında fibrine dönüşen plazma proteini|Fibrinojen
+F|b|Sinir sistemi hasarına bağlı olarak kas gücü ve hareket yeteneğinin kaybı, paralizi|Felç/Paralizi
+F|b|Yenidoğan topuk kanı taramasında bakılan, fenilalanin yıkımını bozan kalıtsal hastalık|Fenilketonüri/PKU
+G|b|Vücudun temel enerji kaynağı olan basit şeker|Glukoz/Glikoz
+G|b|Mide iç yüzeyini döşeyen mukozanın iltihabı|Gastrit
+G|b|Kornea, iris, mercek ve retinadan oluşan duyu organı|Göz/Gözler
+G|b|Ses tellerini barındıran, yutak ile soluk borusu arasındaki organ|Gırtlak/Larinks
+G|b|Göz içi basıncının artarak görme sinirine zarar verdiği hastalık, karasu|Glokom/Karasu
+G|b|Tiroid bezinin büyümesiyle boyunda oluşan şişlik|Guatr/Guatr hastalığı
+G|b|Ürik asit kristallerinin eklemlerde birikmesiyle, sıklıkla ayak başparmağında ağrı yapan hastalık|Gut/Gut hastalığı/Damla hastalığı
+G|b|Mide, bağırsak ve karaciğer hastalıklarıyla ilgilenen iç hastalıkları yan dalı|Gastroenteroloji
+G|b|İnfluenza virüslerinin yol açtığı, ateş ve kas ağrısıyla seyreden solunum yolu enfeksiyonu|Grip/İnfluenza
+G|b|Pankreastan salgılanan, kan şekerini yükselten hormon|Glukagon/Glikagon
+H|b|Alyuvarlarda oksijeni bağlayan demirli protein|Hemoglobin
+H|b|Beynin tabanında bulunan, diğer iç salgı bezlerini yöneten bez|Hipofiz/Hipofiz bezi
+H|b|Karaciğerin iltihaplanması, sıklıkla virüslerle oluşur|Hepatit
+H|b|Yüksek tansiyonun tıbbi adı|Hipertansiyon
+H|b|Alerjik tepkilerde mast hücrelerinden salınan, kaşıntı ve şişliğe yol açan madde|Histamin
+H|b|Omuzdan dirseğe uzanan üst kol kemiği|Humerus/Pazu kemiği
+H|b|Hasta bakımını planlayıp uygulayan sağlık profesyoneli|Hemşire
+H|b|Kan ve kan yapıcı organ hastalıklarıyla ilgilenen bilim dalı|Hematoloji
+H|b|Vücut ısısını, açlık ve susuzluğu düzenleyen ara beyin bölgesi|Hipotalamus
+H|b|Anüs çevresindeki damarların genişleyip şişmesi, basur|Hemoroid/Basur
+I|i|Vücudu mikroplara karşı koruyan sistem|Bağışıklık/Bağışıklık sistemi/İmmün sistem
+I|b|Kanser tedavisinde iyonlaştırıcı radyasyon kullanılması, radyoterapi|Işın tedavisi/Radyoterapi/Işınlama
+I|i|Ateş ve döküntüyle seyreden, KKK aşısıyla önlenen viral çocukluk hastalığı|Kızamık
+I|i|Kemik bütünlüğünün bozulması, fraktür|Kırık/Fraktür
+I|i|Deride kaşıma isteği uyandıran his, prurit|Kaşıntı/Prurit
+I|i|Kanda bilirubin artışıyla deri ve göz akının sararması, ikter|Sarılık/İkter
+I|i|Streptokokların yol açtığı, çilek dili ve zımpara gibi döküntüyle seyreden hastalık|Kızıl
+I|i|Eklem yüzeylerini kaplayan, kulak kepçesi ve burun ucunu oluşturan esnek doku|Kıkırdak
+I|i|Anofel sivrisineğiyle bulaşan, Plasmodium paraziti kaynaklı hastalık|Sıtma/Malarya
+I|i|Bir yıl düzenli korunmasız ilişkiye rağmen gebelik oluşmaması, infertilite|Kısırlık/İnfertilite
+İ|b|Kan şekerini düşüren, tip 1 diyabette eksik olan hormon|İnsülin
+İ|b|Mesanede biriktirilip vücuttan atılan sıvı atık|İdrar/Sidik
+İ|b|Sık ve sulu dışkılama, diyare|İshal/Diyare
+İ|b|Beyin damarının tıkanması veya kanamasıyla ani gelişen nörolojik tablo, stroke|İnme/Stroke/Serebrovasküler olay
+İ|b|Propiyonik asit türevi, ağrı kesici ve ateş düşürücü steroid olmayan iltihap giderici|İbuprofen
+İ|b|Sıvı veya ilacın damar yoluyla belirli hızda, uzun sürede verilmesi|İnfüzyon
+İ|b|Vücuda destek veren, kemiklerin tümünden oluşan çatı|İskelet/İskelet sistemi
+İ|b|Besinlerin emiliminin büyük kısmının gerçekleştiği, onikiparmakla başlayan sindirim organı|İnce bağırsak/İnce barsak
+İ|b|Doku hasarına karşı kızarıklık, şişlik, ısı artışı ve ağrıyla seyreden tepki|İltihap/İnflamasyon/Enflamasyon
+İ|b|Damar içine uygulanan anlamındaki tıbbi terim, kısaltması IV|İntravenöz/IV/Damar içi
+J|b|Kadın hastalıkları bilim dalı|Jinekoloji
+J|b|Erkeklerde meme dokusunun büyümesi|Jinekomasti
+J|b|Genellikle çocuk ve gençlerde başladığı için tip 1 diyabete verilen eski ad|Jüvenil diyabet/Juvenil diyabet
+J|b|Patent süresi dolan orijinal ilacın aynı etken maddeyi içeren eşdeğeri|Jenerik ilaç/Jenerik/Eşdeğer ilaç
+J|b|İnce bağırsağın onikiparmak bağırsağından sonra gelen orta bölümü|Jejunum/Boş bağırsak
+J|b|Baş ve boyundan gelen kanı toplayan, boyundaki büyük toplardamar|Juguler ven/Vena jugularis/Jugular ven
+J|b|Ultrason probu ile deri arasına sürülen kaygan madde|Jel/Ultrason jeli
+J|i|Sağlığı korumak için uyulan temizlik kurallarının bütünü|Hijyen
+J|i|Kalp ve damar hastalıklarıyla ilgilenen tıp dalı|Kardiyoloji
+J|i|Yarayı veya burkulan eklemi sarmak için kullanılan sargı|Bandaj/Sargı
+K|b|Vücudun en büyük iç organı, safra üretir|Karaciğer
+K|b|Göğüs boşluğunda kanı pompalayan, dört odacıklı kas organ|Kalp
+K|b|Beyni çevreleyerek koruyan kemik yapı|Kafatası/Kranium
+K|b|Hücre zarında bulunan, kanda yüksekliği damar sertliğine yol açan yağ benzeri madde|Kolesterol
+K|b|Kanser hücrelerini ilaçlarla yok etmeye yönelik tedavi|Kemoterapi
+K|b|Göz merceğinin saydamlığını yitirmesi, halk arasında perde inmesi|Katarakt/Perde
+K|b|Kemik ve dişlerin ana minerali, simgesi Ca|Kalsiyum
+K|b|Vibrio bakterisinin yol açtığı, pirinç suyu görünümlü ishalle seyreden hastalık|Kolera
+K|b|Böbreküstü bezinin kabuğundan salgılanan stres hormonu|Kortizol
+K|b|Damara, mesaneye veya vücut boşluğuna yerleştirilen ince esnek tüp|Kateter/Sonda
+L|b|Enfeksiyonla savaşan beyaz kan hücresi|Lökosit/Lökositler/Akyuvar
+L|b|Kemik iliğinde anormal akyuvarların kontrolsüz çoğaldığı kan kanseri|Lösemi/Kan kanseri
+L|b|Dokulardan toplanıp özel damarlarla kana dönen renksiz sıvı|Lenf/Lenf sıvısı
+L|b|Gırtlağı görmek ve entübasyon yapmak için kullanılan ışıklı alet|Laringoskop
+L|b|Karın duvarındaki küçük deliklerden kamerayla yapılan kapalı ameliyat|Laparoskopi/Kapalı ameliyat
+L|b|Süt şekerini sindirecek enzimin yetersizliği|Laktoz intoleransı/Laktoz intoleransi
+L|b|Bel bölgesine ait anlamındaki tıbbi terim, bu bölgenin beş omuru için kullanılır|Lomber/Bel omurları
+L|b|Yüzde kelebek biçimli döküntüyle bilinen otoimmün bağ dokusu hastalığı|Lupus/SLE/Sistemik lupus eritematozus
+L|b|Gözyaşı ve tükürükte bulunan, bakteri duvarını parçalayan enzim|Lizozim
+L|b|Bağırsağı boşaltmak amacıyla makattan sıvı verilmesi, enema|Lavman/Enema
+M|b|Genellikle başın bir yanında zonklayan, atak hâlinde gelen baş ağrısı|Migren
+M|b|Yemek borusu ile ince bağırsak arasında, hidroklorik asit salgılayan organ|Mide
+M|b|Dizde uyluk ve kaval kemiği arasında yastık görevi gören hilal biçimli kıkırdak|Menisküs/Menisküs kıkırdağı
+M|b|İdrarın vücuttan atılmadan önce biriktirildiği kese|Mesane/İdrar kesesi/Sidik torbası
+M|b|Güçlü mıknatıs ve radyo dalgalarıyla yapılan, radyasyon içermeyen görüntüleme|MR/MRG/Manyetik rezonans
+M|b|Afyondan elde edilen güçlü opioid ağrı kesici|Morfin
+M|b|Adet kanamalarının kalıcı olarak sona ermesi|Menopoz
+M|b|Pigment hücrelerinden gelişen, en tehlikeli deri kanseri türü|Melanom/Malign melanom
+M|b|Tip 2 diyabette yaygın kullanılan biguanid sınıfı ağızdan ilaç|Metformin
+M|b|Beyin ve omuriliği saran zarların iltihabı|Menenjit
+N|b|Kalp atışlarının atardamarlarda hissedilmesi|Nabız
+N|b|Böbreğin idrar üreten yapısal ve işlevsel birimi|Nefron
+N|b|Böbrek hastalıklarıyla ilgilenen iç hastalıkları yan dalı|Nefroloji
+N|b|Sinir sisteminin temel hücresi|Nöron/Sinir hücresi
+N|b|Beyin, omurilik ve sinir hastalıklarıyla ilgilenen tıp dalı|Nöroloji
+N|b|Burun akıntısı ve hapşırıkla seyreden hafif viral üst solunum yolu enfeksiyonu|Nezle/Soğuk algınlığı
+N|b|Tütünde bulunan, bağımlılık yapan alkaloit|Nikotin
+N|b|Burundan mideye uzanacak şekilde yerleştirilen besleme ve boşaltma tüpü|Nazogastrik sonda/NG sonda/Nazogastrik tüp
+N|b|Canlı dokuda hücrelerin ölümü|Nekroz
+N|b|Eksikliğinde pellagra görülen B3 vitamini|Niasin/Nikotinik asit/B3 vitamini
+O|b|Kemik erimesinin tıbbi adı|Osteoporoz
+O|b|Omurga kanalı içinde uzanan merkezi sinir sistemi bölümü|Omurilik/Medulla spinalis
+O|b|Omurlardan oluşan, vücudun ana eksenini oluşturan kemik dizisi|Omurga/Belkemiği/Omurga sütunu
+O|b|Kas iskelet sistemi hastalıkları ve yaralanmalarıyla ilgilenen cerrahi dal|Ortopedi/Ortopedi ve travmatoloji
+O|b|Orta kulak iltihabının tıbbi adı|Otit/Otitis media/Otitis
+O|b|Göz hastalıkları bilim dalının tıbbi adı|Oftalmoloji/Göz hastalıkları
+O|b|Hemoglobinin akciğerlerden dokulara taşıdığı gaz|Oksijen
+O|b|Kanser hastalıklarıyla ilgilenen tıp dalı|Onkoloji
+O|b|Kulak yolu ve kulak zarını muayene etmeye yarayan ışıklı alet|Otoskop
+O|b|İşitme düzeyini ölçmeye yarayan test|Odyometri/Odyogram
+Ö|b|Dokularda sıvı birikmesiyle oluşan şişlik|Ödem
+Ö|b|Hava yollarını temizlemeye yönelik ani ve kuvvetli soluk verme refleksi|Öksürük
+Ö|b|Yumurtalıklardan salgılanan başlıca kadınlık hormonu|Östrojen/Estrojen
+Ö|b|Yutak ile mide arasında besinleri taşıyan kanalın tıbbi adı|Özofagus/Yemek borusu
+Ö|b|Tedavisi olmayan hastanın yaşamına isteği üzerine son verilmesi, Türkiye'de yasaktır|Ötenazi
+Ö|b|Mide içeriği çıkmadan yapılan kusma hareketi|Öğürme
+Ö|b|Aşırı ve yersiz iyilik ve mutluluk hâli|Öfori
+Ö|i|Görme kusurlarını düzeltmek için takılan çerçeveli mercek|Gözlük
+Ö|i|Kaburgalar, göğüs kemiği ve omurlardan oluşan, kalp ve akciğerleri koruyan yapı|Göğüs kafesi/Toraks
+Ö|i|İrisin ortasında ışığın göze girdiği açıklık, pupilla|Göz bebeği/Gözbebeği/Pupilla
+P|b|Hem insülin hem sindirim enzimi salgılayan organ|Pankreas
+P|b|Alexander Fleming'in keşfettiği ilk antibiyotik|Penisilin
+P|b|Asetaminofen olarak da bilinen yaygın ağrı kesici ve ateş düşürücü|Parasetamol/Asetaminofen
+P|b|Ruhsal bozukluklarla ilgilenen tıp dalı|Psikiyatri
+P|b|Akciğeri saran zarlar arasına hava girmesiyle akciğerin sönmesi|Pnömotoraks
+P|b|Kanın hücreler çıkarıldıktan sonra kalan sarımsı sıvı kısmı|Plazma/Kan plazması
+P|b|Erkekte mesanenin altında idrar yolunu çevreleyen bez|Prostat/Prostat bezi
+P|b|Dopamin eksikliğine bağlı istirahat titremesi ve hareket yavaşlığıyla seyreden hastalık|Parkinson/Parkinson hastalığı
+P|b|Gebelikte anne ile bebek arasında madde alışverişini sağlayan organ, eş|Plasenta/Eş/Son
+P|b|Doku ve hücre örneklerini inceleyerek hastalık tanısı koyan tıp dalı|Patoloji
+R|b|X ışınıyla yapılan görüntüleme|Röntgen/Rontgen
+R|b|Eklem ve bağ dokusu iltihabi hastalıklarıyla ilgilenen iç hastalıkları yan dalı|Romatoloji
+R|b|Gözün arka yüzünü döşeyen ışığa duyarlı tabaka, ağ tabaka|Retina/Ağ tabaka
+R|b|Ön kolda başparmak tarafında yer alan kemik|Radius/Döner kemik
+R|b|Çocuklarda D vitamini eksikliğine bağlı kemik yumuşaması ve eğrilikleri|Raşitizm/Rikets
+R|b|Uyarana karşı istem dışı oluşan ani yanıt, örneğin diz kapağı vuruşunda bacağın sıçraması|Refleks
+R|b|Kan grubunda pozitif ve negatif ayrımını belirleyen antijen|Rh faktörü/Rh/Rhesus
+R|b|Görüntüleme yöntemleriyle tanı koyan tıp dalı|Radyoloji
+R|b|Hekimin hasta için ilaç yazdığı belge|Reçete
+R|b|Burun mukozasının iltihabı, alerjik türü saman nezlesi olarak bilinir|Rinit
+S|b|Kalp ve akciğer seslerini dinlemeye yarayan alet|Stetoskop/Steteskop
+S|b|Karaciğerin ürettiği safrayı depolayan küçük kese|Safra kesesi/Öd kesesi
+S|b|Yüz kemiklerindeki havalı boşlukların iltihabı|Sinüzit
+S|b|Kan basıncını ölçen tansiyon aletinin tıbbi adı|Sfigmomanometre/Tansiyon aleti
+S|b|Omurganın yana doğru eğrilmesi|Skolyoz
+S|b|C vitamini eksikliğiyle diş eti kanaması ve yara iyileşmesinde gecikme yapan hastalık|Skorbüt/İskorbüt
+S|b|Göğsün ön ortasında kaburgaların bağlandığı yassı kemik|Sternum/Göğüs kemiği/Göğüs tahtası
+S|b|Ruh hâli ve uykuyu düzenleyen, halk arasında mutluluk hormonu denen nörotransmitter|Serotonin
+S|b|Bebeğin karın ve rahim duvarı kesilerek doğurtulması|Sezaryen/Sezaryen doğum
+S|b|Yüzde 0,9 sodyum klorür içeren, damardan verilen izotonik sıvı|Serum fizyolojik/SF/İzotonik
+Ş|b|İğneyle ilaç enjekte etmeye yarayan alet|Şırınga/Enjektör
+Ş|b|Boynun iki yanında beyne kan taşıyan ana atardamar, karotis|Şah damarı/Karotis/Karotid arter
+Ş|b|Gözlerin aynı noktaya bakamaması, strabismus|Şaşılık/Strabismus
+Ş|b|Sanrı ve varsanılarla seyreden, gerçeği değerlendirmenin bozulduğu ağır ruhsal hastalık|Şizofreni
+Ş|b|Dokulara yetersiz kan akımı sonucu tansiyonun düştüğü hayati tehlikeli tablo|Şok/Dolaşım şoku
+Ş|b|Başın iki yanında göz ile kulak arasında kalan bölge|Şakak
+Ş|b|İki boşluk veya damar arasında akış sağlayan yapay geçit, örneğin hidrosefalide|Şant
+Ş|b|Kişinin kendisinin ve çevresinin farkında olma hâli, bilinç|Şuur/Bilinç
+Ş|b|Bacillus anthracis'in yol açtığı, hayvanlardan bulaşan hastalık, antraks|Şarbon/Antraks
+Ş|b|Vücutta aşırı yağ birikmesi, obezite|Şişmanlık/Obezite
+T|b|Kan basıncının halk arasındaki adı|Tansiyon
+T|b|Boyunda gırtlağın önünde yer alan kelebek biçimli iç salgı bezi|Tiroid/Tiroit/Tiroid bezi
+T|b|Kanın pıhtılaşmasında görev alan çekirdeksiz hücre parçaları, kan pulcuğu|Trombosit/Trombositler/Kan pulcuğu
+T|b|Bacakta dizden ayak bileğine uzanan kalın kemik, kaval kemiği|Tibia/Kaval kemiği
+T|b|Koch basilinin yol açtığı, sıklıkla akciğeri tutan hastalık, verem|Tüberküloz/Verem
+T|b|Paslı çivi yaralanmasıyla akla gelen, şiddetli kas kasılmaları yapan bakteriyel hastalık|Tetanoz/Kazıklı humma
+T|b|Vücut ısısını ölçen alet|Termometre/Derece
+T|b|Kanamayı durdurmak için uzvun üst kısmına sıkıca bağlanan bant|Turnike
+T|b|Gırtlaktan bronşlara uzanan soluk borusunun tıbbi adı|Trakea/Soluk borusu
+T|b|Kalp hızının dakikada 100 atımın üzerine çıkması|Taşikardi
+U|b|Ses dalgalarıyla yapılan, gebelikte de kullanılan görüntüleme|Ultrason/Ultrasonografi/USG
+U|b|Ön kolda serçe parmak tarafında yer alan kemik|Ulna/Dirsek kemiği
+U|b|Uykuya dalamama ya da uykuyu sürdürememe, insomnia|Uykusuzluk/İnsomnia/İnsomni
+U|b|Yumuşak damağın arkasından sarkan küçük dil|Uvula/Küçük dil
+U|b|Akarların yol açtığı, geceleri artan kaşıntılı bulaşıcı deri hastalığı, skabiyes|Uyuz/Skabiyes
+U|b|Hücrelerin kontrolsüz çoğalmasıyla oluşan kitlenin eski Türkçe adı|Ur/Tümör
+U|b|Uyku sırasında solunumun tekrarlayan duraklamaları, horlamayla ilişkili|Uyku apnesi/Apne
+U|b|Güneşten gelen, deride D vitamini sentezini sağlayan ve güneş yanığı yapan ışın|Ultraviyole/UV/Morötesi
+U|b|Bir bölgede his azalması ve karıncalanma, parestezi|Uyuşma/Parestezi/Karıncalanma
+U|b|Rahmin tıbbi adı, dölyatağı|Uterus/Rahim/Dölyatağı
+Ü|b|Kaşıntılı kabarıklıklarla seyreden döküntü, kurdeşen|Ürtiker
+Ü|b|Protein yıkımıyla karaciğerde oluşan, idrarla atılan azotlu atık madde|Üre
+Ü|b|İdrar yolları ve erkek üreme organları hastalıklarıyla ilgilenen cerrahi dal|Üroloji
+Ü|b|İdrarı mesaneden vücut dışına taşıyan kanal|Üretra
+Ü|b|Her bir böbrekten mesaneye idrar taşıyan kanal|Üreter/Üreterler
+Ü|b|Mide veya onikiparmak bağırsağı iç yüzeyinde oluşan yara|Ülser/Peptik ülser
+Ü|b|Gut hastalığında kristal hâlinde eklemlerde biriken madde|Ürik asit
+Ü|b|Gözün iris ve koroidi içeren orta katmanının iltihabı|Üveit
+Ü|b|Bebeği plasentaya bağlayan göbek kordonunun tıbbi adı|Ümbilikal kordon/Göbek kordonu
+Ü|i|Sırtın üst kısmında, kolu gövdeye bağlayan üçgen biçimli yassı kemik|Kürek kemiği/Skapula
+V|b|Kanı kalbe geri taşıyan damar|Ven/Toplardamar
+V|b|Yalnızca canlı hücre içinde çoğalabilen, antibiyotiklerden etkilenmeyen mikrop|Virüs/Virus
+V|b|Bacak toplardamarlarının genişleyip kıvrımlı hâle gelmesi|Varis/Varisler
+V|b|Çevrenin ya da kişinin dönüyormuş gibi hissedildiği baş dönmesi|Vertigo
+V|b|Sperm kanallarının bağlanması veya kesilmesiyle yapılan erkek kısırlaştırma ameliyatı|Vazektomi
+V|b|Pigment hücrelerinin kaybıyla deride beyaz lekeler oluşması, ala hastalığı|Vitiligo/Ala hastalığı
+V|b|Vücuttan gelen kanı kalbin sağ kulakçığına boşaltan en büyük toplardamar|Vena kava/Ana toplardamar
+V|b|Vücudun az miktarda ihtiyaç duyduğu, çoğunu besinlerle aldığı organik maddeler|Vitamin/Vitaminler
+V|b|Hastanın solunumunu mekanik olarak destekleyen cihaz, solunum makinesi|Ventilatör/Mekanik ventilatör/Respiratör
+V|b|Kalbin kanı damarlara pompalayan alt odacıkları, karıncık|Ventrikül/Karıncık
+Y|b|Kritik hastaların sürekli izlendiği hastane birimi|Yoğun bakım/YBÜ/Yoğun bakım ünitesi
+Y|b|Kadında yumurta hücresi ve östrojen üreten organ, over|Yumurtalık/Over
+Y|b|Isı, kimyasal madde veya elektrikle oluşan deri ve doku hasarı|Yanık
+Y|b|Doğumdan sonraki ilk 28 gün içindeki bebek|Yenidoğan/Yeni doğan/Neonatal
+Y|b|Türkiye'de psikotrop ilaçların yazılması için kullanılan özel reçete türü|Yeşil reçete
+Y|b|Damağın doğuştan tam kapanmaması sonucu oluşan açıklık|Yarık damak/Damak yarığı
+Y|b|İlacın amaçlanan etkisi dışında ortaya çıkan istenmeyen etkisi|Yan etki/Advers etki
+Y|b|Uzun süre hareketsiz yatan hastalarda basınca bağlı gelişen doku hasarı, dekübit|Yatak yarası/Bası yarası/Dekübit ülseri
+Y|b|Nabız, solunum sayısı, vücut ısısı ve kan basıncını kapsayan temel ölçümler|Yaşamsal bulgular/Vital bulgular/Hayati bulgular
+Y|b|Kıl kökleriyle bağlantılı olup deriyi ve kılları yağlayan bez|Yağ bezi/Yağ bezleri/Sebase bez
+Z|b|Akciğer iltihabının halk arasındaki adı, pnömoni|Zatürre/Zatürree/Pnömoni
+Z|b|Su çiçeği virüsünün yeniden aktifleşmesiyle sinir boyunca ağrılı döküntü yapan hastalık|Zona/Herpes zoster
+Z|b|Sperm ile yumurtanın birleşmesiyle oluşan döllenmiş hücre|Zigot
+Z|b|Kuduz ve şarbon gibi hayvanlardan insana bulaşan hastalıkların genel adı|Zoonoz/Zoonotik hastalık
+Z|b|Doğumun normal ilerleyişinin güçleşmesi, distosi|Zor doğum/Distosi
+Z|i|Uyluk kemiği ile kaval kemiğinin oluşturduğu, menisküsleri barındıran eklem|Diz/Diz eklemi
+Z|i|Üst kol kemiğinin kürek kemiğiyle eklem yaptığı bölge|Omuz/Omuz eklemi
+Z|i|Bir seferde alınacak ilaç miktarı|Doz/Dozaj
+Z|i|Sindirim kanalının başlangıcı olan, dil ve dişleri barındıran boşluk|Ağız/Ağız boşluğu
+Z|i|Gebelikte geçirildiğinde bebekte doğumsal anomalilere yol açan viral hastalık, rubella|Kızamıkçık/Rubella

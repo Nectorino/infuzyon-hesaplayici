@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bl-space" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b3440"/>
+      <stop offset="1" stop-color="#06202b"/>
+    </linearGradient>
+    <linearGradient id="bl-ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d3a42"/>
+      <stop offset="1" stop-color="#03141b"/>
+    </linearGradient>
+    <radialGradient id="bl-planet" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffb35a"/>
+      <stop offset="1" stop-color="#e5731f"/>
+    </radialGradient>
+    <radialGradient id="bl-nuc" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0" stop-color="#8ff0c4"/>
+      <stop offset="1" stop-color="#1fa871"/>
+    </radialGradient>
+    <radialGradient id="bl-nuc2" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0" stop-color="#ffbf72"/>
+      <stop offset="1" stop-color="#d9621a"/>
+    </radialGradient>
+    <pattern id="bl-dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="1" fill="#1d5a5e"/>
+    </pattern>
+    <clipPath id="bl-planet-clip">
+      <circle cx="78" cy="62" r="36"/>
+    </clipPath>
+    <clipPath id="bl-ring-front">
+      <rect x="-80" y="0" width="160" height="30"/>
+    </clipPath>
+    <path id="bl-spark" d="M0,-7 C0.8,-1.2 1.2,-0.8 7,0 C1.2,0.8 0.8,1.2 0,7 C-0.8,1.2 -1.2,0.8 -7,0 C-1.2,-0.8 -0.8,-1.2 0,-7 Z"/>
+    <g id="bl-orbit">
+      <ellipse rx="94" ry="30" fill="none" stroke="#3ddc97" stroke-width="9" opacity="0.12"/>
+      <ellipse rx="94" ry="30" fill="none" stroke="#3ddc97" stroke-width="2.4"/>
+    </g>
+    <g id="bl-electron">
+      <circle r="10" fill="#3ddc97" opacity="0.22"/>
+      <circle r="6" fill="#3ddc97" opacity="0.45"/>
+      <circle r="3.6" fill="#ffffff"/>
+    </g>
+  </defs>
+
+  <!-- uzay -->
+  <rect width="400" height="300" fill="url(#bl-space)"/>
+  <circle cx="300" cy="80" r="130" fill="#0d3f48" opacity="0.6"/>
+  <circle cx="60" cy="150" r="90" fill="#0c3b44" opacity="0.5"/>
+  <circle cx="300" cy="80" r="130" fill="url(#bl-dots)" opacity="0.5"/>
+
+  <!-- yıldızlar -->
+  <g fill="#ffffff">
+    <circle cx="131" cy="34" r="0.6" opacity="0.5"/>
+    <circle cx="326" cy="23" r="1.2" opacity="0.5"/>
+    <circle cx="361" cy="47" r="0.6" opacity="1"/>
+    <circle cx="168" cy="52" r="1.2" opacity="1"/>
+    <circle cx="27" cy="118" r="0.8" opacity="0.5"/>
+    <circle cx="230" cy="84" r="0.8" opacity="0.5"/>
+    <circle cx="222" cy="31" r="1.0" opacity="0.7"/>
+    <circle cx="216" cy="119" r="1.2" opacity="0.7"/>
+    <circle cx="44" cy="119" r="0.8" opacity="0.9"/>
+    <circle cx="42" cy="147" r="1.2" opacity="0.5"/>
+    <circle cx="247" cy="104" r="1.2" opacity="1"/>
+    <circle cx="309" cy="98" r="1.0" opacity="0.9"/>
+    <circle cx="122" cy="164" r="0.8" opacity="0.5"/>
+    <circle cx="229" cy="110" r="0.8" opacity="1"/>
+    <circle cx="117" cy="201" r="0.6" opacity="1"/>
+    <circle cx="69" cy="73" r="1.0" opacity="1"/>
+    <circle cx="19" cy="138" r="1.2" opacity="0.9"/>
+    <circle cx="137" cy="74" r="1.0" opacity="1"/>
+    <circle cx="31" cy="23" r="0.8" opacity="1"/>
+    <circle cx="277" cy="17" r="0.8" opacity="1"/>
+    <circle cx="116" cy="82" r="0.8" opacity="0.5"/>
+    <circle cx="373" cy="75" r="1.2" opacity="0.5"/>
+    <circle cx="198" cy="48" r="0.8" opacity="0.7"/>
+    <circle cx="293" cy="84" r="1.0" opacity="0.5"/>
+    <circle cx="69" cy="85" r="0.8" opacity="0.7"/>
+    <circle cx="325" cy="178" r="0.8" opacity="1"/>
+    <circle cx="391" cy="141" r="1.0" opacity="0.7"/>
+    <circle cx="63" cy="39" r="0.8" opacity="0.7"/>
+    <circle cx="9" cy="171" r="0.8" opacity="0.9"/>
+    <circle cx="115" cy="33" r="1.2" opacity="0.9"/>
+    <circle cx="243" cy="68" r="0.8" opacity="0.5"/>
+    <circle cx="183" cy="179" r="1.2" opacity="1"/>
+    <circle cx="160" cy="83" r="1.0" opacity="1"/>
+    <circle cx="28" cy="18" r="0.8" opacity="1"/>
+    <circle cx="68" cy="72" r="0.6" opacity="0.5"/>
+    <circle cx="4" cy="34" r="0.6" opacity="0.9"/>
+    <circle cx="245" cy="18" r="0.8" opacity="1"/>
+    <circle cx="62" cy="55" r="0.8" opacity="0.9"/>
+    <circle cx="190" cy="27" r="1.0" opacity="1"/>
+    <circle cx="192" cy="67" r="0.8" opacity="0.5"/>
+    <circle cx="298" cy="153" r="1.0" opacity="0.7"/>
+    <circle cx="206" cy="45" r="1.2" opacity="0.9"/>
+    <circle cx="61" cy="113" r="0.6" opacity="0.9"/>
+    <circle cx="388" cy="178" r="0.8" opacity="0.9"/>
+    <circle cx="360" cy="75" r="0.8" opacity="0.9"/>
+    <circle cx="253" cy="127" r="0.8" opacity="0.7"/>
+  </g>
+  <g fill="#ffffff">
+    <use href="#bl-spark" xlink:href="#bl-spark" x="178" y="28"/>
+    <use href="#bl-spark" xlink:href="#bl-spark" x="22" y="118" transform="scale(1)"/>
+    <use href="#bl-spark" xlink:href="#bl-spark" x="388" y="24"/>
+    <use href="#bl-spark" xlink:href="#bl-spark" x="200" y="186" opacity="0.7"/>
+  </g>
+
+  <!-- halkalı gezegen -->
+  <g transform="translate(78 62) rotate(-18)">
+    <ellipse rx="66" ry="14" fill="none" stroke="#f7c98a" stroke-width="5" opacity="0.8"/>
+    <ellipse rx="56" ry="10.5" fill="none" stroke="#c98a4a" stroke-width="2" opacity="0.8"/>
+  </g>
+  <circle cx="78" cy="62" r="36" fill="url(#bl-planet)"/>
+  <g clip-path="url(#bl-planet-clip)">
+    <path d="M30,44 C60,36 96,40 130,30 L130,38 C96,48 60,44 30,52 Z" fill="#ffc77a" opacity="0.6"/>
+    <path d="M30,66 C60,58 96,62 130,52 L130,60 C96,70 60,66 30,74 Z" fill="#c45a18" opacity="0.6"/>
+    <path d="M30,82 C60,74 96,78 130,68 L130,72 C96,82 60,80 30,86 Z" fill="#ffc77a" opacity="0.4"/>
+    <circle cx="94" cy="76" r="40" fill="#8a3a10" opacity="0.45"/>
+  </g>
+  <path d="M50,48 A32,32 0 0 1 72,28" fill="none" stroke="#ffe0b0" stroke-width="2.4" stroke-linecap="round"/>
+  <g transform="translate(78 62) rotate(-18)" clip-path="url(#bl-ring-front)">
+    <ellipse rx="66" ry="14" fill="none" stroke="#f7c98a" stroke-width="5"/>
+    <ellipse rx="56" ry="10.5" fill="none" stroke="#c98a4a" stroke-width="2"/>
+  </g>
+
+  <!-- atom -->
+  <g transform="translate(272 108)">
+    <use href="#bl-orbit" xlink:href="#bl-orbit"/>
+    <use href="#bl-orbit" xlink:href="#bl-orbit" transform="rotate(60)"/>
+    <use href="#bl-orbit" xlink:href="#bl-orbit" transform="rotate(-60)"/>
+    <circle r="30" fill="#3ddc97" opacity="0.1"/>
+    <circle cx="-6" cy="-6" r="9" fill="url(#bl-nuc)"/>
+    <circle cx="7" cy="-7" r="9" fill="url(#bl-nuc2)"/>
+    <circle cx="-9" cy="6" r="9" fill="url(#bl-nuc2)"/>
+    <circle cx="5" cy="7" r="9" fill="url(#bl-nuc)"/>
+    <circle cx="13" cy="1" r="8" fill="url(#bl-nuc)"/>
+    <circle cx="-1" cy="0" r="9" fill="url(#bl-nuc2)"/>
+    <circle cx="-2" cy="-14" r="7.5" fill="url(#bl-nuc2)"/>
+    <circle cx="-14" cy="-3" r="7.5" fill="url(#bl-nuc)"/>
+    <use href="#bl-electron" xlink:href="#bl-electron" x="-76" y="-17.6"/>
+    <g transform="rotate(60)">
+      <use href="#bl-electron" xlink:href="#bl-electron" x="66" y="21.4"/>
+    </g>
+    <g transform="rotate(-60)">
+      <use href="#bl-electron" xlink:href="#bl-electron" x="56" y="-24.1"/>
+    </g>
+  </g>
+
+  <!-- DNA sarmalı -->
+  <g transform="translate(376 112) rotate(10)" fill="none" stroke-linecap="round">
+    <g stroke-width="2.2" opacity="0.9">
+      <path d="M6.1,6.0 L-6.1,6.0" stroke="#3ddc97"/>
+      <path d="M10.2,12.0 L-10.2,12.0" stroke="#f28c28"/>
+      <path d="M10.8,18.0 L-10.8,18.0" stroke="#3ddc97"/>
+      <path d="M7.8,24.0 L-7.8,24.0" stroke="#f28c28"/>
+      <path d="M2.1,30.0 L-2.1,30.0" stroke="#3ddc97"/>
+      <path d="M-4.2,36.0 L4.2,36.0" stroke="#f28c28"/>
+      <path d="M-9.1,42.0 L9.1,42.0" stroke="#3ddc97"/>
+      <path d="M-11.0,48.0 L11.0,48.0" stroke="#f28c28"/>
+      <path d="M-9.1,54.0 L9.1,54.0" stroke="#3ddc97"/>
+      <path d="M-4.2,60.0 L4.2,60.0" stroke="#f28c28"/>
+      <path d="M2.1,66.0 L-2.1,66.0" stroke="#3ddc97"/>
+      <path d="M7.8,72.0 L-7.8,72.0" stroke="#f28c28"/>
+      <path d="M10.8,78.0 L-10.8,78.0" stroke="#3ddc97"/>
+      <path d="M10.2,84.0 L-10.2,84.0" stroke="#f28c28"/>
+      <path d="M6.1,90.0 L-6.1,90.0" stroke="#3ddc97"/>
+    </g>
+    <path d="M0.0,0.0 L-2.1,2.0 L-4.2,4.0 L-6.1,6.0 L-7.8,8.0 L-9.1,10.0 L-10.2,12.0 L-10.8,14.0 L-11.0,16.0 L-10.8,18.0 L-10.2,20.0 L-9.1,22.0 L-7.8,24.0 L-6.1,26.0 L-4.2,28.0 L-2.1,30.0 L-0.0,32.0 L2.1,34.0 L4.2,36.0 L6.1,38.0 L7.8,40.0 L9.1,42.0 L10.2,44.0 L10.8,46.0 L11.0,48.0 L10.8,50.0 L10.2,52.0 L9.1,54.0 L7.8,56.0 L6.1,58.0 L4.2,60.0 L2.1,62.0 L0.0,64.0 L-2.1,66.0 L-4.2,68.0 L-6.1,70.0 L-7.8,72.0 L-9.1,74.0 L-10.2,76.0 L-10.8,78.0 L-11.0,80.0 L-10.8,82.0 L-10.2,84.0 L-9.1,86.0 L-7.8,88.0 L-6.1,90.0 L-4.2,92.0 L-2.1,94.0 L-0.0,96.0" stroke="#1a8a64" stroke-width="3.4"/>
+    <path d="M0.0,0.0 L2.1,2.0 L4.2,4.0 L6.1,6.0 L7.8,8.0 L9.1,10.0 L10.2,12.0 L10.8,14.0 L11.0,16.0 L10.8,18.0 L10.2,20.0 L9.1,22.0 L7.8,24.0 L6.1,26.0 L4.2,28.0 L2.1,30.0 L0.0,32.0 L-2.1,34.0 L-4.2,36.0 L-6.1,38.0 L-7.8,40.0 L-9.1,42.0 L-10.2,44.0 L-10.8,46.0 L-11.0,48.0 L-10.8,50.0 L-10.2,52.0 L-9.1,54.0 L-7.8,56.0 L-6.1,58.0 L-4.2,60.0 L-2.1,62.0 L-0.0,64.0 L2.1,66.0 L4.2,68.0 L6.1,70.0 L7.8,72.0 L9.1,74.0 L10.2,76.0 L10.8,78.0 L11.0,80.0 L10.8,82.0 L10.2,84.0 L9.1,86.0 L7.8,88.0 L6.1,90.0 L4.2,92.0 L2.1,94.0 L0.0,96.0" stroke="#e8fff4" stroke-width="3.4"/>
+  </g>
+
+  <!-- yüzey -->
+  <circle cx="200" cy="900" r="690" fill="url(#bl-ground)"/>
+  <circle cx="200" cy="900" r="690" fill="none" stroke="#3ddc97" stroke-width="1.4" opacity="0.45"/>
+  <g fill="#03141b" opacity="0.7">
+    <ellipse cx="250" cy="238" rx="26" ry="5"/>
+    <ellipse cx="330" cy="262" rx="38" ry="7"/>
+    <ellipse cx="190" cy="276" rx="18" ry="4"/>
+    <ellipse cx="370" cy="228" rx="14" ry="3"/>
+  </g>
+  <g fill="#1a5a5c" opacity="0.6">
+    <path d="M224,236 A26,5 0 0 1 276,236 A26,3.5 0 0 0 224,236 Z"/>
+    <path d="M292,260 A38,7 0 0 1 368,260 A38,5 0 0 0 292,260 Z"/>
+  </g>
+
+  <!-- mikroskop -->
+  <ellipse cx="96" cy="246" rx="66" ry="6" fill="#020c10" opacity="0.6"/>
+  <g>
+    <path d="M36,244 L156,244 L150,228 L42,228 Z" fill="#0f3d47"/>
+    <path d="M42,228 L150,228 L151.5,232 L41,232 Z" fill="#3ddc97" opacity="0.55"/>
+    <path d="M96,236 L156,244 L36,244 Z" fill="#072a32" opacity="0.6"/>
+    <path d="M58,228 L76,228 C76,200 82,172 104,144 L118,128 L106,116 L92,132 C66,162 58,196 58,228 Z" fill="#0f3d47"/>
+    <path d="M58,228 C58,196 66,162 92,132 L106,116 L108,118 L95,134 C69,164 61,198 61,228 Z" fill="#3ddc97" opacity="0.6"/>
+    <rect x="74" y="182" width="80" height="7" rx="1.5" fill="#145560"/>
+    <rect x="74" y="182" width="80" height="2" fill="#3ddc97" opacity="0.6"/>
+    <rect x="74" y="187" width="80" height="2" fill="#072a32"/>
+    <rect x="118" y="179" width="22" height="3" fill="#bfeee0" opacity="0.8"/>
+    <circle cx="120" cy="208" r="10" fill="#3ddc97" opacity="0.15"/>
+    <circle cx="120" cy="208" r="5" fill="#3ddc97" opacity="0.8"/>
+    <rect x="116" y="189" width="8" height="14" fill="#0f3d47"/>
+    <g transform="translate(124 170) rotate(-22)">
+      <rect x="-5" y="-2" width="10" height="12" fill="#145560"/>
+      <rect x="-3" y="10" width="6" height="2" fill="#3ddc97"/>
+      <rect x="-10" y="-62" width="20" height="62" rx="2" fill="#0f3d47"/>
+      <rect x="2" y="-62" width="8" height="62" fill="#072a32" opacity="0.8"/>
+      <rect x="-10" y="-62" width="3" height="62" fill="#3ddc97" opacity="0.6"/>
+      <rect x="-12" y="-30" width="24" height="5" fill="#145560"/>
+      <rect x="-7" y="-86" width="14" height="24" fill="#145560"/>
+      <rect x="-7" y="-86" width="2.5" height="24" fill="#3ddc97" opacity="0.6"/>
+      <rect x="-9" y="-90" width="18" height="5" rx="1.5" fill="#0f3d47"/>
+      <rect x="-9" y="-90" width="18" height="1.6" fill="#3ddc97" opacity="0.8"/>
+    </g>
+    <circle cx="88" cy="168" r="10" fill="#145560"/>
+    <circle cx="88" cy="168" r="10" fill="none" stroke="#3ddc97" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+    <circle cx="88" cy="168" r="4" fill="#072a32"/>
+  </g>
+</svg>

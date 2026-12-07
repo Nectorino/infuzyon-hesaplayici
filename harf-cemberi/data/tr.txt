@@ -1,0 +1,280 @@
+A|b|Türkiye'nin başkenti|Ankara
+A|b|Kaleiçi ve Düden Şelalesi'yle bilinen Akdeniz turizm şehri|Antalya
+A|b|Türkiye'nin en yüksek dağı|Ağrı/Ağrı Dağı
+A|b|Kebabı ve Seyhan Nehri'yle ünlü Çukurova ili|Adana
+A|b|Bartın'a bağlı, balığıyla ünlü sahil ilçesi|Amasra
+A|b|Atatürk'ün Ankara'daki anıt mezarı|Anıtkabir
+A|b|Antalya Serik'teki, Roma döneminden kalma ünlü antik tiyatro|Aspendos
+A|b|Selçuklu mezar taşlarıyla ünlü, Van Gölü kıyısındaki Bitlis ilçesi|Ahlat
+A|b|Cunda Adası'nın bağlı olduğu Balıkesir ilçesi|Ayvalık
+A|b|Kaymağı, sucuğu ve termal kaplıcalarıyla ünlü İç Batı Anadolu ili|Afyonkarahisar/Afyon
+B|b|Uludağ'ın ve İskender kebabın şehri|Bursa
+B|b|Muğla'da, Halikarnas Mozolesi'nin bulunduğu tatil ilçesi|Bodrum
+B|b|İstanbul'da Karadeniz ile Marmara'yı birleştiren su yolunun diğer adı|Boğaziçi/Boğaz
+B|b|Abant Gölü ve Yedigöller'in bulunduğu il|Bolu
+B|b|Çanakkale'nin, antik çağda Tenedos olarak bilinen adası|Bozcaada
+B|b|Nemrut Krater Gölü'nün bulunduğu il|Bitlis
+B|b|Kurusu ve tarihi konaklarıyla ünlü Ankara ilçesi|Beypazarı
+B|b|İzmir'de antik Pergamon kentinin kalıntılarının bulunduğu ilçe|Bergama
+B|b|Salda Gölü'nün bulunduğu il|Burdur
+B|b|İstanbul Adalar'ın en büyüğü|Büyükada
+C|b|29 Ekim 1923'te ilan edilen yönetim biçimi|Cumhuriyet
+C|b|Ayvalık'a köprüyle bağlı, Alibey Adası olarak da bilinen ada|Cunda/Cunda Adası
+C|b|Bakü-Tiflis hattından gelen ham petrolün Akdeniz'e ulaştığı Adana ilçesi|Ceyhan
+C|b|Şırnak'ta, Nuh'un gemisinin oturduğuna inanılan dağlardan biri|Cudi/Cudi Dağı
+C|b|İstanbul'da tarihi hamamı ve yayınevleriyle bilinen semt|Cağaloğlu
+C|b|Alevilerin cem ayinini yaptığı mekan|Cemevi
+C|b|Hakkari'de, Türkiye'nin en büyük buzullarının bulunduğu dağ|Cilo/Cilo Dağı
+C|b|Erzurum'da yaşatılan, atlıların birbirine sopa attığı geleneksel spor|Cirit
+C|b|Mersin Silifke'deki iki büyük obruğun birlikte anıldığı ad|Cennet ve Cehennem/Cennet Cehennem
+C|b|Bursa'da UNESCO listesindeki tarihi Osmanlı köyü|Cumalıkızık
+Ç|b|1915'te "geçilmez" denilen cephenin bulunduğu şehir|Çanakkale
+Ç|b|Leblebisi ve Hitit başkenti Hattuşa'sıyla ünlü il|Çorum
+Ç|b|Rize'de yetişen, ince belli bardakta içilen içecek|Çay
+Ç|b|İzmir'de Alaçatı'nın bağlı olduğu ilçe|Çeşme
+Ç|b|Konya'da, dünyanın en eski yerleşimlerinden sayılan Neolitik höyük|Çatalhöyük
+Ç|b|Ardahan'da kışın donan ve üzerinde atlı kızak yapılan göl|Çıldır/Çıldır Gölü
+Ç|b|Üsküdar'da, Türkiye'nin en büyük camisinin bulunduğu tepe|Çamlıca
+Ç|b|Tuz mağarasıyla ünlü İç Anadolu ili|Çankırı
+Ç|b|Adana ve çevresini kapsayan verimli ova|Çukurova
+Ç|b|Beyoğlu'nda meyhaneleriyle ünlü tarihi pasaj|Çiçek Pasajı
+D|b|Fırat ile birlikte Mezopotamya'yı sulayan, Türkiye'den doğan nehir|Dicle
+D|b|Horozu ve tekstiliyle ünlü Ege ili|Denizli
+D|b|Siyah bazalt surlarıyla ünlü Güneydoğu ili|Diyarbakır
+D|b|Muğla'da, Knidos antik kentinin bulunduğu yarımada ilçesi|Datça
+D|b|Muğla Ortaca'da, caretta carettaları ve kaya mezarlarıyla ünlü yer|Dalyan
+D|b|Sivas'ta Ulu Cami ve Darüşşifası UNESCO listesinde olan ilçe|Divriği
+D|b|Antalya'da denize dökülen ünlü şelale|Düden/Düden Şelalesi
+D|b|Atatürk'ün hayatını kaybettiği İstanbul'daki saray|Dolmabahçe/Dolmabahçe Sarayı
+D|b|İshak Paşa Sarayı'nın bulunduğu Ağrı ilçesi|Doğubayazıt/Doğubeyazıt
+D|b|Zurnayla birlikte düğünlerde çalınan büyük vurmalı çalgı|Davul
+E|b|Mimar Sinan'ın Selimiye Camii'nin bulunduğu şehir|Edirne
+E|b|İzmir Selçuk'taki, Celsus Kütüphanesi'yle ünlü antik kent|Efes
+E|b|Palandöken kayak merkezinin bulunduğu il|Erzurum
+E|b|Lületaşıyla ünlü İç Anadolu ili|Eskişehir
+E|b|Kayseri'deki sönmüş volkan ve kayak merkezi|Erciyes/Erciyes Dağı
+E|b|Isparta'da, kıyısındaki Yeşilada ile bilinen göl|Eğirdir/Eğirdir Gölü/Eğridir
+E|b|Harput'un bağlı olduğu il|Elazığ
+E|b|Camilerden günde beş kez okunan namaz çağrısı|Ezan
+E|b|Tulum peyniri ve Kemaliye ilçesiyle bilinen il|Erzincan
+E|b|İzmir'in de yer aldığı coğrafi bölge|Ege/Ege Bölgesi
+F|b|Atatürk Barajı'nın kurulu olduğu nehir|Fırat
+F|b|Muğla'da Ölüdeniz'in bağlı olduğu ilçe|Fethiye
+F|b|İzmir'de Akdeniz fokları ile bilinen sahil ilçesi|Foça
+F|b|Türkiye'nin dünya üretiminde ilk sırada olduğu Karadeniz ürünü|Fındık
+F|b|Kırmızı, püsküllü Osmanlı başlığı|Fes
+F|b|Antalya'da portakalıyla ünlü ilçe|Finike
+F|b|İstanbul'da tarihi yarımadayı kapsayan ilçe|Fatih
+F|b|Amasya'da anlatılan efsanede Şirin için dağı delen aşık|Ferhat
+F|b|Türk musikisinde aynı makamda art arda çalınan eserler dizisi|Fasıl
+F|b|İstanbul Haliç kıyısında Rum Patrikhanesi'nin bulunduğu semt|Fener
+G|b|Baklavası ve fıstığıyla ünlü şehir|Gaziantep/Antep
+G|b|Doğu Karadeniz'in tek adasının bulunduğu fındık ili|Giresun
+G|b|Şanlıurfa'daki, dünyanın bilinen en eski tapınak alanı|Göbeklitepe/Göbekli Tepe
+G|b|İstanbul'da Cenevizlilerden kalma ünlü kule|Galata/Galata Kulesi
+G|b|Türkiye'nin yüzölçümü en büyük adası|Gökçeada/İmroz
+G|b|Çanakkale Savaşları'nın kara muharebelerinin geçtiği yarımada|Gelibolu/Gelibolu Yarımadası
+G|b|Nevşehir'de açık hava müzesiyle ünlü kasaba|Göreme
+G|b|Pestil ve kömesiyle ünlü Karadeniz ili|Gümüşhane
+G|b|İstanbul'da Topkapı Sarayı'nın yanındaki tarihi park|Gülhane/Gülhane Parkı
+G|b|Manisa'dan geçip İzmir Körfezi'ne dökülen nehir|Gediz
+H|b|Antakya'nın bağlı olduğu il|Hatay
+H|b|Ilısu Barajı suları altında kalan Batman ilçesi|Hasankeyf
+H|b|Çorum Boğazkale'deki Hitit başkenti|Hattuşa/Hattuşaş
+H|b|İstanbul'da Boğaz'dan ayrılıp şehrin içine uzanan körfez|Haliç
+H|b|Cilo ve Sat dağlarının bulunduğu il|Hakkari
+H|b|Konik kubbeli kerpiç evleriyle ünlü Şanlıurfa ilçesi|Harran
+H|b|6 Mayıs'ta kutlanan bahar bayramı|Hıdırellez
+H|b|Doğu ve Güneydoğu'da el ele tutuşup omuz omuza oynanan halk oyunu|Halay
+H|b|Adalar'da Ruhban Okulu'nun bulunduğu ada|Heybeliada
+H|b|Göbek taşı ve kurnasıyla bilinen geleneksel yıkanma yeri|Hamam
+I|b|Gül yağı ve halısıyla ünlü Göller Bölgesi ili|Isparta
+I|b|Ermenistan, İran ve Nahçıvan'a sınırı olan il|Iğdır
+I|b|Kastamonu ile Çankırı arasında kayak merkezi olan dağ|Ilgaz/Ilgaz Dağı
+I|b|Aksaray'da Melendiz Çayı'nın oyduğu kanyon vadisi|Ihlara/Ihlara Vadisi
+I|b|Dicle üzerinde, Hasankeyf'i sular altında bırakan baraj|Ilısu/Ilısu Barajı
+I|b|Kırklareli'nde longoz ormanlarıyla ünlü sahil beldesi|Iğneada
+I|b|Bursa'da üzerinde dükkanlar bulunan tarihi çarşılı köprü|Irgandı/Irgandı Köprüsü
+I|b|Beşiktaş'ta adını bir ağaçtan alan Osmanlı kasrı|Ihlamur/Ihlamur Kasrı
+I|i|Kayseri'nin çemenle kaplanan kurutulmuş et ürünü|Pastırma
+I|i|Edirne'de her yaz düzenlenen tarihi yağlı güreş festivali|Kırkpınar
+İ|b|Türkiye'nin en kalabalık şehri|İstanbul
+İ|b|Kordon boyu ve Saat Kulesi'yle bilinen Ege'nin en büyük şehri|İzmir
+İ|b|Çinileriyle ünlü Bursa ilçesi|İznik
+İ|b|Doğubayazıt'taki ünlü Osmanlı sarayı|İshak Paşa Sarayı/İshak Paşa
+İ|b|Mehmet Akif Ersoy'un yazdığı ulusal marş|İstiklal Marşı
+İ|b|Kocaeli'nin merkezi, körfezi ve pişmaniyesiyle bilinen şehir|İzmit
+İ|b|Kurtuluş Savaşı'nda cephane sevkiyatıyla bilinen Kastamonu liman ilçesi|İnebolu
+İ|b|Hatay'da aynı adlı körfezin kıyısındaki liman ilçesi|İskenderun
+İ|b|Köylerde ortak işlerin yardımlaşarak yapılması geleneği|İmece
+İ|b|Mersin ilinin eski adı|İçel
+J|b|Kırsal bölgelerde güvenliği sağlayan kolluk kuvveti|Jandarma
+J|b|Denizli ve Aydın'da elektrik üretiminde kullanılan yeraltı ısı enerjisi|Jeotermal/Jeotermal enerji
+J|b|Türkiye'de at yarışlarını ve ganyanı düzenleyen kulüp|Jokey Kulübü/Türkiye Jokey Kulübü/TJK
+J|b|Manisa Kula'daki volkanik alanın UNESCO'dan aldığı yerbilimsel miras statüsü|Jeopark/UNESCO Jeoparkı
+J|i|Kurtuluş Savaşı sırasında 1920'de kurulan devlet haber kuruluşu|Anadolu Ajansı/AA
+J|i|Sevindirici haber; getirene "...lik" verilirdi|Müjde
+J|i|Atatürk, Keban ve Ilısu'nun ortak türü olan su yapısı|Baraj
+J|i|Kaputaş ve İztuzu gibi deniz kıyısındaki kumluk alanlar|Plaj/Kumsal
+J|i|Beyoğlu'ndaki Çiçek, Hazzopulo ve Avrupa'nın ortak türü olan kapalı çarşı yolu|Pasaj
+J|i|İstanbul'da 1863'te kurulan köklü Amerikan lisesi|Robert Kolej/Robert Koleji
+K|b|Peri bacalarıyla ünlü bölge|Kapadokya
+K|b|Mevlana Müzesi'nin bulunduğu il|Konya
+K|b|Ani Harabeleri'nin bulunduğu il|Kars
+K|b|Antalya'da, karşısında Meis Adası bulunan ilçe|Kaş
+K|b|Pastırma ve mantısıyla ünlü il|Kayseri
+K|b|Rize ile Artvin arasındaki, Doğu Karadeniz'in en yüksek dağları|Kaçkar/Kaçkar Dağları
+K|b|Gölge oyununda Hacivat'ın karşısındaki karakter|Karagöz
+K|b|Üsküdar açıklarında küçük bir adacık üzerindeki kule|Kız Kulesi
+K|b|Balıkesir ile Çanakkale arasında, mitolojide İda olarak anılan dağ|Kaz Dağları/Kaz Dağı
+K|b|Dövme dondurmasıyla ünlü il|Kahramanmaraş/Maraş
+L|b|1928 Harf Devrimi'yle kabul edilen alfabenin kökeni|Latin/Latin alfabesi
+L|b|Bayramlarda ikram edilen, yabancıların "Turkish delight" dediği tatlı|Lokum
+L|b|Kırklareli'nde Sokullu Mehmet Paşa Külliyesi'nin bulunduğu ilçe|Lüleburgaz
+L|b|İstanbul'da Emirgan Korusu'nda her nisan festivali yapılan çiçek|Lale
+L|b|Fethiye ile Antalya arasında uzanan ünlü uzun mesafe yürüyüş rotası|Likya Yolu/Likya
+L|b|İstanbul Fatih'te tekstil toptancılığıyla bilinen semt|Laleli
+L|b|Çanakkale'de Gelibolu'ya feribotla bağlanan, kirazıyla bilinen ilçe|Lapseki
+L|b|Eskişehir'de çıkarılan, pipo yapımında kullanılan beyaz mineral|Lületaşı/Lüle taşı
+L|b|Rize ve Artvin kıyılarında yaşayan, horonuyla bilinen halk topluluğu|Laz/Lazlar
+L|b|Çorum'un ünlü, kavrulmuş nohuttan yapılan çerezi|Leblebi
+M|b|Tamamen Türkiye topraklarında kalan iç deniz|Marmara/Marmara Denizi
+M|b|Taş evleri ve Mezopotamya manzarasıyla ünlü il|Mardin
+M|b|Tantunisiyle ünlü Akdeniz liman şehri|Mersin
+M|b|Konya'da her aralık ayında Şeb-i Arus törenleriyle anılan mutasavvıf|Mevlana/Mevlana Celaleddin Rumi
+M|b|Kayısısıyla ünlü il|Malatya
+M|b|Mesir macunu festivaliyle ünlü il|Manisa
+M|b|Bodrum, Marmaris ve Fethiye'nin bağlı olduğu il|Muğla
+M|b|Davul, zurna ve kös gibi çalgılar kullanan Osmanlı askeri bandosu|Mehter/Mehteran
+M|b|Tunceli'de, aynı adlı nehri ve milli parkı olan dağlar|Munzur/Munzur Dağları
+M|b|TBMM'nin halk arasındaki kısa adı|Meclis
+N|b|Kapadokya'nın merkezi sayılan, N ile başlayan il|Nevşehir
+N|b|Adıyaman'da dev heykel başlarıyla ünlü dağ|Nemrut/Nemrut Dağı
+N|b|Kötü gözden koruduğuna inanılan mavi cam muska|Nazar boncuğu/Nazar
+N|b|Aladağlar'ın ve Gümüşler Manastırı'nın bulunduğu il|Niğde
+N|b|Akşehir'de türbesi bulunan, fıkralarıyla ünlü halk bilgesi|Nasreddin Hoca/Nasrettin Hoca
+N|b|21 Mart'ta kutlanan bahar bayramı|Nevruz/Nevroz
+N|b|Bursa'da adını bir su çiçeğinden alan ilçe ve çay|Nilüfer
+N|b|Kahvehanelerde içilen, su hazneli tütün içme aracı|Nargile
+N|b|Mardin'de Suriye sınırındaki, antik adı Nisibis olan ilçe|Nusaybin
+N|b|Gaziantep'te Zeugma antik kentinin bulunduğu ilçe|Nizip
+O|b|Fındığıyla ünlü, adı askeri bir kelime olan Karadeniz ili|Ordu
+O|b|Karatepe-Aslantaş Açık Hava Müzesi'nin bulunduğu il|Osmaniye
+O|b|Antalya'da Çıralı yakınındaki, ağaç evleriyle bilinen antik kent|Olimpos
+O|b|Boğaz kıyısında camisi ve kumpiriyle ünlü Beşiktaş semti|Ortaköy
+O|b|Trabzon'un, adı yalnızca iki harften oluşan ilçesi|Of
+O|b|Trabzon'un merkez ilçesinin adı|Ortahisar
+O|b|Erzurum'da, tespih yapımında kullanılan siyah taşıyla ünlü ilçe|Oltu
+O|b|Yazma ve tülbent kenarlarına iğne ya da tığla işlenen süsleme|Oya
+O|b|Eskişehir'de renkli tarihi evleriyle bilinen merkez ilçe|Odunpazarı
+O|b|Çukurova, Amik ve Harran gibi düz ve verimli araziler|Ova
+Ö|b|Fethiye'de yamaç paraşütüyle ünlü lagün plajı|Ölüdeniz
+Ö|b|İzmir'de Birgi köyü ve Bozdağ'ın bağlı olduğu ilçe|Ödemiş
+Ö|b|Arkeolojik kalıntıların bulunduğu alanlar için kullanılan resmi ad|Ören yeri/Ören
+Ö|b|Türkiye'de her yıl 24 Kasım'da kutlanan gün|Öğretmenler Günü
+Ö|b|Bir toplumun yerleşik gelenek ve görenekleri için kullanılan ikili söz|Örf ve adet/Örf ve âdet
+Ö|b|Olmayacak yerde bir şey aramak anlamındaki deyim|Öküzün altında buzağı aramak
+Ö|b|1933'ten 2013'e kadar okullarda her sabah okunan and|Öğrenci Andı/Andımız
+Ö|i|Muğla'da Akyaka'nın kıyısında bulunduğu körfez|Gökova
+Ö|i|Boğaz üzerindeki 15 Temmuz Şehitler ve Yavuz Sultan Selim'in ortak türü|Köprü
+Ö|i|Isparta, Burdur ve Eğirdir'in bulunduğu, çok sayıda gölüyle bilinen yöre|Göller Bölgesi
+P|b|Denizli'deki beyaz traverten basamakları|Pamukkale
+P|b|Antalya Kaş'ta, uzun kumsalı ve Likya meclis binasıyla bilinen antik kent|Patara
+P|b|Erzurum'daki ünlü kayak merkezi dağı|Palandöken
+P|b|Antalya Aksu'da bulunan Pamfilya antik kenti|Perge
+P|b|Beyoğlu'nun eski adı|Pera
+P|b|İstanbul Adalar'ın eski dönemlerdeki yaygın adı|Prens Adaları
+P|b|Ramazanda fırınlardan sıcak çıkan yuvarlak, yassı ekmek|Pide/Ramazan pidesi
+P|b|Ankara'da, Sakarya Meydan Muharebesi'nin geçtiği ilçe|Polatlı
+P|b|Kapadokya'daki erozyonla oluşmuş külah biçimli kaya oluşumları|Peri bacası/Peri bacaları
+P|b|Kocaeli'nin meşhur, ince tel tel şeker tatlısı|Pişmaniye
+R|b|Çayı ve Kaçkar Dağları'yla ünlü il|Rize
+R|b|Oruç tutulan mübarek ay|Ramazan
+R|b|Fatih'in İstanbul'un fethinden önce Boğaz'ın Avrupa yakasında yaptırdığı hisar|Rumeli Hisarı/Rumelihisarı
+R|b|Anason kokulu, suyla beyazlaşan geleneksel içki|Rakı
+R|b|Eminönü'ndeki, İznik çinileriyle ünlü Mimar Sinan camisi|Rüstem Paşa/Rüstem Paşa Camii
+R|b|Çoruh ve Köprüçay'da şişme botla yapılan akarsu sporu|Rafting
+R|b|Kanun ve yönetmeliklerin yayımlandığı resmi devlet yayını|Resmi Gazete/Resmî Gazete
+R|b|Hatay'da Cilvegözü Sınır Kapısı'nın bulunduğu ilçe|Reyhanlı
+R|b|Kandilli'de bulunan, depremleri izleyen kurum|Rasathane/Kandilli Rasathanesi
+R|b|Haliç kıyısında, ulaşım ve sanayi tarihine adanmış özel müze|Rahmi M. Koç Müzesi/Rahmi Koç Müzesi
+S|b|Mustafa Kemal'in 19 Mayıs 1919'da çıktığı şehir|Samsun
+S|b|Karabük'te, tarihi konaklarıyla UNESCO listesindeki ilçe|Safranbolu
+S|b|Türkiye'nin en kuzey ucunun bulunduğu il|Sinop
+S|b|Yüzölçümü bakımından Konya'dan sonra gelen ikinci büyük il|Sivas
+S|b|Adapazarı'nın merkez olduğu il|Sakarya
+S|b|Trabzon Maçka'da sarp kayalara oyulmuş manastır|Sümela/Sümela Manastırı
+S|b|Edirne'deki, Sinan'ın "ustalık eserim" dediği cami|Selimiye/Selimiye Camii
+S|b|Mavi Cami olarak da bilinen İstanbul camisi|Sultanahmet/Sultanahmet Camii
+S|b|Antalya Manavgat'taki, Apollon Tapınağı'yla ünlü antik kent|Side
+S|b|Bağlamanın diğer adı olan telli halk çalgısı|Saz
+Ş|b|Göbeklitepe'nin bulunduğu il|Şanlıurfa/Urfa
+Ş|b|Cudi Dağı'nın bulunduğu il|Şırnak
+Ş|b|İstanbul'da bezi ve feneriyle ünlü Karadeniz kıyısı ilçesi|Şile
+Ş|b|İzmir Selçuk'a bağlı, meyve şaraplarıyla ünlü köy|Şirince
+Ş|b|Ramazan Bayramı'nın halk arasındaki adı|Şeker Bayramı
+Ş|b|Bol paçalı, ağı düşük geleneksel pantolon|Şalvar
+Ş|b|Artvin'de Karagöl'ün bulunduğu ilçe|Şavşat
+Ş|b|Fenerbahçe'nin Kadıköy'deki stadyumu|Şükrü Saracoğlu/Şükrü Saracoğlu Stadyumu
+Ş|b|Mimar Sinan'ın "çıraklık eserim" dediği İstanbul camisi|Şehzade/Şehzade Camii/Şehzadebaşı Camii
+Ş|b|Mardin ve Tarsus'ta efsanesi anlatılan, yarı kadın yarı yılan varlık|Şahmaran
+T|b|Sümela Manastırı'nın bulunduğu il|Trabzon
+T|b|Kutsal Emanetler'in sergilendiği İstanbul sarayı|Topkapı/Topkapı Sarayı
+T|b|Türkiye'nin en büyük ikinci gölü olan sığ ve tuzlu göl|Tuz Gölü
+T|b|Köftesiyle ünlü Trakya ili|Tekirdağ
+T|b|Tahta atıyla ünlü, Çanakkale'deki antik kent|Truva/Troya/Troia
+T|b|Munzur Vadisi Milli Parkı'nın bulunduğu il|Tunceli
+T|b|UNESCO somut olmayan miras listesindeki, cezvede pişen içecek|Türk kahvesi
+T|b|Mersin'de Kleopatra Kapısı ve Saint Paul Kuyusu'yla bilinen ilçe|Tarsus
+T|b|Ballıca Mağarası ve kendi adını taşıyan kebabıyla bilinen il|Tokat
+T|b|Kahvehanelerde zarla oynanan, pulların kullanıldığı oyun|Tavla
+U|b|Bursa'daki kayak merkezi olan dağ|Uludağ
+U|b|Halısı ve Karun Hazinesi'yle bilinen Ege ili|Uşak
+U|b|Trabzon Çaykara'da, dağlarla çevrili ünlü yayla gölü|Uzungöl
+U|b|İzmir'de bağ evleri ve enginarıyla bilinen ilçe|Urla
+U|b|Ankara'nın tarihi merkezi, Birinci Meclis binasının bulunduğu semt|Ulus
+U|b|Edirne'de, Ergene üzerindeki çok kemerli Osmanlı köprüsüyle adını alan ilçe|Uzunköprü
+U|b|Nevşehir'de kale gibi yükselen dev kaya kütlesiyle bilinen kasaba|Uçhisar
+U|b|23 Nisan'da kutlanan bayramın tam adı|Ulusal Egemenlik ve Çocuk Bayramı
+U|b|Bağlama eşliğinde serbest ritimle söylenen türkü türü|Uzun hava
+U|b|Bursa'daki 20 kubbeli ünlü cami|Ulu Cami/Ulu Camii
+Ü|b|Nevşehir'e bağlı, kaya otelleriyle ünlü ilçe|Ürgüp
+Ü|b|Kız Kulesi'nin karşısındaki Anadolu Yakası ilçesi|Üsküdar
+Ü|b|Manisa'nın ünlü sultaniye çekirdeksiz ürünü|Üzüm
+Ü|b|Kaş'ta, Kekova batık şehrine tekne turlarının kalktığı köy|Üçağız
+Ü|b|Darülfünun'un bugünkü karşılığı olan yükseköğretim kurumu|Üniversite
+Ü|b|Dolandırıcı, hileci kişi için kullanılan argo söz|Üçkağıtçı
+Ü|i|1999 depreminde ağır hasar gören, aynı yıl il olan 81. il|Düzce
+Ü|i|Çinisi ve porseleniyle ünlü Ege ili|Kütahya
+Ü|i|Bodrum'da gün batımı ve balık restoranlarıyla bilinen koy|Gümüşlük
+Ü|i|Bağlama eşliğinde söylenen anonim halk ezgisi|Türkü
+V|b|Türkiye'nin en büyük gölü|Van/Van Gölü
+V|b|Hayır amacıyla mal ayırma geleneğinden doğan kurum|Vakıf
+V|b|Gözleri iki farklı renkte olabilen ünlü yerli kedi cinsi|Van kedisi
+V|b|Samsun'da, Köprülü vezirlerin adıyla anılan ilçe|Vezirköprü
+V|b|"... sağ olsun" sözüyle anılan yurt|Vatan
+V|b|Bozacısıyla ünlü İstanbul semti|Vefa
+V|b|Bir ilin en yüksek mülki amiri|Vali
+V|b|Erciyes, Hasandağı ve Nemrut'un ortak türü olan dağ|Volkan/Volkanik dağ
+V|b|"İl" kelimesinin Osmanlıca karşılığı|Vilayet
+V|b|İstanbul'da Kadıköy ile Karaköy arasında yolcu taşıyan geleneksel deniz taşıtı|Vapur
+Y|b|Türk bayrağında ayın yanındaki simge|Yıldız
+Y|b|Türkiye'nin ilk milli parkı olan Çamlık'ın bulunduğu il|Yozgat
+Y|b|Yüzölçümü en küçük il|Yalova
+Y|b|İstanbul'da Medusa başlı sütunlarıyla ünlü yeraltı sarnıcı|Yerebatan/Yerebatan Sarnıcı
+Y|b|Toroslarda yaz ve kış göç eden konar-göçer topluluk|Yörük/Yörükler
+Y|b|Karadeniz'de yazın sürülerle çıkılan yüksek otlak|Yayla
+Y|b|Ağaç kalıpla desen basılan, kenarına oya işlenen baş örtüsü|Yazma
+Y|b|Atatürk Havalimanı'nın bulunduğu İstanbul semti|Yeşilköy
+Y|b|Edirne Kırkpınar'da yapılan, pehlivanların yağlandığı güreş|Yağlı güreş
+Y|b|Boğaz kıyısındaki tarihi ahşap konak|Yalı
+Z|b|Kömür madenleriyle ünlü Batı Karadeniz ili|Zonguldak
+Z|b|Gaziantep'teki, Çingene Kızı mozaiğiyle ünlü antik kent|Zeugma
+Z|b|Ege'de efe ve kızanların oynadığı ağır halk oyunu|Zeybek
+Z|b|Davulla birlikte çalınan nefesli halk çalgısı|Zurna
+Z|b|Tokat'ta, Sezar'ın "Veni, vidi, vici" dediği yer olan ilçe|Zile
+Z|b|30 Ağustos'ta kutlanan bayram|Zafer Bayramı
+Z|b|Trabzon ile Gümüşhane arasındaki dağ geçidi ve tünel|Zigana
+Z|b|Ayvalık ve Edremit'in ünlü ağacı ve yağı|Zeytin
+Z|b|Avanos'a bağlı, açık hava müzesi olan Kapadokya vadisi|Zelve
+Z|b|Kökeni Mithat Paşa'nın memleket sandıklarına dayanan devlet bankası|Ziraat Bankası/Ziraat

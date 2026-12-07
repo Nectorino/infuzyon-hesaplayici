@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sn-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6e1426"/>
+      <stop offset="1" stop-color="#5a0f1e"/>
+    </linearGradient>
+    <linearGradient id="sn-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a0914"/>
+      <stop offset="1" stop-color="#1f040a"/>
+    </linearGradient>
+    <linearGradient id="sn-beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd66e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffd66e" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="sn-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd66e" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffd66e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sn-dots" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="4.5" cy="4.5" r="1.2" fill="#ff8a7a"/>
+    </pattern>
+    <pattern id="sn-folds" width="24" height="300" patternUnits="userSpaceOnUse">
+      <rect width="24" height="300" fill="#c8102e"/>
+      <rect x="15" width="9" height="300" fill="#8e0b20"/>
+      <rect x="2" width="3" height="300" fill="#e8445a"/>
+    </pattern>
+    <pattern id="sn-stripes" width="26" height="18" patternUnits="userSpaceOnUse">
+      <rect width="26" height="18" fill="#14183a"/>
+      <polygon points="0,18 9,0 22,0 13,18" fill="#f4efe6"/>
+    </pattern>
+    <path id="sn-curtain" d="M -10,0 H 112 C 104,62 78,118 44,158 C 56,200 64,250 66,300 H -10 Z"/>
+    <clipPath id="sn-bucket-clip">
+      <path d="M 278,138 L 342,138 L 332,228 L 288,228 Z"/>
+    </clipPath>
+    <circle id="sn-corn" r="9"/>
+    <circle id="sn-bulb" r="2.6"/>
+  </defs>
+
+  <!-- arka duvar -->
+  <rect width="400" height="300" fill="url(#sn-bg)"/>
+  <rect x="80" y="30" width="240" height="190" fill="url(#sn-dots)" opacity="0.1"/>
+
+  <!-- sahne zemini -->
+  <rect y="222" width="400" height="78" fill="url(#sn-floor)"/>
+  <rect y="222" width="400" height="6" fill="#7a1a2c"/>
+  <rect y="222" width="400" height="2" fill="#a8334a"/>
+  <g fill="#ffcf5a">
+    <use xlink:href="#sn-bulb" x="20" y="236"/>
+    <use xlink:href="#sn-bulb" x="50" y="236"/>
+    <use xlink:href="#sn-bulb" x="80" y="236"/>
+    <use xlink:href="#sn-bulb" x="110" y="236"/>
+    <use xlink:href="#sn-bulb" x="140" y="236"/>
+    <use xlink:href="#sn-bulb" x="170" y="236"/>
+    <use xlink:href="#sn-bulb" x="200" y="236"/>
+    <use xlink:href="#sn-bulb" x="230" y="236"/>
+    <use xlink:href="#sn-bulb" x="260" y="236"/>
+    <use xlink:href="#sn-bulb" x="290" y="236"/>
+    <use xlink:href="#sn-bulb" x="320" y="236"/>
+    <use xlink:href="#sn-bulb" x="350" y="236"/>
+    <use xlink:href="#sn-bulb" x="380" y="236"/>
+  </g>
+  <rect y="246" width="400" height="54" fill="#1c0309" opacity="0.5"/>
+
+  <!-- spot ışığı konisi -->
+  <polygon points="176,-4 224,-4 312,226 88,226" fill="url(#sn-beam)"/>
+  <polygon points="188,-4 212,-4 262,226 138,226" fill="#ffe7a3" opacity="0.1"/>
+  <ellipse cx="200" cy="226" rx="128" ry="16" fill="url(#sn-pool)"/>
+  <g fill="#fff2c4">
+    <circle cx="160" cy="70" r="1.4" opacity="0.8"/>
+    <circle cx="232" cy="52" r="1.1" opacity="0.7"/>
+    <circle cx="248" cy="110" r="1.5" opacity="0.6"/>
+    <circle cx="140" cy="128" r="1.1" opacity="0.7"/>
+    <circle cx="206" cy="30" r="1.3" opacity="0.8"/>
+    <circle cx="270" cy="160" r="1.2" opacity="0.5"/>
+    <circle cx="124" cy="182" r="1.3" opacity="0.5"/>
+  </g>
+
+  <!-- klaket gölgesi -->
+  <ellipse cx="184" cy="226" rx="74" ry="6" fill="#1a0207" opacity="0.6"/>
+
+  <!-- sinema klaketi -->
+  <g transform="translate(180,150) rotate(-6)">
+    <!-- gövde -->
+    <rect x="-74" y="-28" width="156" height="96" rx="5" fill="#0c0f26"/>
+    <rect x="-78" y="-32" width="156" height="96" rx="5" fill="#232850"/>
+    <rect x="-78" y="-32" width="156" height="3" rx="1.5" fill="#3b4380"/>
+    <rect x="-78" y="-32" width="3" height="92" rx="1.5" fill="#3b4380"/>
+    <!-- tebeşir çizgileri -->
+    <g stroke="#f4efe6" stroke-width="1.6" opacity="0.85">
+      <line x1="-70" y1="-4" x2="70" y2="-4"/>
+      <line x1="-70" y1="22" x2="70" y2="22"/>
+      <line x1="-70" y1="44" x2="70" y2="44"/>
+      <line x1="-24" y1="-4" x2="-24" y2="44"/>
+      <line x1="24" y1="-4" x2="24" y2="44"/>
+    </g>
+    <g fill="#f4efe6" opacity="0.45">
+      <rect x="-66" y="-22" width="58" height="5" rx="2.5"/>
+      <rect x="2" y="-22" width="30" height="5" rx="2.5"/>
+      <rect x="-64" y="8" width="30" height="4" rx="2"/>
+      <rect x="-16" y="8" width="32" height="4" rx="2"/>
+      <rect x="32" y="8" width="26" height="4" rx="2"/>
+      <rect x="-64" y="30" width="22" height="4" rx="2"/>
+      <rect x="-16" y="30" width="18" height="4" rx="2"/>
+      <rect x="32" y="30" width="30" height="4" rx="2"/>
+      <rect x="-66" y="52" width="80" height="4" rx="2"/>
+    </g>
+    <!-- alt çıta -->
+    <rect x="-74" y="-46" width="156" height="18" fill="#0c0f26"/>
+    <rect x="-78" y="-50" width="156" height="18" fill="url(#sn-stripes)"/>
+    <rect x="-78" y="-50" width="156" height="2" fill="#ffffff" opacity="0.35"/>
+    <!-- açık üst çıta -->
+    <g transform="rotate(-20,-78,-50)">
+      <rect x="-74" y="-68" width="156" height="18" fill="#0c0f26"/>
+      <rect x="-78" y="-72" width="156" height="18" fill="url(#sn-stripes)"/>
+      <rect x="-78" y="-72" width="156" height="2" fill="#ffffff" opacity="0.35"/>
+    </g>
+    <!-- menteşe -->
+    <circle cx="-72" cy="-50" r="6" fill="#8a8fa8"/>
+    <circle cx="-73" cy="-51" r="3.5" fill="#d9dbe6"/>
+  </g>
+
+  <!-- patlamış mısır kovası -->
+  <ellipse cx="292" cy="228" rx="34" ry="4" fill="#1a0207" opacity="0.6"/>
+  <g transform="translate(-20,0)">
+    <!-- mısırlar (arka) -->
+    <g fill="#e9b94f">
+      <use xlink:href="#sn-corn" x="288" y="132"/>
+      <use xlink:href="#sn-corn" x="304" y="124"/>
+      <use xlink:href="#sn-corn" x="320" y="122"/>
+      <use xlink:href="#sn-corn" x="336" y="132"/>
+    </g>
+    <g fill="#fff3d1">
+      <use xlink:href="#sn-corn" x="286" y="130"/>
+      <use xlink:href="#sn-corn" x="302" y="122"/>
+      <use xlink:href="#sn-corn" x="318" y="120"/>
+      <use xlink:href="#sn-corn" x="334" y="130"/>
+    </g>
+    <g fill="#f2c75e">
+      <use xlink:href="#sn-corn" x="296" y="138" transform="translate(2,2)"/>
+      <use xlink:href="#sn-corn" x="312" y="134" transform="translate(2,2)"/>
+      <use xlink:href="#sn-corn" x="328" y="138" transform="translate(2,2)"/>
+    </g>
+    <g fill="#fff8e6">
+      <use xlink:href="#sn-corn" x="296" y="138"/>
+      <use xlink:href="#sn-corn" x="312" y="134"/>
+      <use xlink:href="#sn-corn" x="328" y="138"/>
+    </g>
+    <g fill="#ffd66e">
+      <circle cx="299" cy="135" r="2"/>
+      <circle cx="315" cy="131" r="2"/>
+      <circle cx="321" cy="117" r="1.6"/>
+    </g>
+    <!-- kova -->
+    <g clip-path="url(#sn-bucket-clip)">
+      <rect x="270" y="130" width="80" height="110" fill="#f4efe6"/>
+      <g fill="#c8102e">
+        <polygon points="278,138 290,138 294,228 284,228"/>
+        <polygon points="303,138 316,138 316,228 305,228"/>
+        <polygon points="329,138 342,138 336,228 326,228"/>
+      </g>
+      <polygon points="332,138 350,138 350,240 322,240" fill="#5a0f1e" opacity="0.3"/>
+      <rect x="270" y="138" width="80" height="4" fill="#ffffff" opacity="0.5"/>
+    </g>
+    <rect x="275" y="136" width="70" height="7" rx="3" fill="#a80d27"/>
+    <rect x="275" y="136" width="70" height="2.5" rx="1.2" fill="#e8445a"/>
+  </g>
+
+  <!-- perdeler -->
+  <g>
+    <use xlink:href="#sn-curtain" fill="url(#sn-folds)"/>
+    <path d="M 112,0 C 104,62 78,118 44,158 C 56,200 64,250 66,300 H 50 C 48,250 40,200 30,158 C 62,116 88,60 94,0 Z" fill="#8e0b20"/>
+    <ellipse cx="44" cy="158" rx="14" ry="6" fill="#b8862a"/>
+    <ellipse cx="42" cy="156" rx="12" ry="4" fill="#f2c14e"/>
+  </g>
+  <g transform="translate(400,0) scale(-1,1)">
+    <use xlink:href="#sn-curtain" fill="url(#sn-folds)"/>
+    <use xlink:href="#sn-curtain" fill="#4a0815" opacity="0.28"/>
+    <path d="M 112,0 C 104,62 78,118 44,158 C 56,200 64,250 66,300 H 50 C 48,250 40,200 30,158 C 62,116 88,60 94,0 Z" fill="#7a0a1c"/>
+    <ellipse cx="44" cy="158" rx="14" ry="6" fill="#b8862a"/>
+    <ellipse cx="46" cy="156" rx="12" ry="4" fill="#f2c14e"/>
+  </g>
+
+  <!-- üst saçak -->
+  <path d="M 0,0 H 400 V 26 Q 375,46 350,26 Q 325,46 300,26 Q 275,46 250,26 Q 225,46 200,26 Q 175,46 150,26 Q 125,46 100,26 Q 75,46 50,26 Q 25,46 0,26 Z" fill="#8e0b20"/>
+  <path d="M 0,0 H 400 V 20 Q 375,40 350,20 Q 325,40 300,20 Q 275,40 250,20 Q 225,40 200,20 Q 175,40 150,20 Q 125,40 100,20 Q 75,40 50,20 Q 25,40 0,20 Z" fill="#c8102e"/>
+  <rect width="400" height="4" fill="#e8445a"/>
+  <rect y="9" width="400" height="2" fill="#f2c14e" opacity="0.8"/>
+  <g fill="#f2c14e">
+    <circle cx="25" cy="38" r="2.4"/>
+    <circle cx="75" cy="38" r="2.4"/>
+    <circle cx="125" cy="38" r="2.4"/>
+    <circle cx="175" cy="38" r="2.4"/>
+    <circle cx="225" cy="38" r="2.4"/>
+    <circle cx="275" cy="38" r="2.4"/>
+    <circle cx="325" cy="38" r="2.4"/>
+    <circle cx="375" cy="38" r="2.4"/>
+  </g>
+</svg>

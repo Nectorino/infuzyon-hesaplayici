@@ -1,0 +1,280 @@
+A|b|Dünyanın en büyük yağmur ormanının adını aldığı Güney Amerika nehri|Amazon
+A|b|Türkiye'nin başkenti|Ankara
+A|b|Yunanistan'ın başkenti, Akropolis'in bulunduğu şehir|Atina/Athens
+A|b|Güney Amerika'nın batı kıyısı boyunca uzanan, dünyanın en uzun sıradağları|And Dağları/Andlar/Andes
+A|b|Başkenti Kabil olan ülke|Afganistan
+A|b|Başkenti Buenos Aires olan ülke|Arjantin
+A|b|Güney Kutbu'nun bulunduğu, dünyanın en soğuk kıtası|Antarktika/Antarktida
+A|b|Türkiye'nin en yüksek dağı|Ağrı Dağı/Ağrı
+A|b|Başkenti Viyana olan ülke|Avusturya
+A|b|Avrupa ve Afrika ile Amerika kıtaları arasında kalan okyanus|Atlas Okyanusu/Atlantik
+B|b|Belçika'nın başkenti|Brüksel/Brussels
+B|b|Başkenti Sofya olan komşumuz|Bulgaristan
+B|b|Almanya'nın başkenti|Berlin
+B|b|Güney Amerika'nın en büyük ülkesi, resmi dili Portekizce|Brezilya
+B|b|İsviçre'nin başkenti|Bern
+B|b|Tuna'nın ikiye böldüğü Macaristan başkenti|Budapeşte/Budapest
+B|b|Tayland'ın başkenti|Bangkok
+B|b|İsveç, Finlandiya ve Estonya kıyılarındaki Kuzey Avrupa denizi|Baltık Denizi/Baltık
+B|b|Lübnan'ın başkenti|Beyrut
+B|b|Başkenti Dakka olan Güney Asya ülkesi|Bangladeş
+C|b|Başkentiyle aynı adı taşıyan, Afrika'nın en büyük yüzölçümlü ülkesi|Cezayir
+C|b|Kızılhaç'ın merkezinin bulunduğu, aynı adlı gölün kıyısındaki İsviçre şehri|Cenevre/Geneva
+C|b|Avrupa ile Afrika'yı ayıran, Akdeniz'i Atlas Okyanusu'na bağlayan boğaz|Cebelitarık Boğazı/Cebelitarık
+C|b|Endonezya'nın başkenti|Cakarta/Jakarta
+C|b|Kızıldeniz girişinde, başkentiyle aynı adı taşıyan küçük Afrika ülkesi|Cibuti/Djibouti
+C|b|Suudi Arabistan'ın Kızıldeniz kıyısındaki büyük liman şehri|Cidde/Jeddah
+C|b|Endonezya'nın en kalabalık adası|Cava/Java
+C|b|Galler'in başkenti|Cardiff
+C|b|Seyhan ile birlikte Çukurova'yı sulayan nehir|Ceyhan
+C|b|Kristof Kolomb'un doğduğu kuzeybatı İtalya liman şehri|Cenova/Genova
+Ç|b|Afrika'nın ortasında, gölüyle aynı adı taşıyan ülke|Çad
+Ç|b|Başkenti Pekin olan ülke|Çin
+Ç|b|Başkenti Prag olan ülke|Çekya/Çek Cumhuriyeti
+Ç|b|Adana'nın bulunduğu, Türkiye'nin en verimli ovalarından biri|Çukurova
+Ç|b|Gelibolu Yarımadası'nın karşısında, boğaza adını veren il|Çanakkale
+Ç|b|Yağışın çok az olduğu, bitki örtüsünden yoksun kurak alan|Çöl
+Ç|b|Artvin'den geçip Gürcistan'da Karadeniz'e dökülen hızlı akışlı nehir|Çoruh
+Ç|b|1986'daki nükleer kazayla bilinen Ukrayna kenti|Çernobil/Chernobyl
+Ç|b|Başkenti Grozni olan, Rusya'ya bağlı Kafkas cumhuriyeti|Çeçenistan
+Ç|b|Hitit başkenti Hattuşa'nın kalıntılarının bulunduğu il|Çorum
+D|b|Nehrin denize döküldüğü yerde oluşan üçgen biçimli alan|Delta
+D|b|Başkenti Kopenhag olan ülke|Danimarka
+D|b|Fırat ile birlikte Mezopotamya'yı sulayan nehir|Dicle
+D|b|İrlanda'nın başkenti|Dublin
+D|b|Bangladeş'in başkenti|Dakka/Dhaka
+D|b|Burç Halife'nin bulunduğu Birleşik Arap Emirlikleri şehri|Dubai/Dubay
+D|b|Katar'ın başkenti|Doha
+D|b|Hispanyola adasını Haiti ile paylaşan ülke|Dominik Cumhuriyeti/Dominik
+D|b|Kara surlarıyla ünlü, Dicle kıyısındaki Güneydoğu ili|Diyarbakır
+D|b|Senegal'in başkenti|Dakar
+E|b|Dünyanın en yüksek dağı|Everest
+E|b|Dünyayı kuzey ve güney yarımkürelere ayıran hayali çizgi|Ekvator
+E|b|Galapagos Adaları'nın bağlı olduğu, başkenti Quito olan ülke|Ekvador
+E|b|Başkenti Tallinn olan Baltık ülkesi|Estonya
+E|b|Başkenti Addis Ababa olan Doğu Afrika ülkesi|Etiyopya
+E|b|Sicilya'daki, Avrupa'nın en yüksek etkin yanardağı|Etna
+E|b|Başkenti Erivan olan komşumuz|Ermenistan
+E|b|Türkiye ile Yunanistan arasındaki adalarla dolu deniz|Ege Denizi/Ege
+E|b|Selimiye Camii'nin bulunduğu, Yunanistan ve Bulgaristan'a sınır il|Edirne
+E|b|Kayseri'deki sönmüş volkanik dağ|Erciyes
+F|b|Başkenti Helsinki olan ülke|Finlandiya
+F|b|Başkenti Paris olan ülke|Fransa
+F|b|Başkenti Manila olan ada ülkesi|Filipinler
+F|b|Erzurum'dan doğup Dicle ile birleşerek Basra Körfezi'ne dökülen nehir|Fırat
+F|b|Japonya'nın en yüksek dağı|Fuji/Fujiyama
+F|b|Norveç kıyılarında buzulların oyduğu derin ve dik yamaçlı koy|Fiyort/Fjord
+F|b|Rönesans'ın beşiği, Arno kıyısındaki İtalyan şehri|Floransa/Firenze
+F|b|ABD'nin güneydoğusundaki, Miami'nin bulunduğu yarımada eyaleti|Florida
+F|b|Başkenti Suva olan Pasifik ada ülkesi|Fiji
+F|b|Başkenti Rabat olan Kuzey Afrika ülkesi|Fas
+G|b|Başkenti Tiflis olan komşumuz|Gürcistan
+G|b|Başkenti Akra olan Batı Afrika ülkesi|Gana
+G|b|Danimarka'ya bağlı, dünyanın en büyük adası|Grönland
+G|b|Moğolistan ile Çin arasında uzanan büyük Asya çölü|Gobi
+G|b|Hindistan'ın kutsal saydığı, Varanasi'den geçen nehir|Ganj/Ganges
+G|b|İskoçya'nın en kalabalık şehri|Glasgow
+G|b|Darwin'in incelemeleriyle ünlü, Ekvador'a bağlı adalar|Galapagos
+G|b|Başkentlerinden biri Pretorya olan, kıtanın en güneyindeki ülke|Güney Afrika/Güney Afrika Cumhuriyeti
+G|b|Peri bacaları ve kaya kiliseleriyle ünlü Nevşehir'deki açık hava müzesi|Göreme
+G|b|Colorado Nehri'nin oyduğu, ABD'nin Arizona eyaletindeki dev kanyon|Grand Kanyon/Büyük Kanyon
+H|b|Everest'in bulunduğu sıradağlar|Himalaya/Himalayalar
+H|b|Başkenti Yeni Delhi olan ülke|Hindistan
+H|b|Başkenti Amsterdam olan, lalesi ve yel değirmenleriyle ünlü ülke|Hollanda
+H|b|Başkenti Zagreb olan ülke|Hırvatistan
+H|b|1945'te üzerine ilk atom bombası atılan Japon şehri|Hiroşima/Hiroshima
+H|b|Kanada'nın kuzeyindeki büyük iç deniz niteliğindeki körfez|Hudson Körfezi/Hudson
+H|b|ABD'nin Pasifik Okyanusu'ndaki ada eyaleti|Hawaii/Havai
+H|b|Hispanyola adasını Dominik Cumhuriyeti ile paylaşan ülke|Haiti
+H|b|Dünyanın en büyük gölü sayılan, Azerbaycan ile İran'ın kıyısı olduğu iç deniz|Hazar Denizi/Hazar
+H|b|Afrika, Asya ve Avustralya arasındaki okyanus|Hint Okyanusu
+I|b|Başkenti Bağdat olan ülke|Irak
+I|b|Gül yağı ve halısıyla ünlü Göller Bölgesi ili|Isparta
+I|b|Ağrı Dağı eteğinde, Ermenistan, Nahçıvan ve İran'a sınır il|Iğdır
+I|b|Büyük akarsu, nehir anlamındaki Türkçe sözcük|Irmak
+I|b|Yerden çıkan sıcak su kaynağı ve kaplıca|Ilıca
+I|b|Aksaray'da, Melendiz Çayı'nın oyduğu kaya kiliseli vadi|Ihlara Vadisi/Ihlara
+I|b|Kastamonu ile Çankırı arasında kayak merkeziyle bilinen dağ|Ilgaz Dağı/Ilgaz
+I|b|Ne çok sıcak ne çok soğuk olan iklimi niteleyen sözcük|Ilıman
+I|b|Kırgızistan'daki, kışın donmayan büyük dağ gölü|Issık Göl/Isık Göl
+I|i|Başkenti Bişkek olan Orta Asya ülkesi|Kırgızistan
+İ|b|Başkenti Reykjavik olan ada ülkesi|İzlanda
+İ|b|Başkenti Roma olan çizme biçimli ülke|İtalya
+İ|b|Başkenti Madrid olan ülke|İspanya
+İ|b|Başkenti Tahran olan komşumuz|İran
+İ|b|Başkenti Stockholm olan ülke|İsveç
+İ|b|Başkenti Bern olan, Alpler'deki ülke|İsviçre
+İ|b|Başkenti Edinburgh olan, Birleşik Krallık'a bağlı ülke|İskoçya
+İ|b|Türkiye'nin üçüncü büyük şehri, Ege'nin incisi|İzmir
+İ|b|Avrupa ve Asya'ya yayılan, Türkiye'nin en kalabalık şehri|İstanbul
+İ|b|Pakistan boyunca akıp Arap Denizi'ne dökülen nehir|İndus/Sind
+J|b|Usain Bolt'un ülkesi, başkenti Kingston|Jamaika
+J|b|Başkenti Tokyo olan ada ülkesi|Japonya
+J|b|Yer altındaki doğal ısıdan elde edilen enerji türü|Jeotermal
+J|b|Güney Afrika'nın en kalabalık şehri|Johannesburg
+J|b|Yer kabuğunun yapısını ve oluşumunu inceleyen bilim|Jeoloji
+J|b|Manş Denizi'nde, İngiliz Kraliyetine bağlı ada|Jersey
+J|b|Japonya ile Kore Yarımadası arasındaki deniz|Japon Denizi
+J|b|Fransa ile İsviçre sınırında uzanan, bir jeolojik devreye adını veren dağlar|Jura Dağları/Jura
+J|i|Başkenti Niamey olan, adını bir nehirden alan Batı Afrika ülkesi|Nijer
+J|i|Afrika'nın en kalabalık ülkesi, başkenti Abuja|Nijerya
+K|b|Afrika'nın en yüksek dağı|Kilimanjaro/Kilimancaro
+K|b|Başkenti Ottawa olan ülke|Kanada
+K|b|Mısır'ın başkenti|Kahire/Cairo
+K|b|Türkiye'nin kuzeyindeki deniz|Karadeniz
+K|b|Başkenti Nairobi olan Doğu Afrika ülkesi|Kenya
+K|b|Başkenti Astana olan, denize kıyısı olmayan en büyük ülke|Kazakistan
+K|b|Türkiye sınırları içinde doğup dökülen en uzun nehir|Kızılırmak
+K|b|Afrika ile Arap Yarımadası arasındaki deniz|Kızıldeniz
+K|b|Başkenti Havana olan Karayip ada ülkesi|Küba
+K|b|Danimarka'nın başkenti|Kopenhag/Copenhagen
+L|b|Portekiz'in başkenti|Lizbon
+L|b|Birleşik Krallık'ın başkenti, Thames kıyısında|Londra/London
+L|b|Başkenti Beyrut olan ülke|Lübnan
+L|b|Peru'nun başkenti|Lima
+L|b|Başkenti Trablus olan Kuzey Afrika ülkesi|Libya
+L|b|Başkenti Vilnius olan Baltık ülkesi|Litvanya
+L|b|Başkenti Riga olan Baltık ülkesi|Letonya
+L|b|İsrail ile Ürdün arasında, karaların en alçak noktasındaki tuzlu göl|Lut Gölü/Ölü Deniz
+L|b|Kıyı okunun denizden ayırdığı sığ göl|Lagün/Kıyı set gölü
+L|b|Belçika, Fransa ve Almanya arasındaki küçük grandükalık|Lüksemburg
+M|b|Lemurlarıyla ünlü, Afrika'nın doğusundaki dev ada|Madagaskar
+M|b|Başkenti Budapeşte olan ülke|Macaristan
+M|b|Rusya'nın başkenti|Moskova/Moscow
+M|b|İspanya'nın başkenti|Madrid
+M|b|Alpler'in en yüksek dağı|Mont Blanc/Mont Blan
+M|b|Dicle ile Fırat arasında kalan tarihi bölge|Mezopotamya
+M|b|New Orleans'tan geçip Meksika Körfezi'ne dökülen ABD nehri|Mississippi/Missisipi
+M|b|Başkenti Ulan Batur olan ülke|Moğolistan
+M|b|Akdeniz'de, başkenti Valletta olan ada ülkesi|Malta
+M|b|Başkenti Meksiko olan Kuzey Amerika ülkesi|Meksika
+N|b|Dünyanın en uzun nehri olarak bilinen Afrika nehri|Nil
+N|b|Başkenti Oslo olan ülke|Norveç
+N|b|Başkenti Katmandu olan Himalaya ülkesi|Nepal
+N|b|ABD ile Kanada sınırındaki ünlü şelale|Niagara/Niyagara
+N|b|Vezüv yanardağının eteğindeki güney İtalya liman şehri|Napoli/Naples
+N|b|Kenya'nın başkenti|Nairobi
+N|b|Başkenti Windhoek olan, aynı adlı çöle sahip Afrika ülkesi|Namibya
+N|b|Zirvesindeki dev heykel başlarıyla ünlü Adıyaman'daki dağ|Nemrut Dağı/Nemrut
+N|b|Başkenti Managua olan Orta Amerika ülkesi|Nikaragua
+N|b|Azerbaycan'a bağlı, Türkiye'ye sınır özerk cumhuriyet|Nahçıvan
+O|b|Avustralya ve Yeni Zelanda'nın bulunduğu kıta bölgesi|Okyanusya
+O|b|Norveç'in başkenti|Oslo
+O|b|Kanada'nın başkenti|Ottawa/Otava
+O|b|Kıtaları çevreleyen çok geniş tuzlu su kütlesi|Okyanus
+O|b|Çevresine göre alçakta kalan, düz ve geniş arazi|Ova
+O|b|Venezuela'nın en büyük nehri|Orinoko/Orinoco
+O|b|Yunan mitolojisinde tanrıların yurdu, Yunanistan'ın en yüksek dağı|Olimpos/Olympos
+O|b|Toronto'nun kıyısında bulunduğu Büyük Göl|Ontario Gölü/Ontario
+O|b|Ukrayna'nın Karadeniz kıyısındaki en büyük liman şehri|Odessa/Odesa
+O|b|Kalkerli arazide yer altının çökmesiyle oluşan derin çukur, Konya'da sık görülür|Obruk
+Ö|b|Başkenti Taşkent olan Orta Asya ülkesi|Özbekistan
+Ö|b|Fethiye'deki, lagünüyle ünlü plaj ve tatil yeri|Ölüdeniz
+Ö|b|Danimarka ile İsveç'i ayıran, üzerinde köprü bulunan boğaz|Öresund/Sund
+Ö|b|Göktürklerin kutsal saydığı, bugünkü Moğolistan'daki yurt|Ötüken
+Ö|b|Haritadaki uzunluğun gerçek uzunluğa oranı|Ölçek
+Ö|b|Anadolu, Mezopotamya ve Arap Yarımadası'nı kapsayan bölgeye verilen ad|Ön Asya
+Ö|i|Ünlü gotik katedrali olan, Ren kıyısındaki Alman şehri|Köln/Cologne
+Ö|i|İsveç'in batı kıyısındaki en büyük liman şehri|Göteborg/Gothenburg
+Ö|i|Eski yerleşim kalıntılarının üst üste birikmesiyle oluşan tepe|Höyük
+Ö|i|Kara içindeki çukurlukta biriken durgun su kütlesi|Göl
+P|b|Dünyanın en büyük okyanusu|Pasifik/Büyük Okyanus
+P|b|Fransa'nın başkenti|Paris
+P|b|Başkenti İslamabad olan ülke|Pakistan
+P|b|Başkenti Lima olan, Machu Picchu'nun bulunduğu ülke|Peru
+P|b|Başkenti Varşova olan ülke|Polonya
+P|b|Çin'in başkenti|Pekin/Beijing
+P|b|Başkenti Lizbon olan ülke|Portekiz
+P|b|Çekya'nın başkenti|Prag/Praha
+P|b|Atlas ve Büyük okyanusları birleştiren kanalın bulunduğu ülke|Panama
+P|b|İspanya ile Fransa arasındaki sıradağlar|Pireneler/Pirene Dağları
+R|b|Yüzölçümü en büyük ülke|Rusya
+R|b|İtalya'nın başkenti|Roma
+R|b|Başkenti Bükreş olan ülke|Romanya
+R|b|İsviçre Alpleri'nden doğup Almanya ve Hollanda'dan geçen nehir|Ren/Rhein
+R|b|Fas'ın başkenti|Rabat
+R|b|Şeker Somunu Dağı ve Kurtarıcı İsa heykeliyle ünlü Brezilya şehri|Rio de Janeiro/Rio
+R|b|Letonya'nın başkenti|Riga
+R|b|Suudi Arabistan'ın başkenti|Riyad/Riyadh
+R|b|Başkenti Kigali olan Doğu Afrika ülkesi|Ruanda
+R|b|Çay bahçeleriyle ünlü Doğu Karadeniz ili|Rize
+S|b|Dünyanın en büyük sıcak çölü|Sahra/Sahara
+S|b|Başkenti Riyad olan ülke|Suudi Arabistan
+S|b|Başkenti Şam olan komşumuz|Suriye
+S|b|Başkenti Belgrad olan Balkan ülkesi|Sırbistan
+S|b|Bulgaristan'ın başkenti|Sofya
+S|b|Rusya'nın Ural Dağları'nın doğusundaki uçsuz bucaksız bölgesi|Sibirya
+S|b|Başkenti Mogadişu olan Afrika Boynuzu ülkesi|Somali
+S|b|İtalya'nın güneyindeki, Akdeniz'in en büyük adası|Sicilya
+S|b|Güney Kore'nin başkenti|Seul/Seoul
+S|b|Başkenti Dakar olan Batı Afrika ülkesi|Senegal
+Ş|b|And Dağları boyunca uzanan, upuzun Güney Amerika ülkesi|Şili
+Ş|b|Suriye'nin başkenti|Şam
+Ş|b|Michigan Gölü kıyısındaki büyük ABD şehri|Şikago/Chicago
+Ş|b|Çin'in en kalabalık şehri, büyük liman kenti|Şanghay/Shanghai
+Ş|b|Akarsuyun yüksekten döküldüğü yer|Şelale
+Ş|b|Göbeklitepe'nin bulunduğu il|Şanlıurfa/Urfa
+Ş|b|Mısır'ın Sina Yarımadası'ndaki ünlü tatil şehri|Şarm El-Şeyh
+Ş|b|İstanbul'un Karadeniz kıyısındaki, bezi ve feneriyle ünlü ilçesi|Şile
+Ş|b|Cudi Dağı'nın bulunduğu, Irak sınırındaki il|Şırnak
+Ş|i|Hindistan ile Pakistan arasında paylaşılamayan dağlık bölge|Keşmir/Kaşmir
+T|b|Antik Kartaca'nın kalıntılarını barındıran Kuzey Afrika ülkesi|Tunus
+T|b|Japonya'nın başkenti|Tokyo
+T|b|İran'ın başkenti|Tahran
+T|b|Gürcistan'ın başkenti|Tiflis
+T|b|Almanya'dan doğup Karadeniz'e dökülen, Avrupa'nın ikinci uzun nehri|Tuna
+T|b|Başkenti Bangkok olan ülke|Tayland
+T|b|Başkenti Duşanbe olan Orta Asya ülkesi|Tacikistan
+T|b|Çin'deki, dünyanın en yüksek platosu|Tibet
+T|b|Kilimanjaro'nun bulunduğu Doğu Afrika ülkesi|Tanzanya
+T|b|Akdeniz kıyısına paralel uzanan Güney Anadolu sıradağları|Toroslar/Toros Dağları
+U|b|Başkenti Kiev olan ülke|Ukrayna
+U|b|Moğolistan'ın başkenti|Ulan Batur
+U|b|Başkenti Maskat olan Arap Yarımadası ülkesi|Umman
+U|b|Başkenti Kampala olan Doğu Afrika ülkesi|Uganda
+U|b|Avrupa ile Asya arasında doğal sınır kabul edilen sıradağlar|Ural Dağları/Urallar
+U|b|Başkenti Montevideo olan Güney Amerika ülkesi|Uruguay
+U|b|Bursa'daki kayak merkeziyle ünlü dağ|Uludağ
+U|b|İran'ın kuzeybatısındaki büyük tuzlu göl|Urmiye Gölü/Urmiye
+U|b|Çin, Japonya ve Kore'yi kapsayan Asya bölgesine verilen ad|Uzak Doğu
+U|b|Avustralya'nın ortasındaki dev kızıl kaya kütlesi|Uluru/Ayers Kayası
+Ü|b|Afrika'nın güneyindeki ünlü burun, eski adı Fırtınalar Burnu|Ümit Burnu
+Ü|b|Başkenti Amman olan ülke|Ürdün
+Ü|b|Kapadokya'da, Nevşehir'e bağlı turistik ilçe|Ürgüp
+Ü|b|İstanbul'un Anadolu yakasında, Kız Kulesi'nin karşısındaki ilçe|Üsküdar
+Ü|i|Başkenti Aşkabat olan Orta Asya ülkesi|Türkmenistan
+Ü|i|Akdeniz'i Kızıldeniz'e bağlayan Mısır'daki kanal|Süveyş Kanalı/Süveyş
+Ü|i|Çinileriyle ünlü İç Batı Anadolu ili|Kütahya
+Ü|i|Oktoberfest'iyle ünlü, Bavyera'nın başkenti olan Alman şehri|Münih/München
+Ü|i|Romanya'nın başkenti|Bükreş/Bucharest
+Ü|i|Antalya'da denize doğrudan dökülen ünlü şelale|Düden Şelalesi/Düden
+V|b|Dünyanın en yüksek şelalesi Angel'ın bulunduğu ülke|Venezuela
+V|b|Başkenti Hanoi olan ülke|Vietnam
+V|b|Polonya'nın başkenti|Varşova/Warszawa
+V|b|Avusturya'nın başkenti|Viyana/Wien
+V|b|Afrika'nın en büyük gölü, Nil'in kaynaklarından|Victoria Gölü/Viktorya Gölü
+V|b|MS 79'da Pompeii'yi kül altında bırakan yanardağ|Vezüv/Vesuvius
+V|b|Hazar Denizi'ne dökülen, Avrupa'nın en uzun nehri|Volga
+V|b|Çölde suyun bulunduğu yeşil alan|Vaha
+V|b|Papalığın merkezi, dünyanın en küçük ülkesi|Vatikan
+V|b|Türkiye'nin en büyük gölü|Van Gölü/Van
+Y|b|Ege'nin karşı kıyısındaki komşumuz|Yunanistan
+Y|b|Başkenti Wellington olan ada ülkesi|Yeni Zelanda
+Y|b|Başkenti Sana olan Arap Yarımadası ülkesi|Yemen
+Y|b|Hindistan'ın başkenti|Yeni Delhi
+Y|b|Asya'nın en uzun nehri, Çin'den geçer|Yangtze/Yangçe/Çang Ciang
+Y|b|Magmanın yeryüzüne çıkmasıyla oluşan dağ|Yanardağ/Volkan
+Y|b|Üç tarafı denizlerle çevrili kara parçası|Yarımada
+Y|b|Gayzerleriyle ünlü, dünyanın ilk milli parkı olan ABD parkı|Yellowstone
+Y|b|Yazın hayvan otlatmak için çıkılan yüksek otlak|Yayla
+Y|b|Grönland'dan sonra dünyanın en büyük ikinci adası|Yeni Gine
+Z|b|Victoria Şelalesi'ni Zambiya ile paylaşan ülke|Zimbabve/Zimbabwe
+Z|b|Başkenti Lusaka olan Afrika ülkesi|Zambiya/Zambia
+Z|b|Hırvatistan'ın başkenti|Zagreb
+Z|b|Taşkömürü madenleriyle ünlü Batı Karadeniz ili|Zonguldak
+Z|b|Tanzanya'ya bağlı, baharatlarıyla ünlü Hint Okyanusu adası|Zanzibar
+Z|b|İsviçre'nin en kalabalık şehri|Zürih/Zürich
+Z|b|Dağın en yüksek noktası|Zirve
+Z|b|Kongo Demokratik Cumhuriyeti'nin 1971-1997 arasındaki adı|Zaire
+Z|b|İran'ın batısında uzanan büyük sıradağlar|Zagros Dağları/Zagros
+Z|b|Victoria Şelalesi'ni oluşturan, Hint Okyanusu'na dökülen Afrika nehri|Zambezi

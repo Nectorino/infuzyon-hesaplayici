@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harf Çemberi — Plak</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ok:#18c473; --bad:#ff3d5e; --pas:#ffc83a; --cur:#ff5a4e;
+    --cream:#f6eedb; --vinyl:#0a0f2e;
+    --spin: 900ms cubic-bezier(.3,1.45,.5,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    min-height:100%;
+    background:radial-gradient(circle at 50% 40%, #1533c4 0%, #0e2496 75%);
+    display:flex;align-items:center;justify-content:center;
+    font-family:"Nunito",system-ui,sans-serif;color:var(--cream);
+    padding:16px;
+  }
+  .stage{width:min(100%,560px);display:flex;flex-direction:column;align-items:center;gap:14px}
+  .ring{
+    position:relative;width:100%;aspect-ratio:1/1;container-type:inline-size;
+    -webkit-user-select:none;user-select:none;
+  }
+  .layer{position:absolute;inset:0;width:100%;height:100%}
+  .spin{transform-origin:50% 50%;transition:transform var(--spin);will-change:transform}
+
+  /* disk shadow (static) */
+  .shadow{position:absolute;left:5%;top:6.5%;width:90%;height:90%;border-radius:50%;
+    background:radial-gradient(circle, rgba(3,8,50,.55) 55%, rgba(3,8,50,0) 71%);}
+
+  /* timer scale ticks */
+  .tick{transition:opacity .5s linear}
+  .tick.off{opacity:.13}
+
+  /* letters */
+  .letters{pointer-events:none}
+  .L{position:absolute;width:0;height:0}
+  .L .u{position:absolute;left:0;top:0;transform-origin:0 0;transition:transform var(--spin);will-change:transform}
+  .L .g{display:block;transform:translate(-50%,-52%);
+    font-family:"Baloo 2",sans-serif;font-weight:800;font-size:6.6cqw;line-height:1;
+    color:var(--cream);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+  .L.ok .g{color:var(--ok)}
+  .L.bad .g{color:var(--bad)}
+  .L.pas .g{color:var(--pas)}
+  .L.cur .g{color:#fff;transform:translate(-50%,-52%) scale(1.18)}
+
+  /* window bump */
+  .win{transform-origin:50% 14%}
+  .win.bump{animation:bump .5s ease-out}
+  @keyframes bump{0%{transform:scale(1)}35%{transform:scale(1.07)}100%{transform:scale(1)}}
+
+  /* center label */
+  .label{position:absolute;left:50%;top:50%;width:40%;height:40%;transform:translate(-50%,-50%);
+    border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;color:#fff;pointer-events:none}
+  .lab-k{font-weight:900;font-size:2.3cqw;letter-spacing:.32em;opacity:.8;margin-top:1cqw;padding-left:.32em}
+  .big{position:relative;height:17cqw;width:100%;overflow:hidden}
+  .big span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    font-family:"Baloo 2",sans-serif;font-weight:800;font-size:19cqw;line-height:1;padding-top:2.6cqw}
+  .big .in{animation:inL .55s cubic-bezier(.3,1.5,.5,1) both .25s}
+  .big .out{animation:outL .3s ease-in both}
+  @keyframes inL{from{transform:translateY(60%) scale(.6);opacity:0}to{transform:none;opacity:1}}
+  @keyframes outL{to{transform:translateY(-60%) scale(.7);opacity:0}}
+  .mode{font-weight:800;font-size:3.1cqw;margin-top:-.4cqw}
+  .time{margin-top:1.1cqw;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:4.6cqw;line-height:1;
+    background:rgba(10,15,46,.28);border-radius:99px;padding:.7cqw 2.2cqw .3cqw}
+  .time small{font-size:2.6cqw;opacity:.7;font-weight:800}
+
+  /* footer */
+  .foot{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+  .cnt{display:flex;align-items:center;gap:6px;background:rgba(10,15,46,.35);border-radius:99px;
+    padding:5px 12px 5px 6px;font-weight:800;font-size:14px}
+  .cnt b{font-family:"Baloo 2",sans-serif;font-size:17px;line-height:1;min-width:1ch;text-align:right}
+  .dot{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-size:11px;color:#0a0f2e;font-weight:900}
+  .btn{font:800 13px "Nunito",sans-serif;color:var(--vinyl);background:var(--cream);border:0;border-radius:99px;
+    padding:8px 16px;cursor:pointer;box-shadow:0 3px 0 rgba(0,0,0,.25);transition:transform .12s}
+  .btn:active{transform:translateY(2px)}
+
+  @media (prefers-reduced-motion: reduce){
+    .spin,.L .u,.L .g,.tick{transition:none!important}
+    .win.bump,.big .in,.big .out{animation:none!important}
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="ring" id="ring">
+    <div class="shadow"></div>
+    <svg class="layer" id="scale" viewBox="0 0 1000 1000" aria-hidden="true"></svg>
+    <svg class="layer spin" id="disk" viewBox="0 0 1000 1000" aria-hidden="true"></svg>
+    <svg class="layer" id="fixed" viewBox="0 0 1000 1000" aria-hidden="true"></svg>
+    <div class="layer spin letters" id="letters"></div>
+    <div class="label" id="label">
+      <div class="lab-k">SIRADAKİ</div>
+      <div class="big" id="big"><span class="in">G</span></div>
+      <div class="mode" id="mode">ile başlar</div>
+      <div class="time" id="time">2:26 <small>/ 4:00</small></div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="cnt"><span class="dot" style="background:var(--ok)">✓</span><b id="nOk">0</b> doğru</div>
+    <div class="cnt"><span class="dot" style="background:var(--bad)">✕</span><b id="nBad">0</b> yanlış</div>
+    <div class="cnt"><span class="dot" style="background:var(--pas)">↷</span><b id="nPas">0</b> pas</div>
+    <button class="btn" id="next">Sonraki harf ›</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  const NS='http://www.w3.org/2000/svg';
+  const AL='A B C Ç D E F G H I İ J K L M N O Ö P R S Ş T U Ü V Y Z'.split(' ');
+  const N=AL.length, STEP=360/N, C=500;
+  const R_LET=362, R_TAB=433, R_DISK=452;
+  const COL={ok:'#18c473',bad:'#ff3d5e',pas:'#ffc83a',cur:'#ff5a4e'};
+  const TOTAL=240; let remain=146;
+
+  const st=AL.map(()=> 'empty');
+  ['A','B','Ç','E'].forEach(l=>st[AL.indexOf(l)]='ok');
+  ['C','F'].forEach(l=>st[AL.indexOf(l)]='bad');
+  st[AL.indexOf('D')]='pas';
+  let cur=AL.indexOf('G'); st[cur]='cur';
+  let rot=-cur*STEP;
+
+  const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;};
+  const pt=(r,deg)=>{const t=(deg-90)*Math.PI/180;return [C+r*Math.cos(t),C+r*Math.sin(t)];};
+  const arc=(r,a0,a1)=>{const [x0,y0]=pt(r,a0),[x1,y1]=pt(r,a1);return `M${x0.toFixed(2)} ${y0.toFixed(2)} A${r} ${r} 0 0 1 ${x1.toFixed(2)} ${y1.toFixed(2)}`;};
+
+  /* ---- fixed timer scale: 60 ticks, 4 s each ---- */
+  const scale=document.getElementById('scale');
+  const ticks=[];
+  for(let k=0;k<60;k++){
+    const big=k%5===0;
+    const [x0,y0]=pt(big?466:472,k*6),[x1,y1]=pt(494,k*6);
+    ticks.push(el('line',{x1:x0,y1:y0,x2:x1,y2:y1,stroke:'#f6eedb','stroke-width':big?7:4.5,'stroke-linecap':'round',class:'tick'},scale));
+  }
+
+  /* ---- rotating vinyl disk ---- */
+  const disk=document.getElementById('disk');
+  const defs=el('defs',{},disk);
+  const rg=el('radialGradient',{id:'vg'},defs);
+  el('stop',{offset:'0','stop-color':'#151c4d'},rg);
+  el('stop',{offset:'.75','stop-color':'#0b1034'},rg);
+  el('stop',{offset:'1','stop-color':'#060a24'},rg);
+  el('circle',{cx:C,cy:C,r:R_DISK,fill:'url(#vg)'},disk);
+  // grooves
+  for(let r=212;r<=305;r+=6.5) el('circle',{cx:C,cy:C,r,fill:'none',stroke:'#8fa2ff','stroke-opacity':(r%13<6.5?.09:.05),'stroke-width':1.6},disk);
+  for(let r=404;r<=418;r+=5) el('circle',{cx:C,cy:C,r,fill:'none',stroke:'#8fa2ff','stroke-opacity':.07,'stroke-width':1.4},disk);
+  el('circle',{cx:C,cy:C,r:R_DISK-1.5,fill:'none',stroke:'#2a3576','stroke-width':3},disk);
+  // notches between slots (combination-dial feel)
+  for(let i=0;i<N;i++){
+    const a=(i+.5)*STEP; const [x0,y0]=pt(R_DISK-16,a),[x1,y1]=pt(R_DISK-2,a);
+    el('line',{x1:x0,y1:y0,x2:x1,y2:y1,stroke:'#f6eedb','stroke-opacity':.35,'stroke-width':3,'stroke-linecap':'round'},disk);
+  }
+  // start marker near A (on the rim, before A)
+  // status tabs
+  const tabs=AL.map((_,i)=>el('path',{d:arc(R_TAB,i*STEP-4.4,i*STEP+4.4),fill:'none','stroke-width':13,'stroke-linecap':'round'},disk));
+
+  /* ---- fixed: window + pointer + label + static sheen ---- */
+  const fx=document.getElementById('fixed');
+  const fd=el('defs',{},fx);
+  const sh=el('linearGradient',{id:'sheen',x1:'0',y1:'0',x2:'1',y2:'1'},fd);
+  el('stop',{offset:'0','stop-color':'#fff','stop-opacity':'.10'},sh);
+  el('stop',{offset:'.35','stop-color':'#fff','stop-opacity':'0'},sh);
+  el('stop',{offset:'.65','stop-color':'#fff','stop-opacity':'0'},sh);
+  el('stop',{offset:'1','stop-color':'#fff','stop-opacity':'.06'},sh);
+  el('circle',{cx:C,cy:C,r:R_DISK,fill:'url(#sheen)'},fx);
+  const win=el('g',{class:'win'},fx);
+  el('rect',{x:C-47,y:C-R_LET-60,width:94,height:114,rx:26,fill:COL.cur},win);
+  el('rect',{x:C-47,y:C-R_LET-60,width:94,height:114,rx:26,fill:'none',stroke:'#fff','stroke-opacity':.85,'stroke-width':5},win);
+  el('path',{d:`M${C-17} ${C-R_DISK-3} L${C+17} ${C-R_DISK-3} L${C} ${C-R_DISK+21} Z`,fill:'#fff'},win); // pointer
+  // label
+  const lg=el('radialGradient',{id:'lg'},fd);
+  el('stop',{offset:'0','stop-color':'#ff6a5e'},lg);
+  el('stop',{offset:'1','stop-color':'#e9443a'},lg);
+  el('circle',{cx:C,cy:C,r:200,fill:'url(#lg)'},fx);
+  el('circle',{cx:C,cy:C,r:186,fill:'none',stroke:'#fff','stroke-opacity':.28,'stroke-width':2.5,'stroke-dasharray':'2 9'},fx);
+  
+  /* ---- rotating letters (kept upright) ---- */
+  const lw=document.getElementById('letters');
+  const Ls=AL.map((ch,i)=>{
+    const [x,y]=pt(R_LET,i*STEP);
+    const d=document.createElement('div'); d.className='L';
+    d.style.left=(x/10)+'%'; d.style.top=(y/10)+'%';
+    const u=document.createElement('span'); u.className='u';
+    const g=document.createElement('span'); g.className='g'; g.textContent=ch;
+    u.appendChild(g); d.appendChild(u); lw.appendChild(d);
+    return {d,u};
+  });
+
+  function paint(){
+    lw.style.transform=disk.style.transform=`rotate(${rot}deg)`;
+    let n={ok:0,bad:0,pas:0};
+    Ls.forEach((o,i)=>{
+      o.u.style.transform=`rotate(${-rot}deg)`;
+      o.d.className='L '+(st[i]==='empty'?'':st[i]);
+      if(n[st[i]]!==undefined)n[st[i]]++;
+      tabs[i].setAttribute('stroke', st[i]==='empty' ? 'rgba(246,238,219,.13)' : COL[st[i]]);
+    });
+    document.getElementById('nOk').textContent=n.ok;
+    document.getElementById('nBad').textContent=n.bad;
+    document.getElementById('nPas').textContent=n.pas;
+  }
+
+  function paintTime(){
+    const lit=Math.ceil(remain/4);
+    ticks.forEach((t,k)=>t.classList.toggle('off',k>=lit));
+    ticks.forEach((t,k)=>t.setAttribute('stroke', remain<=30&&k<lit ? COL.cur : '#f6eedb'));
+    const m=Math.floor(remain/60), s=String(remain%60).padStart(2,'0');
+    document.getElementById('time').innerHTML=`${m}:${s} <small>/ 4:00</small>`;
+  }
+
+  const big=document.getElementById('big');
+  function setBig(ch){
+    big.querySelectorAll('.out').forEach(e=>e.remove());
+    const old=big.querySelector('.in'); if(old){old.className='out';setTimeout(()=>old.remove(),320);}
+    const s=document.createElement('span'); s.className='in'; s.textContent=ch; big.appendChild(s);
+  }
+
+  document.getElementById('next').addEventListener('click',()=>{
+    const pick=['ok','bad','pas'][Math.floor(Math.random()*3)];
+    st[cur]=pick;
+    let nx=-1;
+    for(let k=1;k<=N;k++){const j=(cur+k)%N;if(st[j]==='empty'){nx=j;break;}}
+    if(nx<0) for(let k=1;k<=N;k++){const j=(cur+k)%N;if(st[j]==='pas'){nx=j;break;}}
+    if(nx<0){ // all answered -> fresh round
+      st.fill('empty'); nx=0; remain=TOTAL; paintTime();
+    }
+    const delta=((nx-cur)%N+N)%N || N;
+    rot-=delta*STEP; cur=nx; st[cur]='cur';
+    paint(); setBig(AL[cur]);
+    win.classList.remove('bump'); void win.getBBox();
+    setTimeout(()=>win.classList.add('bump'),420);
+  });
+
+  paint(); paintTime();
+  setInterval(()=>{ if(remain>0){remain--;paintTime();} },1000);
+})();
+</script>
+</body>
+</html>

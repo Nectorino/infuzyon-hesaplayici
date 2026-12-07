@@ -1,0 +1,280 @@
+A|b|Aynı anda çalınan üç ya da daha fazla nota|Akor
+A|b|"Süperstar" lakaplı, "Petrol"ün sahibi pop divası|Ajda Pekkan/Ajda
+A|b|1974 Eurovision'u "Waterloo" ile kazanan İsveçli dörtlü|ABBA
+A|b|"Hello" ve "Rolling in the Deep" şarkılarıyla ünlü İngiliz şarkıcı|Adele
+A|b|Operada solistin orkestra eşliğinde tek başına söylediği parça|Arya/Aria
+A|b|Körüklü ve tuşlu, omuza asılarak çalınan çalgı|Akordeon/Akordiyon
+A|b|"Uzun İnce Bir Yoldayım"ın Sivaslı kör ozanı|Aşık Veysel/Âşık Veysel/Veysel
+A|b|Özoğuz kardeşlerin 2004 Eurovision'da "For Real" ile yarışan ska-punk grubu|Athena
+A|b|Orhan Gencebay ve Müslüm Gürses ile özdeşleşen hüzünlü Türk müziği türü|Arabesk
+A|b|"Kum Gibi" ve "Acılara Tutunmak"ın Malatyalı sanatçısı|Ahmet Kaya
+B|b|"Gülpembe" ve "Dağlar Dağlar"ın bıyıklı efsanesi|Barış Manço/Barış
+B|b|İşitme kaybına rağmen 9. Senfoni'yi besteleyen Alman besteci|Beethoven
+B|b|Türk halk müziğinin temel telli çalgısı, saz|Bağlama/Saz
+B|b|"Brandenburg Konçertoları"nın Barok dönem Alman bestecisi|Bach/Johann Sebastian Bach
+B|b|"Abbey Road" albümüyle ünlü Liverpool dörtlüsü|Beatles/The Beatles
+B|b|Tenor ile bas arasındaki erkek ses türü|Bariton
+B|b|Davul, trampet, zil ve pedallardan oluşan vurmalı çalgı seti|Bateri/Davul seti
+B|b|"No Woman No Cry"ın Jamaikalı reggae efsanesi|Bob Marley/Marley
+B|b|"Acıların Kadını" lakaplı arabesk sanatçısı|Bergen
+B|b|Destiny's Child'ın eski solisti, "Single Ladies"ın yıldızı|Beyoncé/Beyonce
+C|b|"Tamirci Çırağı"nı söyleyen Anadolu rock efsanesi|Cem Karaca
+C|b|New Orleans kökenli, doğaçlamaya dayalı müzik türü|Caz/Jazz
+C|b|"Suspus" şarkısı ve hızlı tekerlemeleriyle ünlü Türk rapçi|Ceza
+C|b|"Yellow" ve "Viva la Vida"nın İngiliz grubu|Coldplay
+C|b|Noktürnleriyle ünlü "piyano şairi" Polonyalı besteci|Chopin/Şopen
+C|b|Moğollar'ın kurucusu, "Selvi Boylum Al Yazmalım" film müziğinin bestecisi|Cahit Berkay
+C|b|Zeynel Abidin'in icat ettiği, metal gövdeli perdesiz telli çalgı|Cümbüş
+C|b|2012 Eurovision'da "Love Me Back" ile Türkiye'yi temsil eden şarkıcı|Can Bonomo
+C|b|Titanik filminin şarkısı "My Heart Will Go On"un Kanadalı yorumcusu|Celine Dion
+C|b|Türk Beşleri'nden, İstanbul'daki konser salonuna adı verilen besteci|Cemal Reşit Rey
+Ç|b|Kemandan büyük, oturarak çalınan yaylı çalgı|Çello/Viyolonsel
+Ç|b|Halil İbrahim'i anlatan ünlü Bodrum yöresi zeybek türküsü|Çökertme
+Ç|b|Müzik aletinin Türkçe karşılığı|Çalgı/Enstrüman
+Ç|b|Osmanlı saray müziğinde kullanılan, arpa benzeyen tarihi telli çalgı|Çeng
+Ç|b|"Kuğu Gölü" ve "Fındıkkıran" balelerinin Rus bestecisi|Çaykovski/Tchaikovsky
+Ç|b|Parmaklara takılıp birbirine vurulan küçük metal ziller|Çalpara/Parmak zili
+Ç|b|"Bu Akşam" şarkısıyla çıkış yapan genç pop şarkıcısı|Çağatay Akman
+Ç|b|Darbuka ve klarnetle çalınan, göbek atılan kıvrak oyun havası|Çiftetelli
+Ç|b|Yan yana iki kamış borudan oluşan Ege'ye özgü nefesli halk çalgısı|Çifte
+Ç|b|"Aynalı çarşı" sözleriyle başlayan ünlü savaş türküsü|Çanakkale Türküsü/Çanakkale
+D|b|Düğünlerde zurnayla çalınan büyük vurmalı çalgı|Davul
+D|b|Kum saati biçimli, elle çalınan vurmalı çalgı|Darbuka/Dümbelek
+D|b|Kaan Tangöze'nin solisti olduğu "Senden Daha Güzel"in rock grubu|Duman
+D|b|"Get Lucky" şarkısıyla bilinen kasklı Fransız elektronik ikili|Daft Punk
+D|b|Solfejde ilk nota|Do
+D|b|İki kişinin birlikte seslendirdiği şarkı|Düet
+D|b|Hammamizade İsmail lakaplı büyük klasik Türk müziği bestecisi|Dede Efendi/Hammamizade İsmail Dede Efendi
+D|b|"Bambino" ile ünlenen Kahire doğumlu Fransız şarkıcı|Dalida
+D|b|"Levitating" ve "New Rules"un Kosova kökenli İngiliz şarkıcısı|Dua Lipa
+D|b|"Clair de Lune"un Fransız empresyonist bestecisi|Debussy
+E|b|Türkiye'nin 2003'te Sertab Erener'le kazandığı şarkı yarışması|Eurovision/Avrovizyon
+E|b|Türk rock'ının öncüsü, "Cemalim"in sahibi|Erkin Koray
+E|b|"Rock'n roll'un Kralı" olarak anılan Amerikalı şarkıcı|Elvis Presley/Elvis
+E|b|"La Vie en Rose"un Fransız şarkıcısı, "Paris serçesi"|Edith Piaf/Piaf
+E|b|"Lose Yourself"in Detroitli beyaz rapçisi|Eminem
+E|b|"Afili Yalnızlık" ve "Git"in şarkıcısı|Emre Aydın
+E|b|Melodinin Türkçe karşılığı|Ezgi/Melodi
+E|b|"Shape of You" ve "Perfect"in İngiliz şarkıcısı|Ed Sheeran
+E|b|Perdesiz gitarıyla tanınan Türk halk müziği ustası|Erkan Oğur
+E|b|"Hotel California"nın Amerikalı rock grubu|Eagles/The Eagles
+F|b|Yan tutularak üflenen nefesli çalgı|Flüt
+F|b|"Ferdi Baba" lakaplı arabesk sanatçısı ve film yıldızı|Ferdi Tayfur
+F|b|"Kara Toprak" yorumuyla da bilinen dünyaca ünlü Türk piyanist ve besteci|Fazıl Say
+F|b|Queen grubunun karizmatik solisti|Freddie Mercury/Mercury
+F|b|Solfejde dördüncü nota|Fa
+F|b|"Bu Kalp Seni Unutur mu"nun söz ve müziğini yapan Türk müzisyen|Fikret Kızılok
+F|b|Endülüs'e özgü İspanyol gitar müziği ve dansı|Flamenko/Flamenco
+F|b|Çift kamışlı, uzun gövdeli, kalın sesli tahta nefesli çalgı|Fagot
+F|b|Klasik Türk müziğinde aynı makamdaki eserlerin art arda icrası|Fasıl
+F|b|"My Way" ve "New York New York"un Amerikalı şarkıcısı|Frank Sinatra/Sinatra
+G|b|Altı telli, rock müziğin temel çalgısı|Gitar
+G|b|"Bangır Bangır" ve "Of Of"un pop şarkıcısı|Gülşen
+G|b|ABD'nin en prestijli müzik ödülü|Grammy
+G|b|Asılı büyük metal diske tokmakla vurularak çalınan çalgı|Gong
+G|b|"Durma Yağmur Durma"nın Türk rock grubu|Gripin
+G|b|"Rhapsody in Blue"nun Amerikalı bestecisi|Gershwin/George Gershwin
+G|b|Afrikalı Amerikalı kiliselerinde doğan dini müzik türü|Gospel
+G|b|"Heyecanı Yok" şarkısıyla tanınan Türk rapçi|Gazapizm
+G|b|"Sweet Child o' Mine"ın Axl Rose'lu rock grubu|Guns N' Roses
+G|b|Bestelenmiş bir şarkının sözleri|Güfte/Söz
+H|b|Ağızla çalınan küçük delikli çalgı, mızıka|Harmonika/Mızıka
+H|b|2009 Eurovision'da "Düm Tek Tek"i söyleyen şarkıcı|Hadise
+H|b|"Kelepçe" şarkısıyla tanınan pop şarkıcısı|Hande Yener
+H|b|"Elfida" şarkısıyla tanınan Türk rock müzisyeni|Haluk Levent
+H|b|"Mesih" oratoryosunun Alman asıllı Barok bestecisi|Händel/Handel
+H|b|Laço Tayfa'yla tanınan klarnet virtüözü|Hüsnü Şenlendirici
+H|b|"Senfoninin babası" sayılan Avusturyalı besteci|Haydn
+H|b|Davul zurna eşliğinde el ele tutuşularak oynanan halk oyunu|Halay
+H|b|"Na na na" nakaratıyla bilinen Beatles şarkısı|Hey Jude
+H|b|"Ateşini Yolla Bana"nın 90'lar pop şarkıcısı|Hakan Peker
+I|i|Tarkan'ın dünyaca ünlenen "öpücüklü" şarkısı|Şımarık
+I|i|Telli çalgıları çalmaya yarayan küçük araç, tezene|Mızrap/Tezene
+I|i|Sesin rengi, aynı notayı farklı çalgılarda ayırt ettiren nitelik|Tını
+I|i|Saz çalıp kendi deyişlerini söyleyen halk ozanı|Aşık/Âşık/Ozan
+I|i|Belli bir usule bağlı ritimli halk ezgisi, uzun havanın karşıtı|Kırık hava
+I|i|1960'larda Hürriyet'in düzenlediği, Anadolu rock'ını doğuran yarışma|Altın Mikrofon
+I|i|"Vaziyetler" ve "Yabancı"nın pop şarkıcısı|Sıla/Sıla Gençoğlu
+I|i|Dünyaca tanınan Türk darbuka virtüözü|Mısırlı Ahmet
+I|i|"Sarı gelin aman" nakaratlı ünlü Erzurum türküsü|Sarı Gelin
+I|i|"Çabuk Olalım Aşkım"ın sahibi kadın şarkıcı|Yıldız Tilbe
+İ|b|"İmparator" lakaplı "Mavi Mavi"nin sahibi|İbrahim Tatlıses/İbo/Tatlıses
+İ|b|"Dağlarında çiçekler açar" diye süren marş|İzmir Marşı
+İ|b|Sözleri Mehmet Akif'e, bestesi Osman Zeki Üngör'e ait marş|İstiklal Marşı
+İ|b|Tanrıyı övmek için söylenen dini müzik eseri|İlahi
+İ|b|Bir müzik eserinin çalınması ya da seslendirilmesi|İcra/Yorum
+İ|b|"Bas Gaz" şarkısıyla tanınan şarkıcı|İsmail YK
+İ|b|Bir eserin iki bölümü arasına konan kısa ara müziği|İntermezzo
+İ|b|"Kalbimin Tek Sahibine"nin şarkıcısı|İrem Derici
+İ|b|"İçimdeki Duman" şarkısıyla tanınan genç şarkıcı|İlyas Yalçıntaş
+İ|b|Ud, kanun, ney, tambur ve kemençeden oluşan küçük fasıl topluluğu|İnce saz/İncesaz
+J|b|"Thriller" albümüyle Pop'un Kralı'nın soyadı|Jackson/Michael Jackson
+J|b|"Purple Haze"in solak gitar efsanesi|Jimi Hendrix/Hendrix
+J|b|"Imagine"ın eski Beatles üyesi|John Lennon/Lennon
+J|b|"Baby" ile ünlenen Kanadalı pop yıldızı|Justin Bieber/Bieber
+J|b|"J.Lo" lakaplı "On the Floor"un şarkıcısı|Jennifer Lopez/J.Lo
+J|b|Rolling Stones solisti Mick'in soyadı|Jagger/Mick Jagger
+J|b|"Oxygène" albümüyle ünlü Fransız elektronik müzisyen|Jean-Michel Jarre/Jarre
+J|b|"Piece of My Heart"ın 27'sinde ölen blues-rock şarkıcısı|Janis Joplin/Joplin
+J|b|"Siyahlı Adam" lakaplı "Ring of Fire"ın country yıldızı|Johnny Cash/Cash
+J|b|NSYNC'in eski üyesi, "SexyBack"in şarkıcısı|Justin Timberlake/Timberlake
+K|b|Çeneye dayanarak yayla çalınan dört telli çalgı|Keman
+K|b|Dizlere yatırılıp parmaklara takılan mızraplarla çalınan telli çalgı|Kanun
+K|b|Karadeniz'in küçük, yayla çalınan halk çalgısı|Kemençe
+K|b|Çobanların üflediği uzun, ağaçtan nefesli çalgı|Kaval
+K|b|Roman havalarının vazgeçilmezi, tek kamışlı nefesli çalgı|Klarnet/Gırnata
+K|b|"Yemin Ettim" ve "Odalarda Işıksızım"ın söz yazarı ve şarkıcısı|Kayahan
+K|b|Lazca şarkılarıyla da tanınan, genç yaşta ölen Hopalı sanatçı|Kazım Koyuncu
+K|b|Birlikte şarkı söyleyen ses topluluğu|Koro
+K|b|Nirvana'nın solisti|Kurt Cobain/Cobain
+K|b|2007 Eurovision'da "Shake It Up Şekerim"i söyleyen şarkıcı|Kenan Doğulu
+L|b|"Poker Face" ve "Shallow" şarkılarının Amerikalı yıldızı|Lady Gaga
+L|b|"Stairway to Heaven"ın İngiliz rock grubu|Led Zeppelin
+L|b|Uda benzeyen ama daha küçük ve perdeli telli Türk çalgısı|Lavta
+L|b|Solfejde altıncı nota|La
+L|b|"Medcezir" ve "Zalim"in şarkıcısı|Levent Yüksel
+L|b|"Macar Rapsodileri"nin piyano virtüözü besteci|Liszt/Franz Liszt
+L|b|"In the End" ve "Numb"ın Amerikalı rock grubu|Linkin Park
+L|b|"What a Wonderful World"ün trompetçi caz efsanesi|Louis Armstrong/Armstrong
+L|b|Antik Yunan'ın Orpheus'la özdeşleşen telli çalgısı|Lir
+L|b|Commodores'un eski üyesi, "All Night Long"un şarkıcısı|Lionel Richie
+M|b|Beş yaşında beste yapan, "Sihirli Flüt"ün bestecisi|Mozart
+M|b|Mazhar, Fuat ve Özkan'dan oluşan grup|MFÖ/Mazhar Fuat Özkan
+M|b|"Like a Virgin"in "Pop'un Kraliçesi"|Madonna
+M|b|"Nothing Else Matters"ın Amerikalı metal grubu|Metallica
+M|b|2010 Eurovision'da "We Could Be the Same" ile ikinci olan grup|Manga/maNga
+M|b|Türk müziğinde ezgi dizisi ve seyir kurallarının bütünü|Makam
+M|b|Sekiz telli, armut gövdeli, mızrapla çalınan küçük çalgı|Mandolin
+M|b|Yürüyüş temposunda, askeri ya da törensel müzik eseri|Marş
+M|b|"Aya Benzer" ve "Araba"nın pop şarkıcısı|Mustafa Sandal
+M|b|"Janti" ve "Özledim"in pop şarkıcısı|Murat Boz
+N|b|Sesleri kâğıda yazmaya yarayan işaret|Nota
+N|b|Mevlevi müziğinin kamıştan üflemeli çalgısı|Ney
+N|b|"Bozkırın Tezenesi" lakaplı halk ozanı|Neşet Ertaş
+N|b|"Smells Like Teen Spirit"in grunge grubu|Nirvana
+N|b|1978 Eurovision'da Grup Nazar'la "Sevince"yi söyleyen pop şarkıcısı|Nilüfer
+N|b|Şarkıda her kıtadan sonra tekrar eden bölüm|Nakarat
+N|b|Chopin'in ünlendirdiği gece havası türündeki piyano parçası|Noktürn
+N|b|"Don't Know Why"ın Amerikalı caz-pop şarkıcısı|Norah Jones
+N|b|"Peri" ve "Bu Mudur"un pop şarkıcısı|Nil Karaibrahimgil
+N|b|"Feeling Good"un "Caz Rahibesi" lakaplı şarkıcısı|Nina Simone
+O|b|Şefin yönettiği büyük çalgı topluluğu|Orkestra
+O|b|Tamamen müzikle söylenerek sahnelenen tiyatro eseri|Opera
+O|b|Orkestrayı akort ettiren çift kamışlı tahta nefesli çalgı|Obua
+O|b|"Batsın Bu Dünya"nın bağlama ustası arabesk sanatçısı|Orhan Gencebay
+O|b|Bir nota ile aynı adlı bir üst nota arasındaki aralık|Oktav
+O|b|"Wonderwall"un Gallagher kardeşli İngiliz grubu|Oasis
+O|b|Black Sabbath'ın "Karanlığın Prensi" lakaplı solisti|Ozzy Osbourne/Ozzy
+O|b|Kiliselerde bulunan borulu ve klavyeli büyük çalgı|Org
+O|b|Kenan Doğulu'nun prodüktör kardeşi|Ozan Doğulu
+O|b|Dini konulu, sahnelenmeden seslendirilen büyük vokal eser|Oratoryo
+Ö|i|2008 Eurovision'da "Deli" ile Türkiye'yi temsil eden rock grubu|Mor ve Ötesi
+Ö|b|"Gurbet" şarkısıyla tanınan Türk pop öncüsü|Özdemir Erdoğan
+Ö|b|Notada iki dikey çizgi arasındaki ritim birimi|Ölçü/Mezür
+Ö|b|MFÖ'nün "Ö"sü|Özkan Uğur
+Ö|b|1980'lerde Ahmet Kaya ve Grup Yorum'la anılan politik müzik türü|Özgün müzik
+Ö|i|Osmanlı'da erkek dansçıların eşlik ettiği hareketli müzik türü|Köçekçe
+Ö|i|"Kurtlar Vadisi"nin müziklerini besteleyen müzisyen|Gökhan Kırdar
+Ö|i|Şarkıların sözlerini yazan kişi|Söz yazarı/Güftekâr
+Ö|i|Barış Manço'nun "Dönence"si|Dönence
+Ö|i|Neşet Ertaş'ın ünlü türküsü "... Dağı"|Gönül Dağı
+P|b|88 tuşlu klavyeli çalgı|Piyano
+P|b|"The Wall" albümünün İngiliz progresif rock grubu|Pink Floyd
+P|b|"Bir" şarkısıyla tanınan köklü Türk metal grubu|Pentagram/Mezarkabul
+P|b|"Nessun Dorma" yorumuyla ünlü İtalyan tenor|Pavarotti/Luciano Pavarotti
+P|b|"Purple Rain"in Amerikalı müzisyeni|Prince
+P|b|Vurmalı çalgıların genel adı|Perküsyon
+P|b|Gitarı çalmaya yarayan küçük plastik parça|Pena
+P|b|Birden çok bağımsız ezginin aynı anda seslendirilmesi, çokseslilik|Polifoni/Çokseslilik
+P|b|"Tosca" ve "La Bohème" operalarının İtalyan bestecisi|Puccini
+P|b|"Ne Güzel Güldün"ün Türk rock grubu|Pinhani
+R|b|Sözlerin ritim üzerine hızla söylendiği müzik türü|Rap/Hip hop
+R|b|Elektro gitar ağırlıklı, Elvis ve Beatles'la yükselen tür|Rock/Rock'n roll
+R|b|Bob Marley'nin simgesi olduğu Jamaika müziği|Reggae/Regge
+R|b|Solfejde ikinci nota|Re
+R|b|"Umbrella" ve "Diamonds"ın Barbadoslu şarkıcısı|Rihanna
+R|b|"Satisfaction"ın Mick Jagger'lı grubu|Rolling Stones/The Rolling Stones
+R|b|Ölüler için yazılan ayin müziği, Mozart'ın yarım kalan eseri|Rekviyem/Requiem
+R|b|Opera kökenli, bas sesiyle türkü yorumlarıyla tanınan halk ozanı|Ruhi Su
+R|b|Seslerin süre ve vurgu düzeni|Ritim
+R|b|"2. Piyano Konçertosu" ile ünlü Rus piyanist besteci|Rahmaninov/Rachmaninov/Rachmaninoff
+S|b|"Minik Serçe" lakaplı Türk popunun efsanesi|Sezen Aksu/Sezen
+S|b|Adolphe Sax'ın icat ettiği, cazın simgesi nefesli çalgı|Saksofon/Saksafon
+S|b|Orkestra için yazılmış çok bölümlü büyük eser|Senfoni
+S|b|"Everyway That I Can" ile Eurovision'u kazanan şarkıcı|Sertab Erener/Sertab
+S|b|"Galiba" şarkısıyla tanınan Türk rapçi|Sagopa Kajmer/Sagopa
+S|b|"Yaz Gazeteci Yaz"ın protest halk müziği sanatçısı|Selda Bağcan/Selda
+S|b|En ince kadın sesi|Soprano
+S|b|"Hips Don't Lie"ın Kolombiyalı şarkıcısı|Shakira/Şakira
+S|b|Solfejde beşinci nota|Sol
+S|b|"Aşkın Olayım"ın pop şarkıcısı|Simge/Simge Sağın
+Ş|b|Orkestrayı bagetle yöneten kişi|Şef/Orkestra şefi
+Ş|b|Söz ve ezgiden oluşan, sesle seslendirilen müzik eseri|Şarkı
+Ş|b|"Sigara" şarkısıyla tanınan, Volvox'tan gelen rock kadını|Şebnem Ferah/Şebnem
+Ş|b|Rimsky-Korsakov'un Binbir Gece Masalları'ndan esinli senfonik süiti|Şehrazat/Şehrazad/Scheherazade
+Ş|b|"Hayat Bayram Olsa"nın şarkıcısı|Şenay
+Ş|b|Ses eğitimi, şarkı söyleme sanatı|Şan
+Ş|b|"Leningrad Senfonisi"nin Sovyet bestecisi|Şostakoviç/Shostakovich
+Ş|b|Tarkan'ın "Hepsi senin mi" sözleriyle başlayan 90'lar hiti|Şıkıdım
+Ş|b|Kürt müziğinin dünyaca tanınan sesi, "Kine Em"in sahibi|Şivan Perwer
+Ş|b|Bağlamayı mızrapsız, parmaklarla çalma tekniği|Şelpe
+T|b|Halk müziğinde anonim ya da ozanların söylediği halk şarkısı|Türkü
+T|b|"Megastar" lakaplı "Kuzu Kuzu"nun şarkıcısı|Tarkan
+T|b|Kenarında zilleri olan, elde tutulan vurmalı çalgı|Tef
+T|b|"Paramparça" ve "İstanbul'da Sonbahar"ın rock şarkıcısı|Teoman
+T|b|En ince erkek sesi|Tenor
+T|b|Uzun saplı, klasik Türk müziğinin perdeli telli çalgısı|Tambur/Tanbur
+T|b|Arjantin kökenli tutkulu dans ve müziği|Tango
+T|b|"Shake It Off"un Amerikalı şarkıcısı|Taylor Swift
+T|b|Pistonlu, parlak sesli bakır üflemeli çalgı|Trompet
+T|b|Orkestrada akort edilebilen kazan biçimli davul|Timpani/Timbal
+U|b|Mızrapla çalınan, armut gövdeli perdesiz çalgı|Ud
+U|b|Solisti Bono olan İrlandalı rock grubu|U2
+U|b|Belli bir usule bağlı olmayan serbest ritimli halk ezgisi|Uzun hava
+U|b|Türk müziğinde vuruşlardan oluşan ritim kalıbı|Usul
+U|b|Hawaii'ye özgü dört telli küçük gitar|Ukulele
+U|b|Opera ya da büyük bir eserin başındaki orkestral giriş|Uvertür
+U|b|"Yeah!" şarkısıyla tanınan Amerikalı R&B şarkıcısı|Usher
+U|i|Çaykovski'nin kuğu prensesi Odette'li balesi|Kuğu Gölü
+U|i|En kalın sesli büyük bakır üflemeli çalgı|Tuba
+U|i|Mississippi deltasında doğan hüzünlü Afrikalı Amerikalı müzik türü|Blues
+Ü|i|"Müslüm Baba" lakaplı arabesk sanatçının tam adı|Müslüm Gürses
+Ü|b|"Nikah Masası"nın şarkıcısı|Ümit Besen
+Ü|b|Ağızla hava verilerek çalınan çalgıların genel adı|Üflemeli çalgı/Üflemeli/Nefesli
+Ü|b|"Leyla ile Mecnun" operasının Azerbaycanlı bestecisi|Üzeyir Hacıbeyli/Üzeyir Hacıbeyov
+Ü|i|"Diva" lakaplı, sanat müziğinin güçlü sesi|Bülent Ersoy
+Ü|i|"Dinle Beni Bi'"nin Türk indie grubu|Yüzyüzeyken Konuşuruz
+Ü|i|"Cumhuriyetin divası" olarak anılan klasik Türk müziği sanatçısı|Müzeyyen Senar
+Ü|i|Altın kafesteki kuşu anlatan ünlü türkü|Bülbülüm Altın Kafeste
+Ü|i|2011 Eurovision'da "Live It Up" ile Türkiye'yi temsil eden grup|Yüksek Sadakat
+Ü|i|"Benimle Oynar mısın"ın söz yazarı ve şarkıcısı|Bülent Ortaçgil
+V|b|"Dört Mevsim"in İtalyan bestecisi|Vivaldi
+V|b|Kemandan biraz büyük, daha kalın sesli yaylı çalgı|Viyola
+V|b|Strauss'larla özdeşleşen, üç zamanlı Viyana dansı|Vals
+V|b|"Aida" ve "La Traviata"nın İtalyan bestecisi|Verdi
+V|b|Şarkının insan sesiyle seslendirilen kısmı|Vokal
+V|b|"Yarim İstanbul'u Mesken mi Tuttun"un Karadenizli yorumcusu|Volkan Konak
+V|b|Sesin hafifçe titreştirilerek verilmesi|Vibrato
+V|b|"Nibelungen Yüzüğü" operalarının Alman bestecisi|Vagner/Wagner
+V|b|Eddie'nin gitarıyla ünlü "Jump"ın rock grubu|Van Halen
+V|b|"Y.M.C.A." şarkısının kostümlü Amerikan grubu|Village People
+Y|b|Keman tellerine sürtülen at kılı çubuk|Yay
+Y|b|"Aşk Yeniden"in Türk grubu|Yeni Türkü
+Y|b|"Abone" şarkısıyla 90'ların pop yıldızı|Yonca Evcimik
+Y|b|Keman, viyola, çello gibi çalgıların ortak adı|Yaylı çalgılar/Yaylılar
+Y|b|Cat Stevens'ın Müslüman olduktan sonra aldığı ad|Yusuf Islam/Yusuf
+Y|b|Akropolis konseriyle ünlü Yunan new age bestecisi|Yanni
+Y|b|Piyanoda yan yana iki tuş arasındaki en küçük aralık|Yarım ses
+Y|b|Paul McCartney'nin en çok yorumlanan Beatles baladı|Yesterday
+Y|b|Dünyaca ünlü Çin asıllı Amerikalı çellist|Yo-Yo Ma
+Y|b|Hande Yener'in "... Senfonisi" adlı şarkısı|Yalnızlık Senfonisi
+Z|b|Davulla çalınan keskin sesli nefesli halk çalgısı|Zurna
+Z|b|Baterideki metal plakalar|Zil/Ziller
+Z|b|Ege'nin efe oyunu ve ağır ritimli müziği|Zeybek
+Z|b|"Yiğidim Aslanım"ın bestecisi, sazıyla tanınan sanatçı|Zülfü Livaneli/Livaneli
+Z|b|Uzun sakallı Teksaslı blues-rock üçlüsü|ZZ Top
+Z|b|"Sanat Güneşi" lakaplı ses sanatçısı|Zeki Müren
+Z|b|Pan flütü virtüözü Romen müzisyen|Zamfir/Gheorghe Zamfir
+Z|b|David Bowie'nin uzaylı rock yıldızı karakteri|Ziggy Stardust
+Z|b|Alevi cemlerinde saz çalıp deyiş söyleyen kişi|Zakir
+Z|b|"Aslan Kral" ve "Gladyatör"ün film müziği bestecisi|Zimmer/Hans Zimmer

@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sp-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081f2a"/>
+      <stop offset="1" stop-color="#123f3c"/>
+    </linearGradient>
+    <linearGradient id="sp-beam-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sp-beam-r" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sp-halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#eafff2" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#eafff2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sp-grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f8a3b"/>
+      <stop offset="1" stop-color="#11522a"/>
+    </linearGradient>
+    <pattern id="sp-crowd" width="7" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#2c5f5c"/>
+      <circle cx="5.5" cy="5" r="1.5" fill="#1d4a48"/>
+    </pattern>
+    <pattern id="sp-lamps" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#2a3a44"/>
+      <circle cx="4" cy="4" r="2.8" fill="#ffffff"/>
+    </pattern>
+    <pattern id="sp-net" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0,0 L10,10 M10,0 L0,10" stroke="#e8f3ee" stroke-width="0.8" fill="none"/>
+    </pattern>
+    <pattern id="sp-stars" width="23" height="17" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="5" r="0.8" fill="#bfe8dc"/>
+      <circle cx="16" cy="13" r="0.6" fill="#bfe8dc"/>
+    </pattern>
+    <clipPath id="sp-ball-clip">
+      <circle r="46"/>
+    </clipPath>
+    <g id="sp-tower">
+      <rect x="-2" y="0" width="4" height="120" fill="#0a1c22"/>
+      <rect x="-24" y="-30" width="48" height="32" rx="2" fill="#0a1c22"/>
+      <rect x="-22" y="-28" width="44" height="26" fill="url(#sp-lamps)"/>
+    </g>
+  </defs>
+
+  <!-- gökyüzü -->
+  <rect width="400" height="300" fill="url(#sp-sky)"/>
+  <rect width="400" height="110" fill="url(#sp-stars)" opacity="0.5"/>
+
+  <!-- projektör ışık huzmeleri -->
+  <polygon points="38,40 74,32 260,200 60,200" fill="url(#sp-beam-l)"/>
+  <polygon points="362,40 326,32 140,200 340,200" fill="url(#sp-beam-r)"/>
+
+  <!-- tribünler -->
+  <path d="M0,104 Q200,78 400,104 V172 H0 Z" fill="#0d2d33"/>
+  <path d="M0,104 Q200,78 400,104 V108 Q200,82 0,108 Z" fill="#3c6b68"/>
+  <path d="M0,112 Q200,88 400,112 V172 H0 Z" fill="url(#sp-crowd)"/>
+  <path d="M0,138 Q200,120 400,138 V142 Q200,124 0,142 Z" fill="#0a2429"/>
+  <rect y="160" width="400" height="14" fill="#0a2429"/>
+  <rect y="160" width="400" height="2" fill="#2c5f5c"/>
+  <g fill="#ffffff">
+    <circle cx="30" cy="120" r="1"/>
+    <circle cx="96" cy="128" r="1"/>
+    <circle cx="150" cy="110" r="1"/>
+    <circle cx="214" cy="148" r="1"/>
+    <circle cx="300" cy="118" r="1"/>
+    <circle cx="352" cy="150" r="1"/>
+    <circle cx="70" cy="152" r="1"/>
+    <circle cx="382" cy="126" r="1"/>
+  </g>
+
+  <!-- projektör kuleleri -->
+  <use xlink:href="#sp-tower" x="56" y="42" transform="rotate(-8,56,42)"/>
+  <use xlink:href="#sp-tower" x="344" y="42" transform="rotate(8,344,42)"/>
+  <circle cx="56" cy="30" r="40" fill="url(#sp-halo)"/>
+  <circle cx="344" cy="30" r="40" fill="url(#sp-halo)"/>
+
+  <!-- çim saha -->
+  <rect y="172" width="400" height="128" fill="url(#sp-grass)"/>
+  <g fill="#ffffff" opacity="0.06">
+    <polygon points="40,172 90,172 30,300 -50,300"/>
+    <polygon points="140,172 190,172 170,300 90,300"/>
+    <polygon points="240,172 290,172 370,300 290,300"/>
+    <polygon points="340,172 390,172 520,300 440,300"/>
+  </g>
+  <rect y="246" width="400" height="54" fill="#0c3d1f" opacity="0.35"/>
+  <!-- saha çizgileri -->
+  <g fill="#e8f3ee" opacity="0.8">
+    <rect y="198" width="400" height="2.5"/>
+    <polygon points="112,198 116,198 86,238 81,238"/>
+    <polygon points="384,198 388,198 420,238 415,238"/>
+    <rect x="81" y="236" width="339" height="2.5"/>
+  </g>
+
+  <!-- kale: arka çerçeve ve ağ -->
+  <g>
+    <rect x="132" y="96" width="256" height="104" fill="url(#sp-net)" opacity="0.55"/>
+    <polygon points="132,96 150,112 150,186 132,200" fill="url(#sp-net)" opacity="0.4"/>
+    <polygon points="388,96 370,112 370,186 388,200" fill="url(#sp-net)" opacity="0.4"/>
+    <g stroke="#cfe2da" stroke-width="2" fill="none" opacity="0.7">
+      <path d="M150,186 V112 H370 V186"/>
+      <path d="M150,186 L132,200 M370,186 L388,200"/>
+    </g>
+  </g>
+
+  <!-- ağda esneme -->
+  <g fill="none" stroke="#e8f3ee" stroke-width="1" opacity="0.6">
+    <path d="M200,112 Q236,120 252,92"/>
+    <path d="M300,112 Q272,124 280,96"/>
+    <path d="M200,170 Q230,166 230,184"/>
+    <path d="M304,166 Q284,168 286,186"/>
+  </g>
+
+  <!-- top gölgesi -->
+  <ellipse cx="248" cy="200" rx="34" ry="4" fill="#0a3a1c" opacity="0.6"/>
+
+  <!-- hareket izleri -->
+  <g stroke="#e8f3ee" stroke-linecap="round" fill="none">
+    <path d="M70,214 Q140,190 198,166" stroke-width="4" opacity="0.35"/>
+    <path d="M96,236 Q156,208 206,182" stroke-width="3" opacity="0.25"/>
+    <path d="M58,186 Q124,170 196,150" stroke-width="2.5" opacity="0.25"/>
+  </g>
+
+  <!-- futbol topu -->
+  <g transform="translate(252,150) rotate(14)">
+    <circle r="46" fill="#b9c3c8"/>
+    <g clip-path="url(#sp-ball-clip)">
+      <circle cx="-6" cy="-7" r="46" fill="#f7f8f4"/>
+      <g fill="#14183a">
+        <polygon points="-5.0,-20.0 -18.3,-10.3 -13.2,5.3 3.2,5.3 8.3,-10.3"/>
+        <polygon points="-5.0,-34.0 8.3,-43.7 3.2,-59.3 -13.2,-59.3 -18.3,-43.7"/>
+        <polygon points="-31.6,-14.7 -36.7,-30.3 -53.2,-30.3 -58.3,-14.7 -44.9,-5.0"/>
+        <polygon points="-21.5,16.7 -37.9,16.7 -43.0,32.3 -29.7,42.0 -16.4,32.3"/>
+        <polygon points="11.5,16.7 6.4,32.3 19.7,42.0 33.0,32.3 27.9,16.7"/>
+        <polygon points="21.6,-14.7 34.9,-5.0 48.3,-14.7 43.2,-30.3 26.7,-30.3"/>
+      </g>
+      <g stroke="#8d989f" stroke-width="1.6" stroke-linecap="round">
+        <line x1="-5.0" y1="-20.0" x2="-5.0" y2="-34.0"/>
+        <line x1="-18.3" y1="-10.3" x2="-31.6" y2="-14.7"/>
+        <line x1="-13.2" y1="5.3" x2="-21.5" y2="16.7"/>
+        <line x1="3.2" y1="5.3" x2="11.5" y2="16.7"/>
+        <line x1="8.3" y1="-10.3" x2="21.6" y2="-14.7"/>
+        <line x1="8.3" y1="-43.7" x2="26.7" y2="-30.3"/>
+        <line x1="-18.3" y1="-43.7" x2="-36.7" y2="-30.3"/>
+        <line x1="-44.9" y1="-5.0" x2="-37.9" y2="16.7"/>
+        <line x1="-16.4" y1="32.3" x2="6.4" y2="32.3"/>
+        <line x1="27.9" y1="16.7" x2="34.9" y2="-5.0"/>
+      </g>
+      <!-- gölge düzlemi (sağ alt) -->
+      <path d="M46,-4 A46,46 0 0 1 -30,35 A52,52 0 0 0 46,-4 Z" fill="#14183a" opacity="0.28" transform="rotate(-14)"/>
+      <circle cx="10" cy="12" r="46" fill="none" stroke="#14183a" stroke-width="14" opacity="0.18" transform="rotate(-14)"/>
+    </g>
+    <!-- kenar vurgusu -->
+    <path d="M-40,-22 A46,46 0 0 1 -6,-46" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8" transform="rotate(-14)"/>
+  </g>
+
+  <!-- kale direkleri -->
+  <g>
+    <rect x="128" y="92" width="8" height="110" fill="#f4f6f2"/>
+    <rect x="133" y="98" width="3" height="104" fill="#b9c4c0"/>
+    <rect x="384" y="92" width="8" height="110" fill="#f4f6f2"/>
+    <rect x="389" y="98" width="3" height="104" fill="#b9c4c0"/>
+    <rect x="128" y="90" width="264" height="8" fill="#f4f6f2"/>
+    <rect x="128" y="95" width="264" height="3" fill="#b9c4c0"/>
+    <rect x="128" y="90" width="264" height="1.5" fill="#ffffff"/>
+  </g>
+</svg>

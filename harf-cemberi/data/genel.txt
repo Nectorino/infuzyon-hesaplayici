@@ -1,0 +1,280 @@
+A|b|Topuğu tek zayıf noktası olan, Truva Savaşı'nın ünlü Yunan kahramanı|Aşil/Akhilleus/Achilles
+A|b|Yunan mitolojisinde aşk ve güzellik tanrıçası|Afrodit/Aphrodite
+A|b|Platon'un anlattığı, denizin altına gömüldüğü söylenen efsanevi kayıp kıta|Atlantis
+A|b|Adını bilgelik tanrıçasından alan Yunanistan'ın başkenti|Atina/Athens
+A|b|Kanguru ve koalanın anavatanı olan kıta ülkesi|Avustralya/Australia
+A|b|Dünyanın en büyük yağmur ormanına adını veren Güney Amerika nehri|Amazon/Amazon Nehri
+A|b|İspanya'nın Granada kentindeki ünlü Endülüs sarayı|Alhambra/Elhamra
+A|b|"Çirkin Ördek Yavrusu" masalının Danimarkalı yazarı|Andersen/Hans Christian Andersen
+A|b|Atina'da antik tapınakların bulunduğu kayalık tepe, "yukarı kent"|Akropolis/Akropol
+A|b|İstanbul'da 537'de tamamlanan, Bizans döneminin ünlü kubbeli yapısı|Ayasofya/Hagia Sophia
+B|b|Görme engellilerin parmak uçlarıyla okuduğu kabartma yazı sistemi|Braille/Brail/Breyl
+B|b|"Brandenburg Konçertoları"nı besteleyen Alman Barok besteci|Bach/Johann Sebastian Bach
+B|b|Londra'daki Westminster Sarayı saat kulesinin ünlü büyük çanı|Big Ben/Bigben
+B|b|Asma bahçeleriyle ünlü antik Mezopotamya kenti|Babil/Babylon
+B|b|Kuğu Gölü ve Fındıkkıran gibi eserlerle bilinen, parmak ucunda yapılan sahne dansı|Bale
+B|b|Dokuzuncu Senfoni'yi işitme yetisini büyük ölçüde kaybetmişken besteleyen Alman besteci|Beethoven/Betoven
+B|b|Atıldığında geri dönebilen, Avustralya yerlilerine özgü av aleti|Bumerang
+B|b|"Bahar" (Primavera) tablosunun Floransalı Rönesans ressamı|Botticelli/Botiçelli
+B|b|Güney Amerika'nın en büyük, Portekizce konuşulan ülkesi|Brezilya/Brazil
+B|b|Siddhartha Gautama'nın "aydınlanmış" anlamına gelen unvanı|Buda/Buddha
+C|b|Müslümanların toplu ibadet ettiği yapı|Cami
+C|b|Yel değirmenleriyle savaşan şövalyenin hikayesini yazan İspanyol yazar|Cervantes/Servantes/Miguel de Cervantes
+C|b|Alaaddin'in sihirli lambasından çıkan varlık|Cin/Lamba cini
+C|b|Egemenliğin halkta olduğu, devlet başkanının seçimle belirlendiği yönetim biçimi|Cumhuriyet
+C|b|Moğol İmparatorluğu'nun kurucusu, asıl adı Temuçin|Cengiz Han/Cengiz/Cengizhan
+C|b|Pamuk Prenses'in yedi küçük arkadaşı|Cüceler/Cüce/Yedi Cüceler
+C|b|Masallarda süpürgesiyle uçan büyücü kadın|Cadı
+C|b|"Şarlo" karakteriyle ünlü sessiz sinema ustası|Charlie Chaplin/Chaplin/Çarli Çaplin
+C|b|Kızılhaç'ın kurulduğu İsviçre kenti|Cenevre/Geneva/Genf
+C|b|Dinlerde iyilerin ölümden sonra gideceğine inanılan mutluluk yeri|Cennet
+Ç|b|Seddi ile ünlü, 2023'e kadar dünyanın en kalabalık ülkesi|Çin
+Ç|b|"Martı" ve "Vişne Bahçesi" oyunlarının Rus yazarı|Çehov/Anton Çehov/Chekhov
+Ç|b|Japonya'da özel bir törenle hazırlanıp sunulan içecek|Çay/Yeşil çay/Matça
+Ç|b|Kilden yapılıp fırında pişirilen toprak kap|Çömlek
+Ç|b|İznik'in ünlü olduğu, sırlı ve desenli seramik süsleme sanatı|Çini
+Ç|b|Haftanın Pazartesi'den sayınca üçüncü günü|Çarşamba
+Ç|b|1986'da nükleer kazanın yaşandığı Ukrayna'daki santral|Çernobil/Chernobyl
+Ç|b|Kakao çekirdeğinden yapılan tatlı|Çikolata
+Ç|b|Truva antik kentinin bulunduğu Türk ili|Çanakkale
+Ç|b|Gökyüzünde Ay'dan sonra en parlak görünen gezegenin halk arasındaki adı|Çoban Yıldızı/Çobanyıldızı
+D|b|Siyah ve beyaz taşların çapraz atlanarak alındığı tahta oyunu|Dama
+D|b|"Son Akşam Yemeği" freskinin ressamı|Da Vinci/Leonardo da Vinci/Leonardo
+D|b|"İlahi Komedya"nın İtalyan şairi|Dante/Dante Alighieri
+D|b|"Suç ve Ceza" romanının Rus yazarı|Dostoyevski/Dostoevsky/Fyodor Dostoyevski
+D|b|Yunan mitolojisinde şarap ve eğlence tanrısı|Dionysos/Dionisos/Bacchus/Baküs
+D|b|Bram Stoker'ın romanındaki Transilvanyalı kan emici kont|Drakula/Dracula/Kont Drakula
+D|b|Eriyen saatleriyle ünlü "Belleğin Azmi" tablosunun gerçeküstücü ressamı|Dali/Salvador Dali
+D|b|Üzerinde noktalar bulunan, art arda devrilmeleriyle de bilinen dikdörtgen taşlarla oynanan oyun|Domino
+D|b|Dünyanın en yüksek binası Burj Khalifa'nın bulunduğu şehir|Dubai/Dubay
+D|b|Antik Yunan'da Apollon kahiniyle ünlü kutsal yer|Delfi/Delphi/Delfoi
+E|b|Paris'in simgesi olan demir kule|Eyfel/Eiffel/Eyfel Kulesi
+E|b|Hayvan masallarıyla ünlü antik Yunan masalcısı|Ezop/Aisopos/Aesop
+E|b|Dünyanın en yüksek dağı|Everest/Everest Dağı
+E|b|Artemis Tapınağı'nın bulunduğu, İzmir Selçuk'taki antik kent|Efes/Ephesus/Ephesos
+E|b|İglo denilen kar evleriyle bilinen Kuzey Kutbu halkı|Eskimo/Eskimolar/İnuit
+E|b|Ampulü ticari olarak geliştiren Amerikalı mucit|Edison/Thomas Edison
+E|b|Ateş püskürten kanatlı efsanevi sürüngen|Ejderha/Ejder
+E|b|Dünyayı kuzey ve güney yarımkürelere ayıran hayali çizgi|Ekvator
+E|b|Avrupa Birliği'nin ortak para birimi|Euro/Avro
+E|b|Yunan mitolojisinde aşk tanrısı, Romalıların Cupid'i|Eros
+F|b|Küllerinden yeniden doğduğuna inanılan efsanevi kuş|Feniks/Phoenix/Fenix
+F|b|Eski Mısır hükümdarlarına verilen unvan|Firavun
+F|b|Otoportreleriyle ünlü, bitişik kaşlarıyla tanınan Meksikalı ressam|Frida Kahlo/Frida/Kahlo
+F|b|Ruhunu Mefisto'ya satan bilgin, Alman edebiyatının ünlü trajedi kahramanı|Faust
+F|b|Hindu tanrısı Ganeşa'nın başı hangi hayvana aittir?|Fil
+F|b|Japonya'nın en yüksek ve simge dağı|Fuji/Fuji Dağı/Fujiyama
+F|b|Portekiz'e özgü hüzünlü halk müziği türü|Fado
+F|b|Endülüs'e özgü, gitar ve topuk vuruşlarıyla yapılan İspanyol dansı|Flamenko/Flamenco
+F|b|Psikanalizin kurucusu Avusturyalı hekim|Freud/Sigmund Freud/Froyd
+F|b|Rönesans'ın beşiği sayılan, Medici ailesinin İtalyan kenti|Floransa/Firenze/Florence
+G|b|Hindistan'ın bağımsızlık önderi, şiddetsiz direnişin sembolü|Gandi/Gandhi/Mahatma Gandi
+G|b|"Genç Werther'in Acıları"nın Alman yazarı|Goethe/Göte
+G|b|Sümerlerden kalma, ölümsüzlüğü arayan kralın destanı|Gılgamış/Gilgameş/Gilgamesh
+G|b|İspanya İç Savaşı'nda bombalanan Bask kasabasını anlatan ünlü kübist tablo|Guernica/Gernika
+G|b|Kanallarda kürekçinin ayakta çektiği uzun, ince, siyah İtalyan kayığı|Gondol
+G|b|"Yine de dönüyor" sözü atfedilen İtalyan bilim insanı|Galile/Galileo/Galileo Galilei
+G|b|Geleneksel sanatlarla konuk ağırlayan Japon kadın sanatçı|Geyşa/Geisha
+G|b|Sivri kemer, uçan payanda ve vitraylarla tanınan Orta Çağ mimari üslubu|Gotik
+G|b|Liliputlar ülkesine düşen Jonathan Swift kahramanı|Gulliver
+G|b|Barselona'daki Sagrada Familia'nın mimarı|Gaudi/Antoni Gaudi
+H|b|Yunan mitolojisinde 12 görevi yerine getiren güçlü kahraman|Herkül/Herakles/Herkules
+H|b|Yunan mitolojisinde yeraltı dünyasının tanrısı|Hades/Pluton
+H|b|"Olmak ya da olmamak" sözünü söyleyen Danimarka prensi|Hamlet
+H|b|İlyada ve Odysseia destanlarının yazarı sayılan ozan|Homeros/Homer
+H|b|Yunan mitolojisinde kanatlı sandaletli haberci tanrı|Hermes/Merkür
+H|b|Eski Mısırlıların resimli yazısı|Hiyeroglif/Hiyeroglifler
+H|b|Lale ve yel değirmenleriyle ünlü, başkenti Amsterdam olan ülke|Hollanda/Felemenk/Netherlands
+H|b|"Yaşlı Adam ve Deniz"in Amerikalı yazarı|Hemingway/Ernest Hemingway
+H|b|5-7-5 heceli üç dizeden oluşan Japon şiir türü|Haiku/Hayku
+H|b|J.K. Rowling'in büyücü çocuk kahramanı|Harry Potter/Hari Potter/Potter
+I|b|Prizmadan geçince renklerine ayrılan, gökkuşağını oluşturan şey|Işık/Güneş ışığı
+I|b|Başkenti Bağdat olan, Mezopotamya'nın büyük kısmını kapsayan ülke|Irak
+I|b|Denize ya da göle dökülen büyük akarsu|Irmak/Nehir
+I|b|Dudaklar büzülüp üflenerek çıkarılan ince ses|Islık
+I|b|Çiçekleri kurutulup kış çayı olarak içilen ağaç|Ihlamur
+I|b|Gül yağı üretimiyle ünlü Göller Yöresi ili|Isparta
+I|b|Etin ateş üstünde demir teller üzerinde pişirilmesi ya da bu iş için kullanılan alet|Izgara
+I|b|Ağrı Dağı'nın eteklerinde, Nahçıvan'a sınırı olan Türk ili|Iğdır
+I|b|Büyük kıskaçlı, pahalı deniz kabuklusu|Istakoz
+I|b|Dokununca yakıcı tüyleriyle cildi kaşındıran ot|Isırgan/Isırgan otu
+İ|b|Pisa Kulesi'nin bulunduğu ülke|İtalya
+İ|b|Truva Savaşı'nı anlatan Homeros destanı|İlyada/İlyas/Iliad
+İ|b|Balmumu kanatlarıyla Güneş'e fazla yaklaşıp düşen mitolojik genç|İkarus/İkaros/Icarus
+İ|b|Norveç, İsveç ve Danimarka'yı kapsayan Kuzey Avrupa bölgesi|İskandinavya/Skandinavya
+İ|b|Başkenti Cuzco olan, And Dağları'nda kurulmuş Güney Amerika uygarlığı|İnka/İnkalar/Inca
+İ|b|Işık ve renk izlenimlerini yakalamayı amaçlayan 19. yüzyıl Fransız resim akımı|İzlenimcilik/Empresyonizm
+İ|b|Gordion düğümünü kılıcıyla kestiği anlatılan Makedon kral|İskender/Büyük İskender
+İ|b|Çakı, saat ve çikolatasıyla ünlü, dört resmi dili olan Alp ülkesi|İsviçre
+İ|b|Gayzerleriyle ünlü, başkenti Reykjavik olan ada ülkesi|İzlanda/Iceland
+İ|b|Hristiyanlığın kutsal kitabı|İncil
+J|b|Bir yarışmada kazananı belirleyen değerlendirme kurulu|Jüri
+J|b|"Doğan Güneş Ülkesi" olarak bilinen ülke|Japonya
+J|b|Güneş Sistemi'nin en büyük gezegeni|Jüpiter
+J|b|"Seksen Günde Devrialem"in Fransız yazarı|Jules Verne/Jül Vern/Verne
+J|b|Kumarhanelerde para yerine kullanılan pul|Jeton
+J|b|İskambil destesinde her kartın yerine geçebilen kart|Joker
+J|b|Reggae müziğinin ve Bob Marley'nin vatanı ada ülkesi|Jamaika/Jamaica
+J|b|Roma mitolojisinde iki yüzlü, kapıların ve başlangıçların tanrısı|Janus
+J|b|Yüz Yıl Savaşları'nda Fransız ordusuna önderlik eden, kazıkta yakılan genç kız|Jeanne d'Arc/Jan Dark/Joan of Arc
+J|b|Filmlerde yakışıklı genç erkek başrol oyuncusu|Jön/Jön prömiye
+K|b|Satrançta mat edilince oyunun bittiği taş|Kral/Şah
+K|b|"Dönüşüm"de böceğe dönüşen Gregor Samsa'yı yaratan yazar|Kafka/Franz Kafka
+K|b|Antik Mısır'ın son kraliçesi, Marcus Antonius'un sevgilisi|Kleopatra/Cleopatra
+K|b|Roma'da gladyatör dövüşlerinin yapıldığı antik amfitiyatro|Kolezyum/Kolosseum/Colosseum
+K|b|Japonların geleneksel uzun, geniş kollu giysisi|Kimono
+K|b|Yarı insan yarı at mitolojik yaratık|Kentaur/Sentor/Centaur
+K|b|Güneş merkezli evren modelini ortaya koyan Polonyalı astronom|Kopernik/Copernicus
+K|b|Moskova'daki tarihi kale ve Rus yönetiminin merkezi|Kremlin
+K|b|Mısır'ın başkenti|Kahire/Cairo
+K|b|Ezop masalında yarışı tavşana karşı kazanan hayvan|Kaplumbağa
+L|b|Mona Lisa'nın sergilendiği Paris müzesi|Louvre/Luvr/Luvre
+L|b|Osmanlı'da bir döneme adını veren, Hollanda'nın da simgesi olan çiçek|Lale
+L|b|Thames Nehri'nin geçtiği İngiltere başkenti|Londra/London
+L|b|Theseus'un ip yardımıyla çıkabildiği, Girit'teki karmaşık yapı|Labirent/Labyrinth
+L|b|Apollon'un simgesi olan antik Yunan telli çalgısı|Lir/Lyra
+L|b|And Dağları'nda yük taşımada kullanılan, deve akrabası hayvan|Lama
+L|b|Halk inanışında bebekleri getirdiği söylenen göçmen kuş|Leylek
+L|b|Fuzuli'nin ünlü mesnevisi, Doğu'nun en bilinen aşk hikayesi|Leyla ile Mecnun/Leyla vü Mecnun
+L|b|Portekiz'in başkenti|Lizbon/Lisbon/Lisboa
+L|b|Budizmde ve Eski Mısır'da kutsal sayılan su çiçeği|Lotus/Nilüfer
+M|b|Eski Mısır'da sargılarla korunan cesetler|Mumya/Mumyalar
+M|b|Bakanı taşa çeviren, saçları yılan olan Gorgon|Medusa/Medüz
+M|b|Sistine Şapeli tavanını boyayan, Davut heykelini yapan sanatçı|Michelangelo/Mikelanj/Mikelanjelo
+M|b|"Figaro'nun Düğünü"nün Salzburg doğumlu bestecisi|Mozart/Wolfgang Amadeus Mozart
+M|b|Peru'da And Dağları'ndaki ünlü İnka kenti|Machu Picchu/Maçu Piçu
+M|b|Girit labirentinde yaşayan boğa başlı yaratık|Minotor/Minotauros/Minotaur
+M|b|Nil Nehri'nin denize döküldüğü, piramitleriyle ünlü ülke|Mısır/Egypt
+M|b|Nilüfer serisiyle ünlü izlenimci Fransız ressam|Monet/Claude Monet
+M|b|Küçük renkli taş ya da cam parçalarıyla yapılan süsleme sanatı|Mozaik
+M|b|"Mesnevi"nin yazarı, Konya'daki türbesiyle bilinen mutasavvıf|Mevlana/Mevlana Celaleddin Rumi/Rumi
+N|b|Adını dinamitin mucidinden alan, barış ve edebiyat dallarında da verilen ödül|Nobel
+N|b|Sudaki yansımasına aşık olan mitolojik genç|Narkissos/Nergis/Narsisus/Narcissus
+N|b|Waterloo'da yenilen Fransız imparator|Napolyon/Napoleon/Napolyon Bonapart
+N|b|Mısır'dan geçip Akdeniz'e dökülen, dünyanın en uzun nehirlerinden|Nil
+N|b|Eşeğine ters binmesiyle bilinen Akşehirli mizah ustası|Nasreddin Hoca/Nasrettin Hoca
+N|b|2019'da büyük yangın geçiren ünlü Paris katedrali|Notre Dame/Notr Dam/Notre-Dame
+N|b|Kehanetleriyle ünlü 16. yüzyıl Fransız yazarı|Nostradamus
+N|b|Roma mitolojisinde denizlerin tanrısı, aynı zamanda bir gezegen adı|Neptün/Neptunus
+N|b|Fiyortları ve kuzey ışıklarıyla ünlü İskandinav ülkesi|Norveç/Norway
+N|b|Manhattan ve Brooklyn'in bulunduğu, ABD'nin en kalabalık şehri|New York/Nevyork
+O|b|Dört yılda bir düzenlenen, beş halkalı bayrağı olan spor organizasyonu|Olimpiyat/Olimpiyatlar/Olimpiyat Oyunları
+O|b|Truva'dan evine on yılda dönebilen kurnaz İthaka kralı|Odysseus/Odisseus/Ulysses/Ulis
+O|b|Yunan tanrılarının yaşadığına inanılan dağ|Olimpos/Olympos/Olimpus
+O|b|Şarkılarla anlatılan, orkestra eşliğinde sahnelenen müzikli tiyatro türü|Opera
+O|b|Amerikan Sinema Akademisi'nin verdiği heykelcik ödül|Oscar/Oskar
+O|b|Japon kağıt katlama sanatı|Origami
+O|b|Kıskançlıkla karısı Desdemona'yı öldüren Shakespeare kahramanı|Otello/Othello
+O|b|Türkiye'nin ilk Nobel Edebiyat Ödülü sahibi yazar|Orhan Pamuk/Pamuk
+O|b|Nobel Barış Ödülü'nün verildiği şehir|Oslo
+O|b|Lir çalarak eşi Eurydike'yi yeraltından çıkarmaya çalışan ozan|Orpheus/Orfeus/Orfe
+Ö|b|Kişinin eğitim ve iş deneyimini özetleyen belge, CV|Özgeçmiş
+Ö|b|Bilmeden babasını öldürüp annesiyle evlenen Teb kralı|Ödipus/Oidipus/Oedipus
+Ö|b|Rubaileriyle ünlü İranlı şair ve matematikçi|Ömer Hayyam/Hayyam/Omar Khayyam
+Ö|b|Athena'nın, dokumacılıkta kendisine meydan okuyan Arakne'yi dönüştürdüğü hayvan|Örümcek
+Ö|b|Fransa'nın ABD'ye hediye ettiği, elinde meşale tutan anıt|Özgürlük Heykeli/Statue of Liberty
+Ö|b|Çin takviminde fareden sonra gelen ikinci hayvan|Öküz/Manda/Sığır
+Ö|b|İsrail ile komşusu arasında, aşırı tuzluluğu nedeniyle içinde batılmayan göl|Ölü Deniz/Lut Gölü
+Ö|b|Kısa düzyazı anlatı türü, hikaye|Öykü
+Ö|b|Türkiye'de 24 Kasım'da günü kutlanan meslek|Öğretmen/Öğretmenlik
+Ö|b|Kitabın başında yazarın esere dair açıklamalarını içeren bölüm|Önsöz/Ön söz
+P|b|Gize'deki dev firavun mezarları|Piramit/Piramitler
+P|b|Kübizmin öncülerinden İspanyol ressam|Picasso/Pikaso/Pablo Picasso
+P|b|Açılmaması gereken kutuyu açıp dünyaya kötülükleri salan ilk kadın|Pandora
+P|b|Yunan mitolojisinde üç dişli mızraklı denizler tanrısı|Poseidon/Posedon
+P|b|Atina'da bilgelik tanrıçası Athena'ya adanmış ünlü tapınak|Partenon/Parthenon
+P|b|Hiç büyümeyen, Varolmayan Ülke'de yaşayan çocuk|Peter Pan
+P|b|Yalan söyledikçe burnu uzayan tahta kukla|Pinokyo/Pinocchio
+P|b|Tanrılardan ateşi çalıp insanlara veren Titan|Prometheus/Prometeus
+P|b|Mitolojideki kanatlı at|Pegasus/Pegasos
+P|b|"Yevgeni Onegin"in yazarı, modern Rus edebiyatının kurucusu sayılan şair|Puşkin/Pushkin/Aleksandr Puşkin
+R|b|"Yeniden doğuş" anlamına gelen, Leonardo ve Michelangelo'nun dönemi|Rönesans/Renaissance
+R|b|Shakespeare'in trajedisinde Juliet'in sevgilisi|Romeo
+R|b|Zenginden alıp yoksula veren Sherwood Ormanı kahramanı|Robin Hood/Robin Hud
+R|b|"Gece Devriyesi" tablosunun Hollandalı ressamı|Rembrandt/Rembrant
+R|b|"Bütün yollar oraya çıkar" denen şehir|Roma/Rome
+R|b|Issız adada yıllarca yaşayan Daniel Defoe kahramanı|Robinson Crusoe/Robinson/Robenson Kruzo
+R|b|"Düşünen Adam" heykelinin Fransız heykeltıraşı|Rodin/Auguste Rodin
+R|b|Uzun saçlarını kuleden aşağı sarkıtan masal kızı|Rapunzel
+R|b|Kurtarıcı İsa heykelinin bulunduğu Brezilya kenti|Rio de Janeiro/Rio
+R|b|Müslümanların oruç tuttuğu ay|Ramazan
+S|b|Gize'deki aslan gövdeli, insan başlı dev heykel|Sfenks/Sfinks/Sphinx
+S|b|Stratford-upon-Avon doğumlu, en ünlü İngiliz oyun yazarı|Shakespeare/Şekspir/William Shakespeare
+S|b|"Geldim, gördüm, yendim" diyen Romalı komutan|Sezar/Jül Sezar/Julius Caesar
+S|b|İngiltere'de dev taşlardan oluşan tarih öncesi anıt|Stonehenge/Stonhenç
+S|b|Cezası, kayayı sonsuza dek tepeye yuvarlamak olan mitolojik kral|Sisifos/Sisyphos/Sizif
+S|b|Japonya'nın kılıç taşıyan savaşçı sınıfı|Samuray/Samurai/Samuraylar
+S|b|Şarkılarıyla denizcileri kayalıklara çeken mitolojik varlıklar|Sirenler/Siren
+S|b|Jean Valjean'ın hikayesini anlatan Victor Hugo romanı|Sefiller/Les Miserables
+S|b|Japonya'nın geleneksel ağır sıklet güreşi|Sumo
+S|b|Dünyanın en büyük sıcak çölü|Sahra/Sahara/Sahra Çölü
+Ş|b|Ölçülü ve kafiyeli dizelerden oluşan edebi tür|Şiir
+Ş|b|Binbir Gece Masalları'nı anlatan kadın|Şehrazat/Şehrazad/Şeherazat/Scheherazade
+Ş|b|Ramazan ayının ardından gelen bayram|Şeker Bayramı/Ramazan Bayramı
+Ş|b|"Piyanonun şairi" denen Polonyalı besteci|Şopen/Chopin/Frederic Chopin
+Ş|b|Mum dikmeye yarayan ayaklı aydınlatma eşyası|Şamdan
+Ş|b|Orta Çağ'da zırhlı atlı savaşçı|Şövalye
+Ş|b|Baker Sokağı 221B'de oturan ünlü dedektif|Şerlok Holmes/Sherlock Holmes/Sherlock
+Ş|b|Eski Türklerde ruhlarla iletişim kurduğuna inanılan din adamı, kam|Şaman
+Ş|b|Fransa'da soylulara ait kale ya da büyük köşk|Şato/Chateau
+Ş|b|Yarı kadın yarı yılan, Anadolu efsanelerindeki yılanların şahı|Şahmeran
+T|b|1912'de ilk seferinde buzdağına çarpıp batan gemi|Titanik/Titanic
+T|b|"Savaş ve Barış"ın Rus yazarı|Tolstoy/Lev Tolstoy
+T|b|Agra'da Şah Cihan'ın eşi için yaptırdığı mermer anıt mezar|Tac Mahal/Taj Mahal
+T|b|Yunanlıların Truva'ya girmek için kullandığı tahta hile|Truva Atı/Tahta at
+T|b|İskandinav mitolojisinde çekiçli gök gürültüsü tanrısı|Thor/Tor
+T|b|Arjantin'e özgü tutkulu çift dansı|Tango
+T|b|Mezarı 1922'de Howard Carter tarafından bulunan genç firavun|Tutankamon/Tutankhamun
+T|b|Japonya'nın başkenti|Tokyo
+T|b|Dalai Lama'nın ruhani lideri olduğu Himalaya bölgesi|Tibet
+T|b|Ormanda maymunlarca büyütülen Edgar Rice Burroughs kahramanı|Tarzan
+U|b|Tanımlanamayan uçan cisim, İngilizce kısaltması|UFO
+U|b|Avrupa ile Asya arasında doğal sınır sayılan Rusya'daki sıradağlar|Ural Dağları/Urallar/Ural
+U|b|Hawaii ile özdeşleşen dört telli küçük gitar|Ukulele
+U|b|Dünya Mirası Listesi'ni hazırlayan Birleşmiş Milletler kuruluşu|UNESCO/Unesko
+U|b|Halısıyla ünlü Ege ili|Uşak
+U|b|Göbeklitepe'nin bulunduğu il, halk arasındaki kısa adıyla|Urfa/Şanlıurfa
+U|b|Mızrapla çalınan, perdesiz, armut gövdeli Doğu çalgısı|Ud/Ut
+U|b|Güneş'e uzaklık sırasına göre yedinci gezegen|Uranüs/Uranus
+U|b|Doğu Türkistan'da yaşayan Türk halkı|Uygur/Uygurlar
+U|b|Bursa'daki, eski adı Keşiş Dağı olan kayak merkezi|Uludağ
+Ü|b|Lise sonrası yükseköğretim kurumu|Üniversite
+Ü|b|Thomas More'un ideal toplum düzenini anlatan eserinin adı|Ütopya/Utopia
+Ü|b|Şarabın yapıldığı meyve|Üzüm
+Ü|b|"Kâtibim" türküsünde adı geçen, Kız Kulesi'nin karşısındaki İstanbul semti|Üsküdar
+Ü|b|Petra antik kentinin bulunduğu Orta Doğu ülkesi|Ürdün/Jordan
+Ü|b|Ünlem bildiren "!" işaretinin adı|Ünlem/Ünlem işareti
+Ü|b|Bermuda ...: Gemi ve uçakların gizemli şekilde kaybolduğu söylenen bölge|Üçgen/Bermuda Üçgeni/Şeytan Üçgeni
+Ü|b|Yedi Kızkardeş de denen, Boğa takımyıldızındaki yıldız kümesi|Ülker/Süreyya/Pleiades
+Ü|b|Kuzey Makedonya'nın başkenti|Üsküp/Skopje
+Ü|b|Kapadokya'da peribacalarıyla ünlü Nevşehir ilçesi|Ürgüp
+V|b|M.S. 79'da Pompeii'yi küller altında bırakan yanardağ|Vezüv/Vezüv Yanardağı/Vesuvius
+V|b|"Yıldızlı Gece"nin Hollandalı ressamı|Van Gogh/Van Gog/Vincent van Gogh
+V|b|Kanalları ve gondollarıyla ünlü İtalyan şehri|Venedik/Venezia/Venice
+V|b|Roma mitolojisinde aşk ve güzellik tanrıçası|Venüs/Venus
+V|b|Dünyanın yüzölçümü en küçük ülkesi|Vatikan/Vatican
+V|b|"Dört Mevsim"in İtalyan bestecisi|Vivaldi/Antonio Vivaldi
+V|b|Orta Çağ'ın İskandinav denizci savaşçıları|Viking/Vikingler
+V|b|Kan emen ölümsüz yaratık|Vampir
+V|b|İskandinav mitolojisinde savaşta ölen kahramanların gittiği salon|Valhalla/Valhala
+V|b|Mozart ve Beethoven'ın yaşadığı Avusturya başkenti|Viyana/Vienna/Wien
+Y|b|Lav püskürten dağ|Yanardağ/Yanar dağ
+Y|b|"Sevelim sevilelim, bu dünya kimseye kalmaz" diyen halk şairi|Yunus Emre/Yunus
+Y|b|Çin felsefesinde birbirini tamamlayan karşıt iki güç|Yin Yang/Yin-Yang
+Y|b|Himalayalarda yaşadığı söylenen efsanevi kar adamı|Yeti
+Y|b|Hindistan kökenli beden ve zihin disiplini|Yoga
+Y|b|Maori halkının yaşadığı, başkenti Wellington olan ada ülkesi|Yeni Zelanda/New Zealand
+Y|b|İlk modern olimpiyatlara 1896'da ev sahipliği yapan ülke|Yunanistan
+Y|b|Tolkien'in Orta Dünya'da geçen ünlü fantastik romanı|Yüzüklerin Efendisi
+Y|b|Zodyakta İkizler'den sonra gelen burç|Yengeç/Yengeç burcu
+Y|b|Batman'in simgesi olan hayvan|Yarasa
+Z|b|Tavlada atılan küp|Zar
+Z|b|Olimpos'un baş tanrısı|Zeus
+Z|b|Japonya'da gelişen, meditasyon odaklı Budizm okulu|Zen/Zen Budizmi
+Z|b|Athena'nın Atina halkına hediye ettiği ağaç|Zeytin/Zeytin ağacı
+Z|b|Siyah maskeli, kılıcıyla iz bırakan Kaliforniyalı kahraman|Zorro/Zoro
+Z|b|Burçların yer aldığı gökyüzü kuşağı|Zodyak/Zodiac/Zodyak kuşağı
+Z|b|Boynu en uzun kara hayvanı|Zürafa
+Z|b|Kaf Dağı'nda yaşadığına inanılan efsanevi kuş|Zümrüdüanka/Anka/Simurg
+Z|b|"Çingene Kızı" mozaiğiyle ünlü Gaziantep'teki antik kent|Zeugma
+Z|b|Ateşe kutsal anlam yükleyen eski İran dininin peygamberi|Zerdüşt/Zoroaster

@@ -1,0 +1,280 @@
+A|b|1402'de Osmanlı ile Timur arasında yapılan savaş (bir şehir adıyla)|Ankara Savaşı/Ankara
+A|b|Kurtuluş Savaşı'nda gelişmeleri duyurmak için 1920'de kurulan haber ajansı|Anadolu Ajansı/Anadolu
+A|b|1934'te Soyadı Kanunu ile TBMM tarafından Mustafa Kemal'e verilen soyadı|Atatürk
+A|b|25 Nisan 1915 çıkarmasının yapıldığı, Anzak Koyu'nu da kapsayan burun|Arıburnu
+A|b|750'de iktidara gelen, başkenti Bağdat olan halifelik hanedanı|Abbasiler/Abbasi/Abbasi Devleti
+A|b|22 Haziran 1919'da "Milletin istiklalini yine milletin azim ve kararı kurtaracaktır" diyen genelge|Amasya Genelgesi/Amasya
+A|b|Hükümdarı Uzun Hasan olan Türkmen devleti|Akkoyunlular/Akkoyunlu
+A|b|1071'de imparator Romen Diyojen'i esir alan sultan|Alparslan/Alp Arslan
+A|b|Demokrasinin beşiği sayılan antik Yunan şehir devleti|Atina
+A|b|MÖ 31'de Aktium'da Antonius ve Kleopatra'yı yenip ilk Roma imparatoru olan|Augustus/Octavianus/Oktavyanus
+B|b|1453'te İstanbul'un fethiyle yıkılan imparatorluk|Bizans/Doğu Roma
+B|b|1326'da fethedilip Osmanlı başkenti yapılan şehir|Bursa
+B|b|Osmanlı'da sadrazamlık makamına ve hükümete verilen "Yüksek Kapı" anlamlı ad|Babıali/Bab-ı Ali
+B|b|14 Temmuz 1789'da Paris halkının bastığı hapishane-kale|Bastil/Bastille
+B|b|1538'de Preveze Deniz Savaşı'nı kazanan Osmanlı kaptan-ı deryası|Barbaros/Barbaros Hayreddin Paşa/Hızır Reis
+B|b|Asma bahçeleriyle ünlü antik Mezopotamya şehri|Babil
+B|b|1878'de Ayastefanos'u değiştiren kongre ve antlaşma (bir şehir adıyla)|Berlin Antlaşması/Berlin/Berlin Kongresi
+B|b|1521'de fethedilen, "Macaristan'ın kapısı" sayılan kale şehir|Belgrad
+B|b|Kardeşi Kül Tigin ile birlikte adına yazıt dikilen Türk kağanı|Bilge Kağan/Bilge Kaan
+B|b|624'te Müslümanların Mekkelilere karşı kazandığı ilk büyük savaş|Bedir/Bedir Savaşı
+C|b|Moğol İmparatorluğu'nun kurucusu|Cengiz Han/Cengiz
+C|b|29 Ekim 1923'te ilan edilen yönetim biçimi|Cumhuriyet
+C|b|Osmanlı'da gayrimüslimlerden alınan baş vergisi|Cizye
+C|b|Mustafa Kemal'in cep saatine şarapnel isabet ettiği 1915 muharebesinin yapıldığı tepe|Conkbayırı/Conk Bayırı
+C|b|I. Dünya Savaşı'nda Suriye'deki 4. Ordu'ya komuta eden "üç paşa"dan biri|Cemal Paşa/Cemal
+C|b|16 ve 17. yüzyıllarda Anadolu'da çıkan isyanlara verilen genel ad|Celali İsyanları/Celali
+C|b|II. Mehmet'in oğlu, taht mücadelesini kaybedip Avrupa'da esir olarak ölen şehzade|Cem Sultan/Cem
+C|b|Mustafa Kemal'in 1923'te kurduğu ilk siyasi parti (ilk adı Halk Fırkası)|Cumhuriyet Halk Partisi/CHP/Cumhuriyet Halk Fırkası
+C|b|1830'da Fransa'nın işgal ettiği, Osmanlı'ya bağlı Kuzey Afrika toprağı|Cezayir
+C|b|Türkiye'nin üçüncü cumhurbaşkanı|Celal Bayar/Bayar
+Ç|b|1514'te Osmanlı ile Safeviler arasında yapılan meydan savaşı|Çaldıran/Çaldıran Savaşı
+Ç|b|18 Mart 1915'te düşman donanmasının geçemediği boğaz|Çanakkale/Çanakkale Boğazı
+Ç|b|Kuzeydeki göçebelere karşı yapılan dünyanın en uzun savunma yapısı|Çin Seddi
+Ç|b|1770'te Osmanlı donanmasının Rus donanmasınca yakıldığı liman|Çeşme/Çeşme Baskını
+Ç|b|Kurtuluş Savaşı'nda düzensiz birlikleriyle önce Ankara'yı destekleyip 1920 sonunda isyan eden lider|Çerkez Ethem/Ethem Bey
+Ç|b|İstanbul'un fethinin ardından idam edilen sadrazam|Çandarlı Halil Paşa/Çandarlı/Çandarlı Halil
+Ç|b|Konya'daki yaklaşık 9000 yıllık neolitik yerleşim yeri|Çatalhöyük
+Ç|b|Türk tarihinde ilk donanmayı kuran 11. yüzyıl beyi|Çaka Bey/Çaka
+Ç|b|Cumhurbaşkanlığı köşküne adını veren başkent semti|Çankaya/Çankaya Köşkü
+Ç|b|Rus hükümdarlarının unvanı|Çar
+D|b|30 Ağustos 1922 Başkomutanlık Meydan Muharebesi'nin yapıldığı yer|Dumlupınar
+D|b|Osmanlı'da Hristiyan çocuklarının toplanıp kapıkulu olarak yetiştirildiği sistem|Devşirme
+D|b|Osmanlı'da devlet işlerinin görüşüldüğü, sadrazamın başkanlık ettiği kurul|Divan/Divan-ı Hümayun/Divanı Hümayun
+D|b|1071 sonrası Tokat-Niksar yöresinde kurulan ilk Türk beyliklerinden|Danişmentliler/Danişmentli
+D|b|1040'ta Tuğrul ve Çağrı Beylerin Sultan Mesud'u yendiği savaş|Dandanakan/Dandanakan Savaşı
+D|b|1881'de Osmanlı borçlarını yönetmek için kurulan idare|Düyun-u Umumiye/Duyunu Umumiye/Düyunu Umumiye
+D|b|1933 üniversite reformuyla kapatılıp yerine İstanbul Üniversitesi kurulan kurum|Darülfünun
+D|b|10 Kasım 1938'de Mustafa Kemal'in vefat ettiği saray|Dolmabahçe Sarayı/Dolmabahçe
+D|b|1950 seçimlerini kazanarak iktidara gelen parti|Demokrat Parti/DP
+D|b|MÖ 490'da Maraton Savaşı'nda ordusu yenilen Pers kralı|Darius/I. Darius/Dara
+E|b|Osmanlı Devleti'nin kurucusunun babası|Ertuğrul/Ertuğrul Gazi/Ertuğrul Bey
+E|b|23 Temmuz 1919'da toplanan doğu illeri kongresi|Erzurum Kongresi/Erzurum
+E|b|İstanbul'un fethine kadar Osmanlı başkenti olan Trakya şehri|Edirne
+E|b|Artemis Tapınağı'nın bulunduğu, Selçuk ilçesindeki antik kent|Efes
+E|b|Muaviye'nin kurduğu, 661-750 arasında hüküm süren halifelik hanedanı|Emeviler/Emevi
+E|b|Kazıklı Voyvoda III. Vlad'ın yönettiği Tuna kuzeyindeki prenslik|Eflak
+E|b|Müslümanların İber Yarımadası'ndaki topraklarına verilen ad|Endülüs
+E|b|1588'de İspanyol Armadası'nı yenen İngiliz kraliçesi|Elizabeth/I. Elizabeth/Elizabet
+E|b|İslam'ın ilk halifesi|Ebubekir/Hz. Ebubekir/Ebu Bekir
+E|b|II. Dünya Savaşı'nda Almanların kullandığı ünlü şifre makinesi|Enigma
+F|b|İstanbul'u fetheden II. Mehmet'in unvanı|Fatih/Fatih Sultan Mehmet
+F|b|Bugünkü alfabelerin atası sayılan alfabeyi geliştiren, ticaretle ünlü antik Akdeniz halkı|Fenikeliler/Fenike
+F|b|Osmanlı'da padişahın yazılı emri|Ferman
+F|b|1922'de mareşal olan, uzun yıllar Genelkurmay Başkanlığı yapan komutan|Fevzi Çakmak/Fevzi Paşa/Fevzi
+F|b|1789'da başlayıp "Özgürlük, Eşitlik, Kardeşlik" sloganını yayan devrim|Fransız İhtilali/Fransız Devrimi/Fransız İhtilâli
+F|b|1914'te Saraybosna'da suikaste kurban giden Avusturya veliahdı|Franz Ferdinand/Ferdinand
+F|b|1930'da kısa ömürlü Serbest Fırka'yı kuran siyasetçi|Fethi Okyar/Fethi Bey/Ali Fethi Okyar
+F|b|Eski Mısır hükümdarlarına verilen unvan|Firavun
+F|b|969'da Kahire'yi kuran Şii hanedan|Fatımiler/Fatımi
+F|b|Orta Çağ Avrupası'nda senyör-serf ilişkisine dayanan düzen|Feodalite/Feodalizm
+G|b|Orhun Yazıtları'nı diken Türk devleti|Göktürk/Göktürkler/Kök Türk
+G|b|Hindistan'a 17 sefer düzenleyen Sultan Mahmud'un Türk devleti|Gazneliler/Gazne
+G|b|1915'te Anzak ve İngiliz çıkarmalarına sahne olan Trakya yarımadası|Gelibolu/Gelibolu Yarımadası
+G|b|1921'de TBMM'nin mareşallik rütbesiyle birlikte Mustafa Kemal'e verdiği unvan|Gazi
+G|b|1839'da Tanzimat'ı başlatan belge (okunduğu parkın adıyla)|Gülhane/Gülhane Hatt-ı Hümayunu/Gülhane Hattı Hümayunu
+G|b|Frigya'nın başkenti, düğümüyle ünlü antik kent|Gordion
+G|b|İtalyan birliğinin kahramanı, Kızıl Gömlekliler'in lideri|Garibaldi
+G|b|Hindistan bağımsızlık hareketinin lideri, Tuz Yürüyüşü'nü düzenleyen|Gandhi/Mahatma Gandhi
+G|b|Güneydoğu Anadolu'da, bilinen en eski tapınak alanı kabul edilen yer|Göbeklitepe/Göbekli Tepe
+G|b|1920'de TBMM'nin Ermenistan ile imzaladığı ilk uluslararası antlaşma|Gümrü Antlaşması/Gümrü
+H|b|Attila'nın hükümdarı olduğu Türk devleti|Hun/Hunlar/Avrupa Hun
+H|b|Mısır ile bilinen ilk yazılı barış antlaşması Kadeş'i imzalayan Anadolu uygarlığı|Hititler/Hitit
+H|b|MÖ 18. yüzyılda yazılı kanunlarıyla ünlü Mezopotamya kralı|Hammurabi
+H|b|1096'da başlayan, Kudüs'ü almayı amaçlayan Avrupa seferleri|Haçlı Seferleri/Haçlılar
+H|b|1939'da Türkiye'ye katılan il|Hatay
+H|b|Moğol istilasıyla yıkılan, son hükümdarı Celaleddin olan Türk devleti|Harzemşahlar/Harezmşahlar
+H|b|622'de Mekke'den Medine'ye yapılan göç|Hicret
+H|b|Nazi Almanyası'nın lideri|Hitler/Adolf Hitler
+H|b|6 Ağustos 1945'te ilk atom bombasının atıldığı şehir|Hiroşima/Hiroshima
+H|b|15 Mayıs 1919 işgali sırasında düşmana ilk kurşunu atan gazeteci|Hasan Tahsin
+I|i|1402'de Timur'a esir düşen Osmanlı padişahı|Yıldırım Bayezid/Yıldırım Bayezit/Yıldırım
+I|i|I. Murat döneminde Meriç kıyısında düşman ordusuna yapılan ünlü gece baskını|Sırpsındığı/Sırp Sındığı
+I|i|1783'te Rusya'nın ilhak ettiği yarımada|Kırım
+I|i|1176'da Miryokefalon'da Manuel Komnenos'u yenen sultan|Kılıç Arslan/II. Kılıç Arslan/Kılıçarslan
+I|i|Osmanlı'da düşman topraklarına baskın yapan hafif süvari|Akıncı/Akıncılar
+I|i|Osmanlı'da sipahiye hizmet karşılığı verilen en küçük dirlik|Tımar
+I|i|1974 Barış Harekâtı'nın yapıldığı ada|Kıbrıs
+I|i|1914-15 kışında binlerce askerin soğuktan şehit düştüğü harekât|Sarıkamış/Sarıkamış Harekâtı
+I|i|II. Abdülhamid'in yaşadığı İstanbul sarayı|Yıldız Sarayı/Yıldız
+I|i|Divanü Lügati't-Türk'ün yazarı|Kaşgarlı Mahmud/Kaşgarlı Mahmut/Kaşgarlı
+İ|b|İsmet Paşa'ya soyadını veren, iki kez kazanılan muharebe|İnönü
+İ|b|1571'de Osmanlı donanmasının Kutsal Birlik'e yenildiği deniz savaşı|İnebahtı/Lepanto
+İ|b|12 Mart 1921'de TBMM'de kabul edilen milli marş|İstiklal Marşı
+İ|b|Pers İmparatorluğu'nu yıkan Makedon kralı|İskender/Büyük İskender
+İ|b|İlk Türk matbaasını kuran kişi|İbrahim Müteferrika/Müteferrika
+İ|b|Hülagü'nün kurduğu, İran merkezli Moğol devleti|İlhanlılar/İlhanlı
+İ|b|1908 ihtilaliyle anayasal düzeni yeniden getiren cemiyet|İttihat ve Terakki/İttihat ve Terakki Cemiyeti
+İ|b|Çin'den Avrupa'ya uzanan tarihi ticaret yolu|İpek Yolu
+İ|b|1923'te Türkiye İktisat Kongresi'nin toplandığı şehir|İzmir
+İ|b|Doğubayazıt'taki ünlü 18. yüzyıl sarayı|İshak Paşa Sarayı/İshak Paşa
+J|b|MÖ 44'te 15 Mart'ta suikastle öldürülen Romalı lider (Latince adı)|Julius Caesar/Jül Sezar/Julius Sezar/Julius
+J|b|1905'te Rusya'yı yenen Asya ülkesi|Japonya
+J|b|II. Abdülhamid'e muhalif Osmanlı aydınlarına Avrupa'da verilen ad|Jön Türkler/Jön Türk
+J|b|1431'de yakılan, Orleans kuşatmasını kaldıran Fransız kız kahraman|Jeanne d'Arc/Jan Dark/Jeanne dArc
+J|b|537'de Ayasofya'yı yeniden inşa ettiren imparator|Justinianus/Jüstinyen/Justinyen
+J|b|ABD Bağımsızlık Bildirgesi'nin ana yazarı, ülkenin 3. başkanı|Jefferson/Thomas Jefferson
+J|b|1789 devriminde Terör Dönemi'ni başlatan radikal siyasi kulüp|Jakobenler/Jakoben
+J|b|1916'da yapılan, I. Dünya Savaşı'nın en büyük deniz savaşı|Jutland/Jutland Savaşı
+J|b|1963'te Dallas'ta suikastle öldürülen ABD başkanı|John F. Kennedy/JFK/Kennedy
+J|b|1607'de İngilizlerin Kuzey Amerika'da kurduğu ilk kalıcı koloni|Jamestown
+K|b|Osmanlı'nın en uzun süre tahtta kalan padişahının unvanı|Kanuni/Kanuni Sultan Süleyman
+K|b|1389'da I. Murat'ın şehit düştüğü savaş|Kosova/Birinci Kosova/I. Kosova/Kosova Savaşı
+K|b|1876'da ilan edilen ilk Osmanlı anayasası|Kanun-i Esasi/Kanuni Esasi
+K|b|1920'de Doğu Cephesi komutanı olarak Kars'ı geri alan paşa|Kazım Karabekir/Karabekir
+K|b|Hannibal'in ülkesi, MÖ 146'da yıkılan Kuzey Afrika şehri|Kartaca
+K|b|Kurtuluş Savaşı başında oluşturulan düzensiz milli direniş birlikleri|Kuva-yi Milliye/Kuvayı Milliye/Kuvayi Milliye
+K|b|1699'da imzalanan, Osmanlı'nın ilk büyük toprak kaybını getiren antlaşma|Karlofça/Karlofça Antlaşması
+K|b|1492'de Amerika'ya ulaşan Cenevizli denizci|Kristof Kolomb/Kolomb
+K|b|Yusuf Has Hacib'in 11. yüzyılda yazdığı eser|Kutadgu Bilig
+K|b|1277'de Türkçeyi resmi dil ilan eden bey|Karamanoğlu Mehmet Bey/Karamanoğlu
+L|b|1923'te imzalanan, yeni Türkiye'yi tanıyan antlaşma|Lozan/Lozan Antlaşması
+L|b|1718-1730 arasındaki Osmanlı dönemine verilen ad|Lale Devri
+L|b|1917 Bolşevik Devrimi'nin lideri|Lenin
+L|b|ABD İç Savaşı sırasında köleliği kaldıran başkan|Lincoln/Abraham Lincoln
+L|b|1921 başında TBMM heyetinin de katıldığı uluslararası konferans (şehir adıyla)|Londra Konferansı/Londra
+L|b|Parayı ilk kullanan Anadolu uygarlığı|Lidyalılar/Lidya
+L|b|1517'de 95 tezini yayımlayarak Reform'u başlatan din adamı|Luther/Martin Luther
+L|b|1793'te giyotinle idam edilen Fransa kralı|Louis/XVI. Louis/16. Louis/Lui
+L|b|Thermopylae'de 300 Spartalıyla savaşan kral|Leonidas
+L|b|Osmanlı kaynaklarında Polonya'nın adı|Lehistan
+M|b|1071'de Anadolu'nun kapılarını Türklere açan savaş|Malazgirt/Malazgirt Savaşı
+M|b|30 Ekim 1918'de imzalanan ateşkes|Mondros/Mondros Ateşkes Antlaşması/Mondros Mütarekesi
+M|b|1516'da Memlüklere karşı kazanılan savaş|Mercidabık/Mercidabık Savaşı
+M|b|11 Ekim 1922'de imzalanan ateşkes antlaşması|Mudanya/Mudanya Ateşkes Antlaşması
+M|b|Türk ordusunda onluk sistemi kurduğu kabul edilen, MÖ 209'da tahta çıkan hükümdar|Mete Han/Mete
+M|b|1526'da Macar ordusunun yenildiği meydan savaşı|Mohaç/Mohaç Meydan Savaşı
+M|b|1920'de son Osmanlı Mebusan Meclisi'nde kabul edilen ulusal belge|Misak-ı Milli/Misakı Milli
+M|b|Safahat'ın yazarı, milli marşımızın şairi|Mehmet Akif Ersoy/Mehmet Akif
+M|b|Osmanlı'da 1876'da ilk kez ilan edilen, padişahın yanında meclisin bulunduğu yönetim|Meşrutiyet/I. Meşrutiyet
+M|b|13. yüzyılda Kubilay Han'ın sarayına giden İtalyan gezgin|Marco Polo/Marko Polo
+N|b|Waterloo'da yenilen Fransız imparator|Napolyon/Napoleon
+N|b|III. Selim'in kurduğu yeni ordu|Nizam-ı Cedid/Nizamı Cedid
+N|b|1396'da Macar kralı Sigismund'un ordusunun yenildiği savaş|Niğbolu/Niğbolu Savaşı
+N|b|Eski Mısır uygarlığının kıyısında geliştiği nehir|Nil
+N|b|Melikşah'ın ünlü veziri, Siyasetname'nin yazarı|Nizamülmülk/Nizam ül-Mülk
+N|b|93 Harbi'nde Aziziye Tabyası savunmasıyla ünlenen kadın kahraman|Nene Hatun
+N|b|6 Haziran 1944'te Müttefik çıkarmasının yapıldığı Fransız bölgesi|Normandiya
+N|b|MS 64'teki büyük yangınla anılan zalim Roma imparatoru|Neron/Nero
+N|b|II. Dünya Savaşı sonrası savaş suçlularının yargılandığı Alman şehri|Nürnberg/Nuremberg/Nürnberg Mahkemeleri
+N|b|1839'da Osmanlı ordusunun Mısır kuvvetlerine yenildiği savaş|Nizip/Nizip Savaşı
+O|b|Osmanlı Devleti'nin kurucusu|Osman/Osman Bey/Osman Gazi
+O|b|Osmanlı'da ilk düzenli orduyu kuran ve ilk parayı bastıran bey|Orhan Bey/Orhan Gazi/Orhan
+O|b|1473'te II. Mehmet'in Uzun Hasan'ı yendiği savaş|Otlukbeli/Otlukbeli Savaşı
+O|b|Antik Yunan'da MÖ 776'da başladığı kabul edilen oyunlar|Olimpiyat Oyunları/Olimpiyat/Olimpiyatlar
+O|b|Türkmen olarak da anılan, 24 boydan oluşan Türk topluluğu|Oğuzlar/Oğuz
+O|b|476'da başlayıp 1453'te sona erdiği kabul edilen tarih çağı|Orta Çağ/Ortaçağ
+O|b|1480'de Gedik Ahmet Paşa'nın aldığı İtalya kenti|Otranto
+O|b|476'da Batı Roma'nın son imparatorunu tahttan indiren Germen lideri|Odoaker/Odoacer
+O|b|1947'de İtalya'dan Yunanistan'a geçen Ege adaları|Oniki Ada/On İki Ada/Onikiada
+O|b|Midilli doğumlu, 1518'de Tilimsan'da ölen, ünlü denizci kardeşlerin büyüğü|Oruç Reis/Oruç
+Ö|i|Osmanlı Beyliği'nin kurulduğu kasaba|Söğüt
+Ö|b|Orhun Yazıtları'nda kutsal yurt olarak geçen bölge|Ötüken
+Ö|b|1229'da tahta çıkan, Moğol İmparatorluğu'nun ikinci büyük hanı|Ögedey/Ögeday
+Ö|b|İslam'ın ikinci halifesi|Ömer/Hz. Ömer
+Ö|b|Osmanlı'da ürünün onda biri oranında alınan vergi|Öşür/Aşar
+Ö|i|1243'te Moğolların Anadolu'ya hâkim olmasını sağlayan savaş|Kösedağ/Kösedağ Savaşı
+Ö|i|14-16. yüzyıllarda İtalya'da başlayan "yeniden doğuş" dönemi|Rönesans
+Ö|i|1656'da sadrazam olup kendi adıyla anılan bir dönemi başlatan vezir|Köprülü Mehmet Paşa/Köprülü
+Ö|i|1651'de saray entrikası sonucu boğdurulan, IV. Mehmet'in büyükannesi olan güçlü sultan|Kösem Sultan/Kösem
+Ö|i|1638'de Bağdat'ı geri alan padişah|Dördüncü Murat/IV. Murat/4. Murat
+P|b|1513'te ünlü dünya haritasını çizen Osmanlı denizcisi|Piri Reis
+P|b|1718'de Avusturya ile imzalanan antlaşma|Pasarofça/Pasarofça Antlaşması
+P|b|MS 79'da Vezüv'ün patlamasıyla küller altında kalan kent|Pompei/Pompeii
+P|b|7 Aralık 1941'de ABD'nin savaşa girmesine yol açan baskının yapıldığı Hawaii limanı|Pearl Harbor
+P|b|1877-78 Osmanlı-Rus Savaşı'nda aylarca süren savunmasıyla ünlü Bulgar kenti|Plevne
+P|b|1730'da III. Ahmet'in tahttan inmesine yol açan isyanın lideri|Patrona Halil
+P|b|1711'de Baltacı Mehmet Paşa'nın I. Petro'yu kuşattığı nehir|Prut/Prut Savaşı
+P|b|Gize'deki dev Eski Mısır anıt mezarları|Piramitler/Piramit/Keops Piramidi
+P|b|1856'da Osmanlı'nın Avrupa devletler topluluğuna kabul edildiği antlaşma (şehir adıyla)|Paris Antlaşması/Paris
+P|b|Osmanlı tarihinde "Makbul" ve "Maktul" lakaplarıyla anılan sadrazam|Pargalı İbrahim Paşa/Pargalı
+R|b|II. Mehmet'in 1452'de Boğaz'a yaptırdığı hisar|Rumeli Hisarı/Rumelihisarı
+R|b|Kadeş Antlaşması'nı Mısır adına imzalayan hükümdar|Ramses/II. Ramses
+R|b|1918 ateşkesini Osmanlı adına imzalayan Bahriye Nazırı|Rauf Orbay/Rauf Bey/Hüseyin Rauf
+R|b|1794'te giyotinle idam edilen, Terör Dönemi'nin önde gelen devrimcisi|Robespierre
+R|b|Mihrimah Sultan'ın eşi olan 16. yüzyıl sadrazamı|Rüstem Paşa
+R|b|Selahaddin Eyyubi ile mücadele eden "Aslan Yürekli" lakaplı İngiliz kralı|Richard/Aslan Yürekli Richard/I. Richard
+R|b|Romanov ailesi üzerinde etkili olan, 1916'da öldürülen Sibiryalı mistik|Rasputin
+R|b|1522'de Saint Jean Şövalyelerinden alınan Ege adası|Rodos
+R|b|ABD'yi II. Dünya Savaşı'nda yöneten, dört kez seçilen başkan|Roosevelt/Franklin D. Roosevelt
+R|b|1577'de Takiyüddin'in İstanbul'da kurduğu, kısa süre sonra yıktırılan gözlemevi|Rasathane/İstanbul Rasathanesi
+S|b|22 gün 22 gece süren 1921 meydan muharebesi|Sakarya/Sakarya Meydan Muharebesi
+S|b|10 Ağustos 1920'de imzalanan, uygulanamayan antlaşma|Sevr/Sevr Antlaşması
+S|b|4 Eylül 1919'da toplanan, tüm yurdu temsil eden kongre|Sivas Kongresi/Sivas
+S|b|19 Mayıs 1919'da Mustafa Kemal'in çıktığı liman şehri|Samsun
+S|b|Tuğrul ve Çağrı Beylerin kurduğu Türk devleti|Selçuklular/Büyük Selçuklu/Selçuklu
+S|b|Süleymaniye ve Selimiye camilerinin mimarı|Sinan/Mimar Sinan
+S|b|Üç padişaha üst üste sadrazamlık yapan, Bosna kökenli vezir|Sokullu Mehmet Paşa/Sokullu
+S|b|18 Mart 1915'te 275 kiloluk top mermisini sırtında taşıyan topçu eri|Seyit Onbaşı/Koca Seyit
+S|b|1 Kasım 1922'de TBMM kararıyla kaldırılan kurum|Saltanat
+S|b|Çivi yazısını bulan Mezopotamya uygarlığı|Sümerler/Sümer
+Ş|b|Osmanlı Devleti'nin kurucusunun manevi danışmanı ve kayınpederi|Şeyh Edebali/Edebali
+Ş|b|Kurtuluş Savaşı'nda cephane taşırken donarak şehit olan kadın|Şerife Bacı
+Ş|b|1516'da Osmanlı'ya katılan, bugün Suriye'nin başkenti olan şehir|Şam/Dımaşk
+Ş|b|1501'de Tebriz'de tahta çıkan Safevi devletinin kurucusu|Şah İsmail
+Ş|b|1925'te çıkan ve Takrir-i Sükun Kanunu'na yol açan isyan|Şeyh Sait İsyanı/Şeyh Sait
+Ş|b|1925'te çıkarılan, başlık giyimini düzenleyen kanun|Şapka Kanunu/Şapka
+Ş|b|800'de imparator ilan edilen Frank kralı|Şarlman/Charlemagne
+Ş|b|1860'ta Agah Efendi ile ilk özel Türk gazetesini çıkaran yazar|Şinasi/İbrahim Şinasi
+Ş|b|Osmanlı'da din işlerinin en yüksek makamı|Şeyhülislam
+Ş|b|I. Dünya Savaşı'nda Osmanlı'ya isyan eden Mekke emiri|Şerif Hüseyin
+T|b|Tahta at hilesiyle düşen antik kent|Truva/Troya/Troia
+T|b|751'de Çin ordusunun yenildiği, Orta Asya'da İslam'ın yayılmasında dönüm noktası olan savaş|Talas/Talas Savaşı
+T|b|II. Mehmet'in yaptırdığı, yaklaşık 400 yıl padişahların yaşadığı saray|Topkapı Sarayı/Topkapı
+T|b|1921'de kabul edilen ilk Türkiye anayasası|Teşkilat-ı Esasiye/Teşkilatı Esasiye
+T|b|711'de Afrika'dan İspanya'ya geçen, bir boğaza adını veren komutan|Tarık bin Ziyad/Tarık
+T|b|1911'de İtalya'nın Kuzey Afrika'ya saldırmasıyla başlayan savaş|Trablusgarp/Trablusgarp Savaşı
+T|b|Ağustos 1921'de halktan malzeme toplanmasını sağlayan emirler|Tekalif-i Milliye/Tekalifi Milliye
+T|b|Pers kralı Kiros'u yenen Saka kraliçesi|Tomris/Tomris Hatun
+T|b|Mezarı 1922'de Howard Carter tarafından bulunan Mısır kralı|Tutankamon
+T|b|1922'de Türk ordusuna esir düşen Yunan başkomutanı|Trikupis
+U|b|Yerleşik hayata geçen ilk Türk topluluğu|Uygur/Uygurlar
+U|b|1453 kuşatmasında surlara ilk sancağı diktiği anlatılan asker|Ulubatlı Hasan
+U|b|1571 yenilgisinden sonra donanmayı bir kışta yeniden kuran kaptan-ı derya|Uluç Ali Reis/Uluç Ali/Kılıç Ali Paşa
+U|b|Başkenti Tuşpa olan, Van çevresindeki antik krallık|Urartular/Urartu
+U|b|625'te Müslümanlarla Mekkeliler arasında yapılan savaş|Uhud/Uhud Savaşı
+U|b|Semerkant'ta gözlemevi kurduran astronom hükümdar|Uluğ Bey
+U|b|1912'de İtalya ile imzalanan, Libya'nın bırakıldığı antlaşma|Uşi Antlaşması/Uşi/Ouchy
+U|b|1453 kuşatması için dev toplar döken Macar usta|Urban/Macar Urban
+U|b|Mao'nun 1934-35'te Çin'deki büyük geri çekilişi|Uzun Yürüyüş
+U|b|Kurtuluş Savaşı'ndaki direnişi nedeniyle 1984'te "Şanlı" unvanı alan il|Urfa/Şanlıurfa
+Ü|i|Kahramanmaraş'ta işgalcilere ilk kurşunu sıkan kahraman|Sütçü İmam
+Ü|b|I. Dünya Savaşı'nda İngiltere, Fransa ve Rusya'nın oluşturduğu blok|Üçlü İtilaf/İtilaf Devletleri
+Ü|b|1882'de Almanya, Avusturya-Macaristan ve İtalya arasında kurulan blok|Üçlü İttifak
+Ü|i|1912 Balkan Savaşı'nda Pınarhisar ile birlikte anılan, Osmanlı'nın yenildiği muharebe|Lüleburgaz
+Ü|i|26 Ağustos 1922'de başlayan Türk saldırısı|Büyük Taarruz
+Ü|i|639'da kırk yiğitle Çin sarayına baskın yapan Türk prensi|Kürşad/Kürşat
+Ü|i|1931'de kurulan, Belleten dergisini çıkaran kurum|Türk Tarih Kurumu/TTK
+Ü|i|Avrupa'da Roxelana adıyla bilinen haseki sultan|Hürrem Sultan/Hürrem
+Ü|i|1812'de Osmanlı ile Rusya arasında imzalanan antlaşma (şehir adıyla)|Bükreş/Bükreş Antlaşması
+Ü|i|Temmuz 1921'de kaybedilen, iki şehir adıyla anılan muharebeler|Kütahya-Eskişehir/Kütahya-Eskişehir Muharebeleri
+V|b|Osmanlı'nın 1529 ve 1683'te kuşattığı şehir|Viyana
+V|b|Son Osmanlı padişahı|Vahdettin/VI. Mehmet/Mehmet Vahdettin
+V|b|1444'te II. Murat'ın Macar kralı Ladislas'ı yendiği savaş|Varna/Varna Savaşı
+V|b|Ümit Burnu'nu dolaşarak Hindistan'a ulaşan Portekizli denizci|Vasco da Gama
+V|b|455'te Roma'yı yağmalayan Germen kavmi|Vandallar/Vandal
+V|b|Doçlar tarafından yönetilen, lagün üzerine kurulu İtalyan deniz cumhuriyeti|Venedik
+V|b|I. Dünya Savaşı sonrası Almanya ile imzalanan antlaşma|Versay/Versailles/Versay Antlaşması
+V|b|Orta Çağ'da Avrupa kıyılarına akınlar düzenleyen İskandinav denizciler|Vikingler/Viking
+V|b|1826'da II. Mahmut'un ocağı kaldırmasına verilen "hayırlı olay" adı|Vaka-i Hayriye/Vakai Hayriye
+V|b|Osmanlı'da tahttaki padişahın annesine verilen unvan|Valide Sultan
+Y|b|Mısır seferiyle halifeliği Osmanlı'ya getiren padişah|Yavuz/Yavuz Sultan Selim
+Y|b|Osmanlı'nın başında ağa bulunan kapıkulu piyade askeri|Yeniçeri/Yeniçeriler
+Y|b|1230'da I. Alaeddin Keykubat'ın kazandığı savaş|Yassıçimen/Yassıçimen Savaşı
+Y|b|1337-1453 arasında İngiltere ile Fransa arasında süren savaşlar|Yüz Yıl Savaşları/Yüzyıl Savaşları
+Y|b|Şubat 1945'te üç Müttefik liderinin buluştuğu Karadeniz kıyısındaki konferans|Yalta/Yalta Konferansı
+Y|b|Kurtuluş Savaşı'nda Aydın yöresinde işgalcilere karşı savaşan efe|Yörük Ali Efe/Yörük Ali
+Y|b|636'da Arap ordusunun İmparator Herakleios'un ordusunu yendiği savaş|Yarmuk/Yarmuk Savaşı
+Y|b|Namık Kemal'in de içinde bulunduğu 1865'te kurulan cemiyet|Yeni Osmanlılar
+Y|b|Türkülere konu olan, Osmanlı'nın sürekli isyanlarla uğraştığı Arap Yarımadası vilayeti|Yemen
+Y|b|Tito'nun liderliğindeki, 1990'larda dağılan Balkan federasyonu|Yugoslavya
+Z|b|30 Ağustos'ta kutlanan bayram|Zafer Bayramı/Zafer
+Z|b|"Türkçülüğün Esasları" kitabının yazarı|Ziya Gökalp
+Z|b|MÖ 202'de Hannibal'in yenildiği savaş|Zama/Zama Savaşı
+Z|b|1697'de Osmanlı ordusunun Prens Eugen'e yenildiği savaş|Zenta/Zenta Savaşı
+Z|b|Mustafa Kemal'in annesi|Zübeyde Hanım/Zübeyde
+Z|b|1606'da Avusturya ile imzalanan antlaşma|Zitvatorok/Zitvatorok Antlaşması
+Z|b|Mezopotamya'da basamaklı tapınak kulesi|Ziggurat/Zigurat
+Z|b|Eski İran dininin kurucusu kabul edilen peygamber|Zerdüşt/Zoroaster
+Z|b|Osmanlı'da yıllık geliri 20 bin ile 100 bin akçe arasındaki dirlik|Zeamet/Ziamet
+Z|b|Osmanlı'da asayişten sorumlu kolluk teşkilatı|Zaptiye

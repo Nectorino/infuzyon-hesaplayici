@@ -1,0 +1,280 @@
+A|b|Messi'nin milli takımı|Arjantin
+A|b|Galatasaray'ın kurucusu|Ali Sami Yen
+A|b|Koşu atlama ve atma dallarını kapsayan olimpik spor|Atletizm
+A|b|Johan Cruyff'un yetiştiği Amsterdam kulübü|Ajax/Aykas/Ayaks
+A|b|"Kelebek gibi uçar arı gibi sokarım" diyen efsane boksör Muhammed …|Ali/Muhammed Ali/Muhammad Ali
+A|b|Liverpool'un efsanevi stadı|Anfield/Anfild
+A|b|Gol atan oyuncuya yapılan son pas|Asist
+A|b|Galatasaray Atletico Madrid ve Barcelona'da oynayan Türk orta saha oyuncusu|Arda Turan/Arda
+A|b|2003-04'te Premier Lig'i yenilgisiz kazanan "Topçular"|Arsenal
+A|b|Her yıl ocak ayında Melbourne'de oynanan Grand Slam tenis turnuvası|Avustralya Açık
+B|b|Pota ve beşer kişilik takımlarla oynanan spor|Basketbol/Basket
+B|b|Katalonya'nın mavi-bordo formalı dev kulübü|Barcelona/Barça/Barsa/Barselona
+B|b|"Kara Kartallar" lakaplı İstanbul kulübü|Beşiktaş/BJK
+B|b|Ringde eldivenlerle yapılan dövüş sporu|Boks
+B|b|100 ve 200 metrede dünya rekoru kıran Jamaikalı atlet Usain …|Bolt
+B|b|En çok Dünya Kupası kazanan ülke|Brezilya
+B|b|2009-10'da Süper Lig şampiyonu olan "Timsah" lakaplı kulüp|Bursaspor
+B|b|"Kaiser" lakaplı Alman futbol efsanesi Franz …|Beckenbauer/Bekenbauer
+B|b|Tour de France'ın yapıldığı spor|Bisiklet
+B|b|Istaka ile çuha kaplı masada oynanan oyun|Bilardo
+C|b|"CR7" lakaplı Portekizli yıldızın ilk adı|Cristiano/Kristiano/Kristiyano
+C|b|"Total futbol"un simgesi Hollandalı efsane Johan …|Cruyff/Cruijff/Kroyf/Krayf
+C|b|Galatasaray'ın taraftarlar arasındaki sevimli lakabı|Cimbom
+C|b|Penaltı noktasının bulunduğu ve kalecinin topu elle tutabildiği alan|Ceza sahası/Ceza alanı
+C|b|Stamford Bridge'de oynayan Londra kulübü|Chelsea/Çelsi
+C|b|1967'de Şampiyon Kulüpler Kupası'nı kazanan yeşil-beyazlı Glasgow kulübü|Celtic/Seltik/Keltik
+C|b|Barcelona'nın stadı|Camp Nou/Kamp Nou/Nou Camp
+C|b|Buz üzerinde taş kaydırılıp süpürgeyle yönlendirilen kış sporu|Curling/Körling
+C|b|2015 Şampiyonlar Ligi finalini yöneten Türk hakem|Cüneyt Çakır/Cüneyt
+C|b|Güney Amerika milli takımlar şampiyonası|Copa America/Copa América/Kopa Amerika
+Ç|b|Turnuvalarda yarı finalden önceki tur|Çeyrek final/Çeyrek
+Ç|b|Rize'nin çay sponsorlu Süper Lig kulübü|Çaykur Rizespor/Rizespor
+Ç|b|Tele bağlı ağır bir topun dönerek fırlatıldığı atletizm dalı|Çekiç atma/Çekiç
+Ç|b|Rakibi topla geçme hareketi|Çalım/Dripling
+Ç|b|1976 Avrupa Şampiyonası'nı kazanan ve sonradan ikiye bölünen ülke|Çekoslovakya
+Ç|b|Teniste ikişer kişilik takımlarla oynanan karşılaşma türü|Çiftler/Çift
+Ç|b|2008 Yaz Olimpiyatları'na ev sahipliği yapan ülke|Çin
+Ç|b|Beşiktaş'ın ünlü taraftar grubu|Çarşı
+Ç|b|Sopa ve topla çim zeminde oynanan olimpik hokey türü|Çim hokeyi
+Ç|b|1988'de Avrupa Altın Ayakkabı'yı kazanan Galatasaraylı golcü Tanju …|Çolak
+D|b|Oklarla hedef tahtasına atış yapılan ve 180'in en yüksek seri olduğu oyun|Dart
+D|b|Chelsea efsanesi olan ve Galatasaray'da da oynayan Fildişili golcü|Drogba/Didier Drogba
+D|b|Aynı şehrin büyük takımları arasında oynanan maç|Derbi
+D|b|Atlama kulesinden suya akrobatik atlayışlarla yapılan olimpik spor|Dalış/Atlama
+D|b|FIFA'nın dört yılda bir düzenlediği milli takımlar turnuvası|Dünya Kupası/Mundial
+D|b|Erkeklerde en çok Grand Slam tekler şampiyonluğu kazanan Sırp tenisçi|Djokovic/Đoković/Cokoviç/Novak Djokovic
+D|b|Juventus efsanesi İtalyan forvet Alessandro …|Del Piero/Delpiero
+D|b|Çöl etaplarıyla ünlü zorlu ralli yarışı|Dakar Rallisi/Dakar/Paris-Dakar
+D|b|"Sarı Duvar" tribünüyle ünlü Alman kulübü Borussia …|Dortmund
+D|b|Bir takımın rakibinin sahasında oynadığı maç|Deplasman
+E|b|Manchester City'nin Norveçli golcüsü Haaland'ın ilk adı|Erling
+E|b|"Kara Panter" lakaplı Benfica'nın Portekizli efsanesi|Eusebio/Eusébio/Öysebio
+E|b|Avrupa'nın en üst düzey kulüpler basketbol ligi|Euroleague/Euroliga/Yuroliğ
+E|b|Flöre epe ve kılıç dallarıyla yapılan olimpik spor|Eskrim
+E|b|Galatasaray Inter Newcastle ve Fenerbahçe'de oynayan Türk orta saha|Emre Belözoğlu/Emre
+E|b|2021 ve 2022'de Euroleague'i kazanan Türk basketbol kulübü Anadolu …|Efes/Anadolu Efes
+E|b|Real Madrid ile Barcelona arasındaki maçın adı|El Clasico/El Clásico/Klasiko
+E|b|Barcelona ve Inter ile Şampiyonlar Ligi kazanan Kamerunlu golcü Samuel …|Eto'o/Etoo/Eto
+E|b|Atletizmde 110 metre … koşusu|Engelli/Engel
+E|b|Bisiklet yarışlarında her günün ayrı yarış bölümü|Etap
+F|b|Dünya futbolunun yönetim örgütü|FIFA
+F|b|"Sarı Kanaryalar" lakaplı Kadıköy kulübü|Fenerbahçe/FB
+F|b|Ferrari ve Mercedes'in yarıştığı tek kişilik otomobil yarış serisi|Formula 1/F1/Formula
+F|b|Kurallara aykırı müdahale|Faul
+F|b|Wimbledon'ı 8 kez kazanan İsviçreli tenisçi Roger …|Federer
+F|b|Faul sonrası duran toptan kullanılan vuruş|Frikik/Serbest vuruş
+F|b|1998 Dünya Kupası'nı kendi evinde kazanan ülke|Fransa
+F|b|Salonda beşer kişilik takımlarla oynanan futbol türü|Futsal/Salon futbolu
+F|b|Hücum hattında oynayan golcü oyuncu|Forvet/Santrfor
+F|b|Maçların tarih ve eşleşmelerini gösteren çizelge|Fikstür
+G|b|2000'de UEFA Kupası'nı kazanan Türk kulübü|Galatasaray/GS/Cimbom
+G|b|Topun kale çizgisini tamamen geçmesi|Gol
+G|b|Topu sopayla 18 deliğe en az vuruşla sokmaya çalışılan spor|Golf
+G|b|Minderde yapılan ve grekoromen ile serbest stilleri olan spor|Güreş
+G|b|Ağır metal topun omuzdan itilerek atıldığı atletizm dalı|Gülle atma/Gülle
+G|b|Tenisin dört büyük turnuvasının ortak adı|Grand Slam/Grend Slem
+G|b|2005 İstanbul finalinde Liverpool'un geri dönüşüne öncülük eden kaptan Steven …|Gerrard/Cerrard
+G|b|2001'de Türkiye Kupası'nı kazanan kırmızı-siyahlı Ankara kulübü|Gençlerbirliği
+G|b|Gareth Bale ve Ryan Giggs'in milli takımı|Galler
+G|b|Boks raundlarının başını ve sonunu bildiren zil|Gong
+H|b|Elle oynanan ve kalesi olan yedi kişilik takım sporu|Hentbol/Handball
+H|b|"Karpatların Maradonası" Rumen efsane Gheorghe …|Hagi
+H|b|2002'de Güney Kore'ye 11. saniyede gol atarak Dünya Kupası rekoru kıran Türk golcü|Hakan Şükür/Hakan
+H|b|Maçı yöneten ve kuralları uygulayan görevli|Hakem
+H|b|Ağırlık kaldırma sporunun diğer adı|Halter
+H|b|Bir oyuncunun bir maçta üç gol atması|Hat-trick/Hattrick/Hetrik
+H|b|İkiz kardeşi Halil'le birlikte milli takımda oynayan Bayern ve Real Madrid'li Türk|Hamit Altıntop/Hamit
+H|b|Buz üzerinde pak ve sopayla oynanan takım sporu|Hokey/Buz hokeyi
+H|b|"Turuncular" lakaplı ve üç Dünya Kupası finali kaybeden ülke|Hollanda
+H|b|7 kez Formula 1 şampiyonu olan İngiliz pilot Lewis …|Hamilton
+I|i|Ceza sahasındaki faule verilen 11 metreden atış|Penaltı/Penalti
+I|b|Maç öncesi kasları hazırlamak için yapılan hafif egzersiz|Isınma
+I|b|Topa vurmaya çalışırken hiç temas edememe|Iska/Iskalamak
+I|b|2007 Asya Kupası'nı kazanan Orta Doğu ülkesi|Irak
+I|b|Tribünlerin protesto için dudaklarıyla çıkardığı tiz ses|Islık
+I|i|France Football'un verdiği Ballon d'Or ödülünün Türkçe adı|Altın Top/Ballon d'Or
+I|i|Oyuncunun oyundan atıldığını gösteren kart|Kırmızı kart
+I|i|Hakemin uyarı amacıyla gösterdiği kart|Sarı kart
+I|i|Tüfek ve tabancayla hedefe atış yapılan olimpik spor|Atıcılık
+I|i|Edirne'de her yıl düzenlenen tarihi yağlı güreş festivali|Kırkpınar
+İ|b|Modern futbolun anavatanı sayılan ülke|İngiltere
+İ|b|2002 Dünya Kupası'nda Senegal'e altın golü atan Türk futbolcu|İlhan Mansız/İlhan
+İ|b|Milano'nun siyah-mavili kulübü|İnter/Inter/Internazionale
+İ|b|2006 Dünya Kupası şampiyonu|İtalya
+İ|b|2005 Liverpool-Milan Şampiyonlar Ligi finalinin oynandığı şehir|İstanbul
+İ|b|2010 Dünya Kupası şampiyonu|İspanya
+İ|b|Fatih Terim'in lakabı|İmparator
+İ|b|Beşiktaş'ın Dolmabahçe'deki eski stadının adı|İnönü/İnönü Stadı
+İ|b|Futbolda devre arasından sonraki 45 dakika|İkinci yarı/İkinci devre
+İ|b|FIFA ve UEFA'nın merkezlerinin bulunduğu ülke|İsviçre
+J|b|Kimonoyla yapılan Japon kökenli olimpik dövüş sporu|Judo/Cudo
+J|b|Chicago Bulls ile 6 NBA şampiyonluğu kazanan Michael …|Jordan/Cordın
+J|b|"Yaşlı Kadın" lakaplı Torino kulübü|Juventus/Yuventus
+J|b|Yarış atını süren sporcu|Jokey/Cokey
+J|b|Futbolcunun kariyerini noktaladığı veda maçı|Jübile
+J|b|Usain Bolt'un ülkesi|Jamaika
+J|b|2002 Dünya Kupası'nı Güney Kore ile birlikte düzenleyen ülke|Japonya
+J|b|Liverpool'a 2019'da Şampiyonlar Ligi kazandıran Alman teknik direktör|Jürgen Klopp/Jürgen/Klopp
+J|b|Nadia Comaneci'nin olimpiyat tarihindeki ilk 10 puanı aldığı spor|Jimnastik/Cimnastik
+J|b|"Special One" lakaplı Portekizli teknik direktör|Jose Mourinho/José Mourinho/Mourinho/Jose
+K|b|Topu elle tutabilen futbolcu|Kaleci
+K|b|Köşe vuruşunun yaygın adı|Korner
+K|b|Kuşak renkleriyle derecelenen Okinawa kökenli dövüş sporu|Karate
+K|b|Karlı pistlerde yapılan kış sporu|Kayak
+K|b|Kol bandı taşıyan takım lideri|Kaptan
+K|b|Lakers'ın "Black Mamba" lakaplı efsanesi|Kobe Bryant/Kobe
+K|b|Teknede küreklerle yapılan su sporu|Kürek
+K|b|İzmir'in yeşil-kırmızılı "Kaf Kaf" lakaplı kulübü|Karşıyaka
+K|b|1997 ve 2002'de Türkiye Kupası'nı kazanan Körfez kulübü|Kocaelispor
+K|b|2007'de Ballon d'Or kazanan Brezilyalı Milan yıldızı|Kaka/Kaká
+L|b|Messi'nin ilk adı|Lionel/Leo
+L|b|"You'll Never Walk Alone" marşıyla bilinen İngiliz kulübü|Liverpool/Liverpul
+L|b|Bayern'de bir Bundesliga sezonunda 41 gol atan Polonyalı golcü|Lewandowski/Levandovski
+L|b|"King James" lakaplı NBA yıldızı|LeBron James/LeBron/Lebron
+L|b|"Ordinaryüs" lakaplı Fenerbahçe efsanesi|Lefter/Lefter Küçükandonyadis
+L|b|Los Angeles'ın mor-sarılı NBA takımı|Lakers/Los Angeles Lakers
+L|b|Voleybolda farklı renk forma giyen savunma uzmanı oyuncu|Libero
+L|b|Roma'nın gök mavisi formalı kulübü|Lazio/Latsio
+L|b|2002-2008 arasında Fransa'da 7 kez üst üste şampiyon olan kulüp|Lyon/Olympique Lyon/Lion
+L|b|2015-16'da sürpriz biçimde Premier Lig şampiyonu olan kulüp|Leicester City/Leicester/Lester
+M|b|"Tanrı'nın Eli" golüyle bilinen Arjantinli efsane|Maradona/Diego Maradona
+M|b|Sir Alex Ferguson'ın 26 yıl çalıştırdığı "Kızıl Şeytanlar"|Manchester United/Man United/Manchester
+M|b|42 kilometre 195 metrelik uzun mesafe koşusu|Maraton
+M|b|"Taçsız Kral" lakaplı Galatasaray efsanesi golcü|Metin Oktay/Metin
+M|b|2005 İstanbul finalini kaybeden kırmızı-siyahlı İtalyan kulübü|Milan/AC Milan
+M|b|2018 Dünya Kupası'nı 19 yaşında kazanan Fransız golcü Kylian …|Mbappe/Mbappé/Embape
+M|b|Ping pong olarak da bilinen spor|Masa tenisi/Pinpon
+M|b|2018'de Ballon d'Or kazanan Hırvat orta saha Luka …|Modric/Modriç/Modrić
+M|b|23 olimpiyat altınıyla rekor sahibi ABD'li yüzücü|Michael Phelps/Phelps/Maykıl Felps
+M|b|1950'de Uruguay'ın Brezilya'yı yendiği ünlü Rio stadı|Maracana/Marakana/Maracanã
+N|b|"Toprak kortun kralı" İspanyol tenisçi Rafael …|Nadal/Rafael Nadal
+N|b|Kuzey Amerika'nın profesyonel basketbol ligi|NBA
+N|b|Santos ve Barcelona'da oynayıp dünya rekoru bonservisle PSG'ye giden Brezilyalı|Neymar
+N|b|"Cep Herkülü" lakaplı olimpiyat şampiyonu halterci|Naim Süleymanoğlu/Naim
+N|b|Maradona'nın İtalya şampiyonu yaptığı güney kulübü|Napoli
+N|b|Boksta rakibin yere serilip süre içinde kalkamaması|Nakavt/KO
+N|b|1996 Atlanta'da olimpik futbol altını kazanan Afrika ülkesi|Nijerya
+N|b|Real Sociedad ve Villarreal'de oynayan Türk golcü|Nihat Kahveci/Nihat
+N|b|1979 ve 1980'de Şampiyon Kulüpler Kupası'nı kazanan İngiliz kulübü|Nottingham Forest/Nottingham
+N|b|Super Bowl'un oynandığı Amerikan futbolu ligi|NFL
+O|b|Pas anında son savunmacının gerisinde kalma ihlali|Ofsayt/Offside
+O|b|Dört yılda bir düzenlenen beş halkalı oyunlar|Olimpiyat/Olimpiyatlar
+O|b|Yay ve okla yapılan olimpik spor|Okçuluk
+O|b|Manchester United'ın stadı|Old Trafford/Old Traford
+O|b|Savunma ile hücum arasında kalan bölge|Orta saha/Orta alan
+O|b|1936 Berlin Olimpiyatları'nda 4 altın kazanan ABD'li atlet Jesse …|Owens/Ovıns
+O|b|Pire'nin kırmızı-beyazlı Yunan kulübü|Olympiakos/Olimpiakos
+O|b|1999 finalinde son dakikada Manchester United'a kupayı getiren Norveçli golcü|Ole Gunnar Solskjaer/Solskjaer/Ole
+O|b|Basketbolda topu taşıyıp hücumu organize eden pozisyon|Oyun kurucu/Playmaker
+O|b|2000 UEFA Kupası'nı oyuncu olarak kazanıp Galatasaray'ı teknik direktör olarak da şampiyon yapan … Buruk|Okan/Okan Buruk
+Ö|i|Euroleague'in son dört takımla oynanan final organizasyonu (Türkçe)|Dörtlü Final/Final Four
+Ö|b|Savunmanın hemen önünde oynayan defansif orta saha|Ön libero/Önlibero
+Ö|b|Arsenal ve Real Madrid'de oynayan Türk kökenli Alman 10 numara Mesut …|Özil
+Ö|b|Ana turnuvaya katılacak takımları belirleyen eleme turları|Ön eleme/Ön elemeler
+Ö|b|Futbolcuların sık kopardığı diz bağı|Ön çapraz bağ/Çapraz bağ
+Ö|b|Güçlü takımların toplandığı zorlu grup için kullanılan deyim|Ölüm grubu
+Ö|i|Korner'in Türkçe karşılığı|Köşe vuruşu
+Ö|i|İzmir'in sarı-kırmızılı köklü kulübü|Göztepe
+Ö|i|Rakipsiz havaya yumruk atarak yapılan boks antrenmanı|Gölge boksu
+Ö|i|Keçi maskotuyla bilinen Alman kulübü 1. FC …|Köln
+P|b|İngiltere'nin en üst futbol ligi|Premier Lig/Premier League/Premier
+P|b|3 Dünya Kupası kazanan tek futbolcu|Pele/Pelé
+P|b|Parc des Princes'te oynayan Fransız kulübü|PSG/Paris Saint-Germain/Paris
+P|b|Topu takım arkadaşına aktarma|Pas
+P|b|FIFA'nın yılın golü ödülüne adını veren Macar efsane Ferenc …|Puskas/Puskás
+P|b|Mourinho yönetiminde 2004'te Şampiyonlar Ligi'ni kazanan Portekiz kulübü|Porto/FC Porto
+P|b|Engelli sporcuların olimpiyat oyunları|Paralimpik/Paralimpik Oyunlar/Paralimpiyat
+P|b|At üstünde sopa ve topla oynanan spor|Polo
+P|b|Basketbolda potaya en yakın oynayan uzun oyuncu|Pivot/Senter
+P|b|Penaltıda topu ortadan yavaşça aşırtma vuruş türü|Panenka
+R|b|Santiago Bernabéu'da oynayan İspanyol devi|Real Madrid/Real
+R|b|"Fenomen" lakaplı Brezilyalı golcü|Ronaldo/Ronaldo Nazario
+R|b|2002 Dünya Kupası'nda Türkiye'nin kalesini koruyan ve Barcelona'da da oynayan kaleci|Rüştü Reçber/Rüştü
+R|b|Tenis ve badmintonda kullanılan vuruş aleti|Raket
+R|b|Oval topun elle taşındığı 15 kişilik takım sporu|Ragbi/Rugby/Rugbi
+R|b|Toprak kar ve asfalt etaplarda yapılan otomobil yarışı|Ralli
+R|b|Boks maçının üçer dakikalık bölümleri|Raund/Round
+R|b|İki ayaklı eşleşmenin ikinci maçı|Rövanş
+R|b|Manchester United'ın rekor golcüsü İngiliz Wayne …|Rooney/Runi
+R|b|Paris'te toprak kortta oynanan Grand Slam turnuvası|Roland Garros/Fransa Açık
+S|b|Formula 1'de 7 kez şampiyon olan Alman pilot Michael …|Schumacher/Şumahır/Şumaher
+S|b|Türkiye'nin en üst futbol ligi|Süper Lig
+S|b|Topun sertçe yukarıdan aşağı vurulduğu voleybol hücumu|Smaç
+S|b|Japonya'nın geleneksel ağır sıklet güreşi|Sumo
+S|b|Dalgalar üzerinde tahtayla yapılan su sporu|Sörf
+S|b|Kasparov ile Karpov'un dünya şampiyonluğu için karşılaştığı akıl sporu|Satranç
+S|b|2002 Dünya Kupası çeyrek finalinde Türkiye'nin altın golle yendiği ülke|Senegal
+S|b|23 Grand Slam tekler şampiyonluğu olan ABD'li kadın tenisçi|Serena Williams/Serena
+S|b|Milan ve Inter'in ortak stadı|San Siro/Giuseppe Meazza
+S|b|Tenis ve voleybolda oyunu başlatan vuruş|Servis
+Ş|b|Fenerbahçe'nin Kadıköy'deki stadının adı|Şükrü Saracoğlu/Saracoğlu
+Ş|b|Avrupa kulüp futbolunun en prestijli turnuvası|Şampiyonlar Ligi
+Ş|b|Kaleye yapılan vuruş|Şut
+Ş|b|2002 Dünya Kupası'nda milli takımı üçüncü yapan teknik direktör|Şenol Güneş/Şenol
+Ş|b|Maç sonucunu önceden ayarlama suçu|Şike
+Ş|b|Satrançta oyunu bitiren hamle|Şah mat/Mat
+Ş|b|Formula 1 podyumunda kazananların patlattığı içki|Şampanya
+Ş|b|Trabzonspor Ajax ve Rangers'ta oynayan Gürcü golcü … Arveladze|Şota/Şota Arveladze/Shota
+Ş|b|Stadyumlarda protokolün oturduğu tribün|Şeref tribünü/Şeref
+Ş|i|"Es-Es" lakaplı kırmızı-siyahlı Anadolu kulübü|Eskişehirspor
+T|b|Raket file ve sarı topla oynanan spor|Tenis
+T|b|"Fırtına" lakaplı bordo-mavili Karadeniz kulübü|Trabzonspor/Trabzon
+T|b|Yan çizgiden dışarı çıkan topun elle oyuna sokulması|Taç/Taç atışı
+T|b|Kore kökenli tekmelerin ağırlıkta olduğu olimpik dövüş sporu|Tekvando/Taekwondo
+T|b|Kariyeri boyunca Roma'da oynayan İtalyan efsane Francesco …|Totti
+T|b|Liderin sarı mayo giydiği ünlü bisiklet yarışı|Tour de France/Fransa Bisiklet Turu
+T|b|Stadyumda seyircilerin oturduğu bölüm|Tribün
+T|b|Arsenal'in rekor golcüsü Fransız forvet|Thierry Henry/Henry/Tiyeri Anri
+T|b|Takımı çalıştıran baş antrenör|Teknik direktör/Hoca
+T|b|Yüzme bisiklet ve koşudan oluşan dayanıklılık sporu|Triatlon
+U|b|Şampiyonlar Ligi'ni düzenleyen Avrupa futbol birliği|UEFA
+U|b|1930'daki ilk Dünya Kupası'nı düzenleyip kazanan ülke|Uruguay
+U|b|Normal süre berabere bitince oynanan ek süre|Uzatma/Uzatmalar
+U|b|Koşarak kum havuzuna atlanan atletizm dalı|Uzun atlama
+U|b|Kafes içinde karma dövüş maçlarının yapıldığı ünlü organizasyon|UFC
+U|b|Euro 2012'yi Polonya ile birlikte düzenleyen ülke|Ukrayna
+U|b|Fanatik taraftar grupları için kullanılan İtalyan kökenli terim|Ultras/Ultra
+U|b|New York'ta sert kortta oynanan Grand Slam turnuvası|US Open/ABD Açık/Amerika Açık
+U|b|Sevilla ile üç yıl üst üste UEFA Avrupa Ligi kazanan İspanyol teknik direktör|Unai Emery/Unai/Emery
+U|b|Boksta şampiyonluk kemeri için yapılan maç|Unvan maçı/Ünvan maçı
+Ü|b|Türkiye'nin 2002 Dünya Kupası'nda elde ettiği derece|Üçüncülük/Üçüncü
+Ü|b|21 yaş altı milli futbol takımının adı|Ümit Milli Takım/Ümitler/Ümit
+Ü|b|Kaleyi üstten sınırlayan yatay direk|Üst direk
+Ü|b|2002 Dünya Kupası son 16 turunda Japonya'ya kafayla golü atan Türk futbolcu|Ümit Davala
+Ü|b|Basketbolda çizginin dışından yapılan ve üç sayı değerindeki atış|Üçlük/Üç sayılık
+Ü|b|Lig kupa ve Şampiyonlar Ligi'nin aynı sezonda kazanılması|Üçleme/Treble/Üçlü kupa
+Ü|b|Üniversite öğrencileri için düzenlenen dünya spor oyunları|Üniversiade/Universiade
+Ü|b|Binicilikte ayağın konulduğu eyer halkası|Üzengi
+Ü|b|Sekme adım ve atlamadan oluşan atletizm dalı|Üç adım atlama/Üçlü atlama
+Ü|b|UEFA'da ülkelerin kulüp başarılarına göre sıralandığı puan sistemi|Ülke puanı/Ülke katsayısı
+V|b|"Filenin Sultanları"nın oynadığı spor|Voleybol
+V|b|Video yardımcı hakem sisteminin kısaltması|VAR
+V|b|Mestalla'da oynayan "Yarasalar" lakaplı İspanyol kulübü|Valencia/Valensiya
+V|b|Topa yere değmeden havada vurma|Vole/Vole vuruşu
+V|b|1988 Avrupa Şampiyonası finalinde efsane vole golü atan Hollandalı Marco …|Van Basten/Marco van Basten
+V|b|Fenerbahçe'nin uzun yıllar kalesini koruyan milli kaleci|Volkan Demirel/Volkan
+V|b|Serena Williams'ın ablası olan tenisçi|Venus Williams/Venus
+V|b|"The Doctor" lakaplı İtalyan motosiklet yarışçısı|Valentino Rossi/Rossi/Valentino
+V|b|"Sarı Denizaltı" lakaplı İspanyol kulübü|Villarreal/Vilyareal
+V|b|Red Bull ile 4 kez F1 şampiyonu olan Alman pilot Sebastian …|Vettel/Fettel
+Y|b|Havuzda yapılan olimpik spor|Yüzme
+Y|b|Finalden önceki son dört takımın oynadığı tur|Yarı final
+Y|b|Kırkpınar'da yapılan ve pehlivanların kıspet giydiği güreş türü|Yağlı güreş
+Y|b|Oyuna sonradan giren oyuncu|Yedek/Yedek oyuncu
+Y|b|Rüzgarla yol alan teknelerle yapılan olimpik spor|Yelken
+Y|b|Türkiye'de her beş lig şampiyonluğu için formaya eklenen simge|Yıldız
+Y|b|Ballon d'Or kazanan tek kaleci olan Sovyet efsanesi Lev …|Yashin/Yaşin
+Y|b|Euro 2004'ü sürpriz biçimde kazanan ülke|Yunanistan
+Y|b|Çıtanın üzerinden atlanan ve Fosbury tekniğiyle bilinen atletizm dalı|Yüksek atlama
+Y|b|Maç başında kale seçimi için yapılan para atışı|Yazı tura
+Z|b|2006 Dünya Kupası finalinde Materazzi'ye kafa atan Fransız yıldız|Zidane/Zidan/Zinedine Zidane
+Z|b|"Beyaz Pele" lakaplı ve Fenerbahçe'yi de çalıştıran Brezilyalı efsane|Zico/Ziko
+Z|b|İsveçli golcü İbrahimović'in ilk adı|Zlatan
+Z|b|2008 UEFA Kupası'nı kazanan St. Petersburg kulübü|Zenit
+Z|b|Brezilya'yı 1970 Dünya Kupası şampiyonu yapan teknik direktör Mario …|Zagallo/Zagalo
+Z|b|Puan tablosundaki birinci sıra|Zirve/Liderlik
+Z|b|Inter'in Arjantinli efsane kaptanı Javier …|Zanetti
+Z|b|1982 Dünya Kupası'nı 40 yaşında kazanan İtalyan kaleci Dino …|Zoff/Zof
+Z|b|Kazanan atletin pist çevresinde attığı kutlama turu|Zafer turu
+Z|b|Basketbolda adam adama yerine bölge savunması|Zon savunma/Zon

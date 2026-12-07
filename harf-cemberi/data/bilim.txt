@@ -1,0 +1,280 @@
+A|b|Maddenin en küçük yapı taşı|Atom
+A|b|Kutup ışıklarının bilimsel adı|Aurora/Aurora borealis/Aurora australis
+A|b|1969'da Ay'a ilk insanlı inişi gerçekleştiren NASA görevi|Apollo 11/Apollo
+A|b|Sembolü Al olan, folyo ve içecek kutularında kullanılan hafif metal|Alüminyum/Aluminyum
+A|b|Sembolü Au olan, paslanmayan sarı değerli metal|Altın
+A|b|Bal ve balmumu üreten, kovanda yaşayan böcek|Arı/Bal arısı/Balarısı
+A|b|Turnusolü kırmızıya çeviren, pH değeri 7'den küçük maddeler|Asit/Asitler
+A|b|Dünya'nın tek doğal uydusu|Ay
+A|b|Kaldırma kuvvetini bulup "Eureka" diye bağırdığı anlatılan Antik Yunan bilgini|Arşimet/Arşimed/Arkimedes
+A|b|Mars ile Jüpiter arasındaki kuşakta bulunan kayalık küçük gök cisimleri|Asteroit/Asteroid/Asteroitler/Asteroidler
+B|b|Dünyanın en büyük hayvanını da içeren deniz memelisi grubu|Balina/Mavi balina
+B|b|Tek hücreli, çekirdeksiz mikroorganizmalar; bazıları yoğurt yapımında kullanılır|Bakteri/Bakteriler
+B|b|Dünya rezervlerinin büyük kısmı Türkiye'de bulunan, sembolü B olan element|Bor
+B|b|Renk değiştirebilen, gözlerini birbirinden bağımsız oynatan sürüngen|Bukalemun
+B|b|Hava basıncını ölçen alet|Barometre
+B|b|Kara üzerinde yavaşça hareket eden dev buz kütlesi|Buzul/Buzullar
+B|b|Başını yaklaşık 270 derece çevirebilen gece yırtıcı kuşu|Baykuş
+B|b|Sembolü Cu olan, elektrik kablolarında yaygın kullanılan kızılımsı metal|Bakır
+B|b|Evrenin yaklaşık 13,8 milyar yıl önce başladığını öne süren kuram|Büyük Patlama/Big Bang/Büyük Patlama kuramı
+B|b|Canlıları inceleyen bilim dalı|Biyoloji/Dirimbilim
+C|b|Oda sıcaklığında sıvı olan tek metal|Cıva/Civa
+C|b|Güneydoğu Anadolu'da koruma altındaki, kum renkli, ince bacaklı hızlı otçul|Ceylan/Ceylanlar
+C|b|Plüton'un 2006'dan beri dahil edildiği gök cismi sınıfı|Cüce gezegen
+C|b|İki farklı bilim dalında Nobel kazanan, radyoaktivite öncüsü kadın bilim insanı|Curie/Marie Curie/Küri/Madam Curie
+C|b|Kumun yüksek sıcaklıkta eritilmesiyle üretilen saydam malzeme|Cam
+C|b|Kanatlarını sürterek ses çıkaran, geceleri ötüşüyle bilinen böcek|Cırcır böceği/Cırcırböceği/Cırcır
+C|b|Sert kabuklu, içi beyne benzeyen meyve|Ceviz
+C|b|Suyun donma noktasını 0, kaynama noktasını 100 kabul eden ölçeğe adını veren İsveçli|Celsius/Selsiyus/Anders Celsius
+C|b|Erkekleri gösterişli tüyleriyle bilinen, Yeni Gine yöresine özgü kuş ailesi|Cennet kuşu/Cennetkuşu
+C|b|Metal elde etmek için çıkarılan, ekonomik değeri olan mineral kayaç|Cevher/Maden cevheri
+Ç|b|Karada en hızlı koşan hayvan|Çita
+Ç|b|Sıçrayarak ilerleyen, sürüler halinde ekinlere zarar verebilen böcek|Çekirge
+Ç|b|Kozalaklı, iğne yapraklı, Türkiye ormanlarında en yaygın ağaç türlerinden|Çam
+Ç|b|Sembolü Zn olan, demiri paslanmaya karşı kaplamada kullanılan metal|Çinko
+Ç|b|Dağ yamacından büyük kütle halinde kayan kar|Çığ
+Ç|b|Atomun proton ve nötronlarının bulunduğu merkez bölümü|Çekirdek/Atom çekirdeği
+Ç|b|Yıllık yağışın çok az olduğu kurak bölge|Çöl
+Ç|b|Gece soğuyan yüzeylerde su buharının yoğunlaşmasıyla oluşan damlacıklar|Çiy/Çiğ
+Ç|b|Demir ile karbonun alaşımı|Çelik
+Ç|b|Uzun ömrüyle bilinen, geniş yapraklı, İstanbul'da anıt örnekleri bulunan ağaç|Çınar
+D|b|Yaklaşık 66 milyon yıl önce soyu tükenen dev sürüngenler|Dinozor/Dinozorlar
+D|b|Doğal seçilim yoluyla evrim kuramını ortaya koyan İngiliz doğa bilimci|Darwin/Charles Darwin
+D|b|Yer kabuğundaki ani kırılmalarla oluşan sarsıntı|Deprem/Zelzele
+D|b|Sembolü Fe olan, Dünya'nın çekirdeğinde bol bulunan metal|Demir
+D|b|Hörgücünde yağ depolayan çöl hayvanı|Deve
+D|b|Güneş'e en yakın üçüncü gezegen|Dünya
+D|b|Ay'ın tamamen aydınlık göründüğü evre|Dolunay
+D|b|Alfred Nobel'in icat ettiği patlayıcı|Dinamit
+D|b|Yaprakları ipek böceklerinin besini olan ağaç|Dut/Dut ağacı
+D|b|Kalıtsal bilgiyi taşıyan çift sarmal yapılı molekül|DNA/Deoksiribonükleik asit
+E|b|E=mc² formülüyle bilinen bilim insanı|Einstein/Aynştayn/Albert Einstein
+E|b|Fonografı icat eden, ampulü ticari olarak geliştiren Amerikalı mucit|Edison/Thomas Edison
+E|b|Atom çekirdeği etrafında dolanan negatif yüklü parçacık|Elektron
+E|b|Dünya'yı Kuzey ve Güney yarımküre olarak ikiye ayıran hayali çizgi|Ekvator
+E|b|Canlı türlerinin nesiller boyunca değişime uğraması|Evrim
+E|b|Canlıların birbirleriyle ve cansız çevreleriyle oluşturduğu bütün|Ekosistem
+E|b|Toprağın rüzgar ve su ile aşınıp taşınması|Erozyon
+E|b|Çiçeksiz, sporla çoğalan, tüy gibi yapraklı bitki|Eğrelti/Eğrelti otu/Eğreltiotu
+E|b|Saf karbondan oluşan, doğadaki en sert mineral|Elmas
+E|b|Gece ile gündüzün eşit olduğu gün|Ekinoks/Gün-tün eşitliği
+F|b|Bitkilerin güneş ışığıyla besin üretmesi|Fotosentez
+F|b|Hortumu olan, en büyük kara hayvanı|Fil
+F|b|Taşlaşmış canlı kalıntısı ya da izi|Fosil/Fosiller
+F|b|Pembe rengini besinlerindeki pigmentlerden alan, tek ayak üstünde duran kuş|Flamingo
+F|b|Sembolü P olan, kibrit yapımında kullanılan element|Fosfor
+F|b|Diş macunlarına eklenen bileşikleriyle bilinen, sembolü F olan halojen|Flor/Flüor
+F|b|Akdeniz'de nesli tehlike altındaki yüzgeç ayaklı deniz memelisi|Fok/Akdeniz foku
+F|b|Elektromanyetik indüksiyonu keşfeden İngiliz bilim insanı|Faraday/Michael Faraday
+F|b|Yer kabuğunda kayaç bloklarının kırılıp kaydığı hat|Fay/Fay hattı
+F|b|Işığın temel parçacığı|Foton
+G|b|Güneş Sistemi'nin merkezindeki yıldız|Güneş
+G|b|Teleskopla Jüpiter'in dört büyük uydusunu keşfeden İtalyan bilim insanı|Galileo/Galile/Galileo Galilei
+G|b|Güneş ışığının yağmur damlalarında kırılmasıyla oluşan renkli yay|Gökkuşağı/Gök kuşağı
+G|b|Samanyolu gibi milyarlarca yıldızdan oluşan dev sistem|Galaksi/Gökada
+G|b|Sembolü Ag olan, elektriği en iyi ileten değerli metal|Gümüş
+G|b|Yaşayan en iri primat|Goril
+G|b|Tarlalarda yetişen, kırmızı taç yapraklı, ortası siyah kır çiçeği|Gelincik
+G|b|Burnunda boynuz bulunan iri otçul memeli|Gergedan
+G|b|Ay'ın çekim etkisiyle deniz seviyesinin düzenli olarak yükselip alçalması|Gelgit/Gel-git/Med-cezir
+G|b|Atmosferden geçip yeryüzüne düşen uzay kayası|Göktaşı/Gök taşı/Meteorit
+H|b|Periyodik tablonun 1 numaralı, evrende en bol bulunan elementi|Hidrojen
+H|b|Balonları uçurmak için kullanılan, 2 numaralı soy gaz|Helyum
+H|b|Yaklaşık 76 yılda bir görülen ünlü kuyruklu yıldız|Halley/Halley kuyruklu yıldızı
+H|b|Kara delik çalışmalarıyla tanınan "Zamanın Kısa Tarihi" kitabının yazarı fizikçi|Hawking/Stephen Hawking
+H|b|Karadeniz'in simgesi olan küçük, gümüşi balık|Hamsi
+H|b|Adı Yunancada "nehir atı" anlamına gelen, suda yaşayan iri Afrika memelisi|Hipopotam/Su aygırı
+H|b|Toprak kaymasının diğer adı|Heyelan
+H|b|Canlıların temel yapı ve işlev birimi|Hücre
+H|b|1990'da yörüngeye yerleştirilen ünlü uzay teleskobu|Hubble/Hubble Uzay Teleskobu
+H|b|Frekans birimi|Hertz/Hz
+I|b|Işığın bir yılda aldığı yol, astronomik uzaklık birimi|Işık yılı/Işıkyılı
+I|b|Çiçekleri kurutularak çay gibi demlenen ağaç|Ihlamur
+I|b|Sıcaklık farkı nedeniyle bir cisimden diğerine aktarılan enerji|Isı
+I|b|Boşlukta saniyede yaklaşık 300 bin km hızla yayılan, görmemizi sağlayan şey|Işık
+I|b|İri kıskaçlı, değerli bir deniz kabuklusu|Istakoz
+I|b|Dokununca yakıcı etki yapan tüylü yapraklı bitki|Isırgan/Isırgan otu/Isırganotu
+I|b|Yer altından sıcak çıkan kaynak suyu|Ilıca/Kaplıca
+I|b|Temel Reis'in güç kaynağı olarak ünlenen yeşil yapraklı sebze|Ispanak
+I|b|Kenarları kalın, ortası ince, ışığı dağıtan mercek|Iraksak mercek/Iraksak/Kalın kenarlı mercek
+I|i|Sera gazlarının artmasıyla Dünya'nın ortalama sıcaklığının yükselmesi|Küresel ısınma
+İ|b|Kozasından ipek elde edilen böcek|İpek böceği/İpekböceği
+İ|b|Bazı yumuşakçaların kabuğunda oluşan parlak, değerli küre|İnci
+İ|b|Sofra tuzuna eklenen, sembolü I olan element|İyot
+İ|b|Proton sayısı aynı, nötron sayısı farklı olan atomlar|İzotop/İzotoplar
+İ|b|Bir bölgede uzun yıllar boyunca gözlenen ortalama hava koşulları|İklim
+İ|b|Aydın yöresinde yaygın yetiştirilen, tatlı meyveli ağaç|İncir
+İ|b|Elektriği iyi ileten madde|İletken
+İ|b|Orta ve Güney Amerika'da yaşayan, sırtı dikenli iri kertenkele|İguana
+İ|b|İnci oluşturabilen, çift kabuklu deniz yumuşakçası|İstiridye
+İ|b|Ege kıyılarında yazın denizden karaya esen serinletici rüzgar|İmbat
+J|b|Güneş Sistemi'nin en büyük gezegeni|Jüpiter
+J|b|Kayaçları ve yer kabuğunu inceleyen bilim dalı|Jeoloji/Yerbilim
+J|b|Amerika kıtasının en büyük kedigili hayvanı|Jaguar
+J|b|Enerji ve iş birimi|Joule/Jul
+J|b|Yerin iç ısısından elde edilen enerji|Jeotermal/Jeotermal enerji
+J|b|Mekanik enerjiyi elektrik enerjisine çeviren makine|Jeneratör
+J|b|Akvaryumlarda beslenen turuncu renkli küçük süs balığı|Japon balığı/Japonbalığı
+J|b|Dünya'nın gerçek, düzensiz şekline verilen ad|Jeoit/Geoit/Jeoid
+J|b|Alçı yapımında kullanılan, kalsiyum sülfat içeren mineral|Jips/Alçıtaşı
+J|b|Atmosferin üst katmanlarında çok hızlı esen dar hava akımı|Jet akımı/Jet akımları
+K|b|Bitkilerin fotosentezde havadan aldığı gaz|Karbondioksit/Karbon dioksit/CO2
+K|b|Işığın bile kaçamadığı, çekimi çok güçlü gök cismi|Kara delik/Karadelik
+K|b|Kabuğunun içine çekilebilen, uzun ömürlü sürüngen|Kaplumbağa
+K|b|Yavrusunu karnındaki kesede taşıyan Avustralya memelisi|Kanguru
+K|b|Güneş'e yaklaştıkça buz ve tozdan uzun bir iz oluşturan gök cismi|Kuyruklu yıldız/Kuyrukluyıldız/Komet
+K|b|Sembolü S olan sarı renkli ametal|Kükürt
+K|b|Tırtıl ve koza evrelerinden geçen, renkli kanatlı böcek|Kelebek
+K|b|Güneş merkezli evren modelini öneren Polonyalı astronom|Kopernik/Copernicus/Nicolaus Copernicus
+K|b|Gövdesinde su depolayan dikenli çöl bitkisi|Kaktüs
+K|b|Kuzey yönünü bulmak için kullanılan, Küçükayı takımyıldızındaki parlak yıldız|Kutup Yıldızı/Polaris
+L|b|Yanardağdan çıkan erimiş kaya|Lav
+L|b|Tek renkli, dar ve güçlü ışık demeti üreten cihaz|Lazer
+L|b|Göç eden, uzun bacaklı, bacalara yuva yapan kuş|Leylek
+L|b|Şarj edilebilir pillerde kullanılan en hafif metal|Lityum
+L|b|Osmanlı'da bir döneme adını veren soğanlı çiçek|Lale
+L|b|Kütlenin korunumu yasasıyla modern kimyanın babası sayılan Fransız bilim insanı|Lavoisier/Lavuazye/Antoine Lavoisier
+L|b|Doğal olarak yalnızca Madagaskar'da yaşayan primat|Lemur/Lemurlar
+L|b|Canlıları iki adla adlandırma sistemini kuran İsveçli bilim insanı|Linne/Linnaeus/Carl Linnaeus
+L|b|Böceklerde yumurtadan çıktıktan sonraki ilk gelişim evresi|Larva
+L|b|And Dağları'nda yük hayvanı olarak kullanılan, deve ailesinden memeli|Lama
+M|b|"Kızıl gezegen"|Mars
+M|b|Güneş'e en yakın gezegen|Merkür
+M|b|Demiri kendine çeken cisim|Mıknatıs
+M|b|Bezelyelerle yaptığı deneylerle kalıtım yasalarını bulan bilim insanı|Mendel/Gregor Mendel
+M|b|Çıplak gözle görülemeyecek küçük cisimleri büyüterek gösteren alet|Mikroskop
+M|b|Atmosfere girip yanarak "yıldız kayması" olarak görülen cisim|Meteor/Akan yıldız
+M|b|Ne bitki ne hayvan sayılan, sporla çoğalan canlı grubu|Mantar/Mantarlar
+M|b|İki ya da daha fazla atomun bağlanmasıyla oluşan yapı|Molekül
+M|b|Yer altındaki erimiş kaya|Magma
+M|b|Buzul çağında yaşamış, uzun kıllı, soyu tükenmiş fil akrabası|Mamut
+N|b|Elma efsanesiyle anılan, yerçekimi yasasını bulan bilim insanı|Newton/Nivtın/Isaac Newton
+N|b|Güneş'e en uzak gezegen|Neptün
+N|b|Atom çekirdeğindeki yüksüz parçacık|Nötron
+N|b|Reklam tabelalarında kırmızı-turuncu ışık veren soy gaz|Neon
+N|b|Sembolü Ni olan, madeni paralarda kullanılan metal|Nikel
+N|b|Yaprakları su yüzeyinde yüzen, gölet çiçeği|Nilüfer
+N|b|Yıldızların doğduğu dev gaz ve toz bulutu|Nebula/Bulutsu
+N|b|Havadaki su buharı miktarı|Nem
+N|b|İçi çok sayıda kırmızı taneyle dolu meyve|Nar
+N|b|Uranyum çekirdeklerinin parçalanmasıyla elektrik üreten santral türü|Nükleer santral/Nükleer/Nükleer enerji santrali
+O|b|Havanın yaklaşık %21'ini oluşturan, solunduğumuz gaz|Oksijen
+O|b|Güneş'in zararlı morötesi ışınlarını süzen, üç oksijen atomlu gaz|Ozon/Ozon tabakası
+O|b|Borneo ve Sumatra'da yaşayan kızıl tüylü büyük maymun|Orangutan
+O|b|Pasifik ve Atlas gibi dev tuzlu su kütleleri|Okyanus/Okyanuslar
+O|b|Yumru köklerinden salep elde edilen çiçek ailesi|Orkide/Orkideler
+O|b|Elektrik direnci birimi|Ohm
+O|b|Ördek gagalı, yumurtlayan memeli|Ornitorenk/Platipus
+O|b|Adını mitolojik bir avcıdan alan, "üç yıldızlı kemer"iyle bilinen takımyıldız|Orion/Avcı
+O|b|Suyun yarı geçirgen zardan yoğunluğu düşük ortamdan yüksek ortama geçmesi|Ozmoz/Osmoz
+O|b|Işığı ve davranışlarını inceleyen fizik dalı|Optik
+Ö|b|Sekiz bacaklı, ağ ören canlı|Örümcek
+Ö|b|Perdeli ayaklı, yassı gagalı su kuşu|Ördek
+Ö|b|Koalaların yapraklarıyla beslendiği ağaç|Ökaliptüs/Okaliptüs
+Ö|b|"Elemanlar" adlı eseriyle geometrinin babası sayılan Antik Yunan matematikçisi|Öklid/Euclid/Öklides
+Ö|b|Bir maddenin birim hacminin kütlesi|Özkütle/Yoğunluk
+Ö|b|Yüzeyi deniz seviyesinin yüzlerce metre altında olan, çok tuzlu göl|Ölü Deniz/Lut Gölü
+Ö|b|Bir gram maddenin sıcaklığını 1 derece artırmak için gereken ısı|Öz ısı/Özısı
+Ö|b|Ağaç dalları üzerinde yarı asalak yaşayan, beyaz meyveli bitki|Ökse otu/Ökseotu/Ökse
+Ö|i|Şimşekten sonra duyulan gürleme sesi|Gök gürültüsü/Gökgürültüsü
+Ö|i|Bitki kalıntılarının milyonlarca yıl basınç altında kalmasıyla oluşan fosil yakıt|Kömür
+P|b|Antarktika'da yaşayan uçamayan kuş|Penguen
+P|b|Sütün ısıtılarak mikroplardan arındırılmasına adını veren Fransız bilim insanı|Pasteur/Paster/Louis Pasteur
+P|b|2006'da gezegen statüsünü kaybeden gök cismi|Plüton
+P|b|Atom çekirdeğindeki pozitif yüklü parçacık|Proton
+P|b|Mıknatıslı iğnesiyle kuzeyi gösteren alet|Pusula
+P|b|Bambuyla beslenen siyah beyaz Çin ayısı|Panda/Dev panda
+P|b|Sembolü K olan, muzda bol bulunan element|Potasyum
+P|b|Konuşma seslerini taklit edebilen renkli kuş|Papağan
+P|b|Elementleri atom numarasına göre dizen çizelge|Periyodik tablo/Periyodik cetvel/Periyodik sistem
+P|b|Demirin nem ve oksijenle tepkimesi sonucu oluşan kızıl tabaka|Pas
+R|b|Deprem büyüklüğünü ölçen ölçeğe adını veren sismolog|Richter/Rihter/Rihtır
+R|b|Basınç farkından doğan yatay hava hareketi|Rüzgar/Rüzgâr
+R|b|Yüzünde maske benzeri siyah lekesi olan Kuzey Amerika memelisi|Rakun
+R|b|Hem erkeğinin hem dişisinin boynuzu olan kuzey geyiği|Ren geyiği/Rengeyiği
+R|b|Radyo dalgalarıyla uzaktaki cisimlerin yerini belirleyen sistem|Radar
+R|b|Altın levha deneyiyle atom çekirdeğini keşfeden bilim insanı|Rutherford/Radırford/Ernest Rutherford
+R|b|Tepki itmesiyle çalışan, uzaya araç fırlatmakta kullanılan taşıt|Roket
+R|b|Çam gibi ağaçlardan sızan yapışkan madde; fosilleşmiş hali kehribardır|Reçine
+R|b|X ışınlarını keşfeden Alman fizikçi|Röntgen/Wilhelm Röntgen
+R|b|Gök cisimlerini gözlemlemek için kurulan yapı; Kandilli'deki ünlüdür|Rasathane/Gözlemevi
+S|b|Halkalarıyla ünlü gezegen|Satürn
+S|b|Güneş Sistemi'nin içinde bulunduğu galaksi|Samanyolu/Samanyolu Galaksisi
+S|b|Sofra tuzundaki metal element, sembolü Na|Sodyum
+S|b|Yumurtlamak için doğduğu nehre geri dönen balık|Somon/Som balığı
+S|b|Deprem dalgalarını kaydeden alet|Sismograf
+S|b|Büyük kütleli bir yıldızın ömrünün sonunda büyük bir patlamayla parlaması|Süpernova
+S|b|Dünyanın en uzun ağaçlarını içeren Kaliforniya ağacı|Sekoya
+S|b|Sırtında sarmal kabuk taşıyan, iz bırakarak yavaşça ilerleyen yumuşakça|Salyangoz
+S|b|Kimyasal formülü H2O olan bileşik|Su
+S|b|1957'de fırlatılan ilk yapay uydu|Sputnik/Sputnik 1
+Ş|b|Fırtınada bulutlar arasında çakan elektrik ışığı|Şimşek
+Ş|b|Akarsuyun yüksekten dökülmesi|Şelale/Çağlayan
+Ş|b|İnsana genetik olarak en yakın türlerden, Afrika'da yaşayan zeki primat|Şempanze
+Ş|b|Su arıtımında kullanılan, potasyum alüminyum sülfat içeren tuz|Şap
+Ş|b|Tropik bölgelerde yetiştirilen, gövdesinden şeker elde edilen uzun bitki|Şeker kamışı/Şekerkamışı
+Ş|b|İri, pembe ve kırmızı çiçekleriyle bilinen süs bitkisi|Şakayık
+Ş|b|Afrika'da yaşayan, köpek yüzlü iri maymun|Şebek/Babun
+Ş|b|Bira yapımında kullanılan, sarılıcı gövdeli bitki|Şerbetçiotu/Şerbetçi otu
+Ş|i|Ay'ın Güneş ile Dünya arasına girmesiyle oluşan olay|Güneş tutulması
+Ş|i|Sembolü Pb olan, ağır ve zehirli metal|Kurşun
+T|b|Sıcaklığı ölçen alet|Termometre
+T|b|Uzaktaki gök cisimlerini yakın gösteren alet|Teleskop/Teleskob
+T|b|Alternatif akım sistemleriyle bilinen, adı manyetik alan birimine verilen mucit|Tesla/Nikola Tesla
+T|b|Nehirlerde yaşayan, güçlü çeneli iri sürüngen|Timsah
+T|b|Deniz altı depremleriyle oluşan dev dalga|Tsunami
+T|b|Kelebeklerin larva evresi|Tırtıl
+T|b|Hafif, sağlam ve korozyona dayanıklı, uçak gövdelerinde kullanılan metal|Titanyum
+T|b|Erkeğinin gösterişli kuyruğunu yelpaze gibi açtığı kuş|Tavus kuşu/Tavuskuşu
+T|b|Gökyüzünde belli şekiller oluşturan yıldız grubu|Takımyıldız/Takım yıldızı
+T|b|Asitte kırmızı, bazda maviye dönen belirteç kağıdı|Turnusol/Turnusol kağıdı
+U|b|Yan yatmış ekseniyle dönen buz devi gezegen|Uranüs
+U|b|Bir gezegen etrafında dolanan gök cismi|Uydu
+U|b|Nükleer santrallerde yakıt olarak kullanılan radyoaktif element|Uranyum
+U|b|Birçok ülkenin ortaklaşa işlettiği, Dünya yörüngesindeki kalıcı araştırma üssü|Uluslararası Uzay İstasyonu/ISS/UUİ
+U|b|Kırmızı kanatlı, siyah benekli sevimli böcek|Uğur böceği/Uğurböceği/Gelin böceği
+U|b|Gözle görülmeyen, güneş yanığına yol açan ışınlar|Ultraviyole/UV/Morötesi
+U|b|Karadeniz ve Marmara'da avlanan, sırtı yeşil-mavi çizgili balık|Uskumru
+U|b|NASA'nın 1981-2011 arasında kullandığı yeniden kullanılabilir uzay aracı|Uzay mekiği
+U|i|Atmosferde su damlacıkları ve buz kristallerinden oluşan kütle|Bulut
+U|i|İribaş evresinden geçen, hem suda hem karada yaşayan hayvan|Kurbağa
+Ü|i|Yılan, kertenkele ve timsahın dahil olduğu hayvan sınıfı|Sürüngen/Sürüngenler
+Ü|b|Asma bitkisinin salkım halindeki meyvesi|Üzüm
+Ü|b|Boğa takımyıldızında çıplak gözle görülebilen ünlü yıldız kümesi|Ülker/Ülker yıldız kümesi/Pleiades
+Ü|i|Akışkanın enerjisiyle dönerek jeneratörü çalıştıran pervaneli makine|Türbin
+Ü|i|Güzel ötüşüyle ünlü küçük kuş|Bülbül
+Ü|i|Su sineğinin suyun üstünde batmadan durmasını sağlayan özellik|Yüzey gerilimi
+Ü|i|Pamuk görünümlü kabarık bulut türü|Kümülüs
+Ü|i|Larvası yün ve kumaşları yiyen küçük böcek|Güve
+Ü|i|Gözenekli gövdeli, en basit yapılı deniz hayvanları|Sünger/Süngerler
+Ü|i|Bir cismin madde miktarı, kilogramla ölçülür|Kütle
+V|b|Güneş Sistemi'nin en sıcak gezegeni|Venüs
+V|b|Yanardağın diğer adı|Volkan
+V|b|Kulaklarının ucunda püskül tüyler olan yaban kedisi|Vaşak
+V|b|Yalnızca canlı hücre içinde çoğalabilen mikroskobik etken|Virüs/Virüsler
+V|b|Elektrik gerilimi birimi|Volt
+V|b|İçinde hava bulunmayan boşluk|Vakum
+V|b|Bir orkide türünün kapsülünden elde edilen aroma|Vanilya
+V|b|Yassı gövdeli, kuyruğunda zehirli dikeni olan deniz balığı|Vatoz/Vatoz balığı
+V|b|Gözleri farklı renkte olabilen, yüzmeyi seven Türk kedi ırkı|Van kedisi
+V|b|1977'de fırlatılan, yıldızlararası uzaya ulaşan ilk insan yapımı araç|Voyager 1/Voyager
+Y|b|Ses yankısıyla yön bulan, uçabilen tek memeli|Yarasa
+Y|b|Kendi ışığını üreten, Güneş gibi gök cismi|Yıldız
+Y|b|Cisimleri Dünya'nın merkezine doğru çeken kuvvet|Yerçekimi/Yer çekimi
+Y|b|Nemli taş ve ağaç gövdelerinde yetişen, köksüz küçük bitki|Yosun/Yosunlar
+Y|b|Sesle yön bulan, zekasıyla bilinen deniz memelisi|Yunus
+Y|b|Erimiş kayanın yeryüzüne çıktığı dağ|Yanardağ/Yanar dağ
+Y|b|Amazon gibi yıl boyu bol yağış alan sık orman|Yağmur ormanı/Yağmur ormanları
+Y|b|Yanlamasına yürüyen, kıskaçlı kabuklu|Yengeç
+Y|b|Su buharının soğuyup sıvıya dönüşmesi|Yoğunlaşma/Yoğuşma
+Y|b|Buluttan yere düşen elektrik boşalması|Yıldırım
+Z|b|Boynu en uzun kara hayvanı|Zürafa
+Z|b|Siyah beyaz çizgili Afrika atgili|Zebra
+Z|b|Akdeniz'in simge ağacı, meyvesinden yağ elde edilir|Zeytin
+Z|b|Yeşil renkli değerli taş|Zümrüt
+Z|b|Hayvanları inceleyen bilim dalı|Zooloji/Hayvanbilim
+Z|b|Havadan hafif gazla dolu, motorlu hava aracı|Zeplin
+Z|b|Beyaz, kokulu çiçekleriyle bilinen soğanlı bitki|Zambak
+Z|b|Depremin Arapça kökenli eski adı|Zelzele
+Z|b|Kök sapı baharat olarak kullanılan, keskin tatlı bitki|Zencefil
+Z|b|Gaga gibi uzun çeneli, kılçıkları yeşil renkli balık|Zargana

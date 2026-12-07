@@ -1,0 +1,280 @@
+A|b|Yoğurt, su ve tuzla yapılan içecek|Ayran
+A|b|Muharrem ayında pişirilip komşulara dağıtılan, buğdaylı, nohutlu, kuru meyveli tatlı|Aşure
+A|b|Zırhla çekilmiş kıymanın şişe sarılıp közde pişirildiği acılı kebap, adını bir ilimizden alır|Adana kebap/Adana
+A|b|Közlenmiş patlıcanlı yoğurdun üzerine et konan Gaziantep yemeği|Ali Nazik/Alinazik/Ali Nazik kebabı
+A|b|Guacamole sosunun ana malzemesi olan yeşil, yağlı meyve|Avokado
+A|b|Rakıya kendine özgü tadını ve kokusunu veren bitki tohumu|Anason
+A|b|Tatlısı kaymakla servis edilen, sarı, tüylü kabuklu meyve|Ayva
+A|b|Tuzlanıp yağda saklanan, pizza ve salatalarda kullanılan küçük balık filetosu|Ançüez/Ançuez
+A|b|Osmanlı'da yeniçerilere dağıtılan, renkli, sert geleneksel şeker|Akide şekeri/Akide
+A|b|Sekiz kollu, ızgarası Ege'de meze olarak sevilen deniz canlısı|Ahtapot
+B|b|Kat kat yufkalı, şerbetli, fıstıklı tatlı|Baklava
+B|b|Buğdayın kaynatılıp kurutulup kırılmasıyla elde edilen, pilavı yapılan tahıl|Bulgur
+B|b|Kıymanın lavaşa sarılıp dilimlendiği, yoğurt ve domates sosuyla servis edilen kebap|Beyti/Beyti kebap
+B|b|Darıdan yapılan, üzerine tarçın ve leblebi serpilen ekşimsi kış içeceği|Boza
+B|b|Etli yemeği yapılan, yapışkan dokulu, köşeli yeşil sebze|Bamya
+B|b|Yeşil, yuvarlak taneli, kabuğundan ayıklanan baklagil|Bezelye
+B|b|Zeytinyağlı salatası yapılan, siyah benekli küçük fasulye türü|Börülce
+B|b|Arıların çiçek özünden yaptığı tatlı besin|Bal
+B|b|Tereyağı, un ve sütle yapılan, lazanyada kullanılan beyaz sos|Beşamel/Beşamel sos
+B|b|Sacda ya da tavada pişen, kabarık, mayalı köy ekmeği|Bazlama
+C|b|Yoğurt, salatalık ve sarımsakla yapılan soğuk meze|Cacık
+C|b|Edirne'de tava, Diyarbakır'da şiş olarak sevilen sakatat|Ciğer
+C|b|İçi beyin şeklinde olan, sert kabuklu kuruyemiş|Ceviz
+C|b|Espresso, sıcak süt ve bol süt köpüğünden oluşan İtalyan kahvesi|Cappuccino/Kapuçino/Capuccino
+C|b|Havuçtan yapılan, Mersin'e özgü cevizli, hindistancevizli tatlı|Cezerye
+C|b|İnce dilimlenip kızartılan çıtır patates atıştırmalığı|Cips
+C|b|Erzurum'un yatay şişte odun ateşinde pişen kebabı|Cağ kebabı/Cağ kebap
+C|b|Türk kahvesinin pişirildiği uzun saplı küçük kap|Cezve
+C|b|Ardıç meyvesiyle tatlandırılan, tonikle içilen alkollü içki|Cin
+C|b|İngiltere kökenli, sarı-turuncu renkli sert peynir|Cheddar/Çedar
+Ç|b|Rize'de yetişen, en çok içtiğimiz sıcak içecek|Çay
+Ç|b|Bulgurun isot ve baharatla uzun süre yoğrulmasıyla yapılan, pişirilmeyen köfte|Çiğ köfte/Çiğköfte
+Ç|b|Haşlanmış yumurtanın sarımsaklı yoğurt ve kızgın tereyağıyla servis edildiği yemek|Çılbır
+Ç|b|Ayranın ya da yağsız sütün ısıtılmasıyla elde edilen ufalanan peynir|Çökelek
+Ç|b|Kakao çekirdeğinden yapılan, sütlüsü ve bitteri olan tatlı|Çikolata
+Ç|b|Kaşıkla içilen sulu yemek; sofraya genellikle ilk o gelir|Çorba
+Ç|b|Haşlanmış tavuğun cevizli, sarımsaklı sosla hazırlandığı soğuk meze|Çerkez tavuğu
+Ç|b|Alnında altın sarısı bir bant bulunan, Ege'de çok yetiştirilen gümüşi balık|Çipura
+Ç|b|Küçük et parçalarının ince çubuklara dizilerek pişirildiği Ege kebabı|Çöp şiş/Çöpşiş
+Ç|b|Pastırmanın dış yüzüne sürülen baharatlı macun|Çemen
+D|b|Dikey şişte pişip ince ince kesilen et yemeği|Döner
+D|b|İçi oyulan sebzelere pirinç ya da kıymalı harç doldurularak yapılan yemek|Dolma
+D|b|Maraş usulü salep ve sakızla yapılan, dövülerek kıvam verilen soğuk tatlı|Dondurma/Maraş dondurması
+D|b|Beyazı ve karası olan, pekmezi ve kurusu yapılan ağaç meyvesi|Dut
+D|b|Cacıkta ve balık yemeklerinde kullanılan ince yapraklı, kokulu yeşillik|Dereotu/Dere otu
+D|b|Çayın demlendiği, çaydanlığın üstüne konan küçük kap|Demlik
+D|b|Lavaşa sarılan et ya da köfteden oluşan sokak yemeği|Dürüm
+D|b|Kızartılıp şerbete batırılan, dudak biçimli hamur tatlısı|Dilber dudağı
+D|b|Salçası yapılan, menemenin ana malzemelerinden kırmızı sebze|Domates
+D|b|Sakız ağacından elde edilen, muhallebi ve dondurmaya aroma veren reçine|Damla sakızı/Sakız
+E|b|Kırmızı mercimek ve bulgurla yapılan, adını bir gelinden alan çorba|Ezogelin
+E|b|Konya'nın uzun, ince hamurlu, kıymalı fırın yemeği|Etli ekmek
+E|b|Yeşil ve ekşi hâli tuzla yenen, kurusu da yapılan meyve|Erik
+E|b|Zeytinyağlı yapılan, çanak kısmı yenen dikenli sebze|Enginar
+E|b|Basınçlı sıcak suyla hazırlanan, küçük fincanda içilen yoğun İtalyan kahvesi|Espresso/Espreso
+E|b|Kaymakla servis edilen, kurutulmuş özel hamurdan yapılan şerbetli tatlı|Ekmek kadayıfı
+E|b|Turtası yapılan, Amasya'nın ünlü kırmızı meyvesi|Elma
+E|b|Un ve suyun kendiliğinden fermente olmasıyla elde edilen doğal kabartıcı|Ekşi maya/Ekşimaya
+E|b|Evde açılan hamurun şeritler hâlinde kesilip kurutulmasıyla yapılan makarna|Erişte
+E|b|İçi krema dolu, üzeri çikolata kaplı uzun Fransız pastası|Ekler/Eklair
+F|b|Nohuttan yapılan, kızartılan Orta Doğu köftesi|Falafel
+F|b|Kurusu pilavla yenen, Türk sofrasının simgesi sayılan baklagil|Fasulye/Kuru fasulye
+F|b|Karadeniz'de yetişen, Türkiye'nin dünya üretiminde lider olduğu kuruyemiş|Fındık
+F|b|Antep'in baklavada kullanılan yeşil kuruyemişi|Fıstık/Antep fıstığı
+F|b|İtalyan pesto sosunun ana yeşillik malzemesi|Fesleğen
+F|b|Eritilmiş peynire uzun çatallarla ekmek batırılarak yenen İsviçre yemeği|Fondü/Fondue
+F|b|Kuru bakla ezmesinden yapılan zeytinyağlı Ege mezesi|Fava
+F|b|Ahududunun Fransızcadan gelen diğer adı|Frambuaz
+F|b|Toprak kâselerde fırına verilip üstü kızartılan sütlü pirinç tatlısı|Fırın sütlaç/Fırında sütlaç
+F|b|Izgara et ve biberlerin tortillayla servis edildiği Tex-Mex yemeği|Fajita
+G|b|Sacda pişen, içine peynir ya da patates konan katlanmış hamur|Gözleme
+G|b|Ramazan'da yapılan, nişastalı ince yapraklara şekerli süt dökülen tatlı|Güllaç
+G|b|Avokado ezmesinden yapılan Meksika sosu|Guacamole/Gakamole
+G|b|Acımsı tadıyla bilinen, pembe ya da sarı etli iri narenciye|Greyfurt
+G|b|Şekerli, karbondioksitli, renksiz geleneksel meşrubat|Gazoz
+G|b|İnce, kat kat bisküvi arasına krema sürülen atıştırmalık|Gofret
+G|b|Toprak kapta fırında pişirilen etli sebzeli yemek|Güveç
+G|b|Kars'ın meşhur, delikli, sarı sert peyniri|Gravyer
+G|b|Buğday ununda bulunan, çölyak hastalarının tüketemediği protein|Glüten/Gluten
+G|b|Bol kırmızı biberli Macar et yahnisi|Gulaş/Gulyaş
+H|b|Karadeniz'in en sevilen küçük balığı|Hamsi
+H|b|Nohut, tahin ve limonla yapılan Orta Doğu ezmesi|Humus
+H|b|Tahinden ya da irmikten yapılan, kandillerde ve cenazelerde dağıtılan tatlı|Helva/Helvası
+H|b|Patlıcan beğendisi üzerine et yahnisi konan, adını padişahtan alan yemek|Hünkâr beğendi/Hünkar beğendi/Hünkârbeğendi
+H|b|Etin ya da sebzenin bol suda kaynatılarak pişirilmesi|Haşlama
+H|b|Sosisli sandviçe sürülen, tohumdan yapılan sarı, keskin sos|Hardal
+H|b|Turuncu renkli, A vitamini bakımından zengin kök sebze|Havuç
+H|b|Kıbrıs'ın ızgarada erimeden kızaran peyniri|Hellim
+H|b|İftarın geleneksel olarak açıldığı, palmiye ağacının tatlı meyvesi|Hurma
+H|b|Köftenin yuvarlak ekmek arasında servis edildiği Amerikan yemeği|Hamburger
+I|b|Kömür ateşinde, telin üstünde pişirme yöntemi|Izgara
+I|b|Kışın soğuk algınlığına karşı içilen, ağaç çiçeğinden yapılan bitki çayı|Ihlamur
+I|b|Ekmeği köfte suyuna batırılan, Adapazarı'nın meşhur köftesi|Islama köfte/Islama
+I|b|Demir deposu olarak bilinen, Temel Reis'in sevdiği yeşil yapraklı sebze|Ispanak
+I|b|Büyük kıskaçlı, pahalı deniz kabuklusu|Istakoz
+I|b|Çorbası yapılan, dokununca deriyi yakan yabani bitki|Isırgan otu/Isırgan
+I|b|Taksim'in sarımsaklı domates sosunda buharda bekletilen hamburgeri|Islak hamburger/Islak burger
+I|b|Pişince üzerine kakaolu sos dökülen, nemli yapılı kek|Islak kek
+I|i|Bulgur, salça ve yeşilliklerle yapılan soğuk meze|Kısır
+I|i|Malatya'nın kurusu meşhur turuncu meyvesi|Kayısı
+İ|b|Bursa'nın tereyağlı, yoğurtlu, pideli kebabı|İskender/İskender kebap
+İ|b|Bulgur hamurunun içine kıymalı harç doldurulan, kızartılan ya da haşlanan köfte|İçli köfte
+İ|b|Soğan ve domatesle doldurulan, kıymasız, zeytinyağlı patlıcan yemeği|İmam bayıldı
+İ|b|Aydın'ın kurusu meşhur, içi küçük çekirdekli meyvesi|İncir
+İ|b|Sarımsaklı, sirkeli çorbası yapılan mide sakatatı|İşkembe/İşkembe çorbası
+İ|b|Bursa'nın küçük, uzun, ızgarada pişen köftesi|İnegöl köfte/İnegöl köftesi
+İ|b|Limon sıkılıp çiğ yenen, inci de çıkabilen kabuklu deniz canlısı|İstiridye
+İ|b|Patates ve biberle birlikte fırında salçalı sosta pişirilen köfte|İzmir köfte/İzmir köftesi
+İ|b|Helvası ve revanisi yapılan, buğdaydan elde edilen taneli un|İrmik
+İ|b|Urfa'nın güneşte kurutulup terletilen, koyu renkli biberi|İsot/Isot/Urfa biberi
+J|b|Jelatinle yapılan titrek kıvamlı tatlı|Jöle
+J|b|Hindi ya da domuz butundan yapılan, ince dilimli şarküteri ürünü|Jambon
+J|b|Meksika'nın orta acılıkta, yeşil, etli biberi|Jalapeno/Jalapeño/Halapeno
+J|b|Sebzelerin kibrit çöpü inceliğinde doğranma tekniği|Jülyen/Julienne
+J|b|Hayvan kemik ve derisinden elde edilen, tatlılara kıvam veren madde|Jelatin
+J|b|Pirinç, sucuk, tavuk ve deniz ürünleriyle yapılan Louisiana yemeği|Jambalaya
+J|b|Tayland kökenli, yasemin kokulu uzun taneli pirinç|Jasmin pirinci/Yasemin pirinci
+J|i|Nane, misket limonu ve romla yapılan Küba kokteyli|Mojito
+J|i|Közlenmiş kırmızı biber ve patlıcandan yapılan Balkan sosu|Ajvar
+J|i|Adını Fransa'nın Burgonya bölgesindeki bir kentten alan hardal türü|Dijon hardalı/Dijon
+K|b|Ortası yarılıp kıymayla doldurulan patlıcan yemeği|Karnıyarık
+K|b|Hatay'ın tel kadayıf ve peynirle yapılan sıcak, şerbetli tatlısı|Künefe/Künefe tatlısı
+K|b|Fırında pişen patatesin içi çeşitli malzemelerle doldurulan Ortaköy klasiği|Kumpir
+K|b|Kuzu bağırsağının şişe sarılıp kömür ateşinde pişirildiği sokak lezzeti|Kokoreç
+K|b|Sütün kaynatılıp soğutulmasıyla üstünde oluşan kalın yağlı tabaka|Kaymak
+K|b|Tavuk göğsünün dibi yakılarak yapılan çeşidi|Kazandibi
+K|b|Köftede ve kuru baklagillerde kullanılan, kendine özgü kokulu baharat|Kimyon
+K|b|Dövülmüş buğday ve etle yapılan, düğünlerde pişen UNESCO listesindeki yemek|Keşkek
+K|b|Kışın sokakta közde pişirilen, şekerlemesi Bursa'nın meşhuru olan meyve|Kestane
+K|b|Tereyağlı katmanlı hamurdan yapılan hilal biçimli Fransız kahvaltılığı|Kruvasan/Croissant
+L|b|İnce hamura kıymalı harç sürülüp fırında pişirilen yemek|Lahmacun
+L|b|Nişasta ve şekerle yapılan, pudra şekerine bulanan Türk şekerlemesi|Lokum
+L|b|Nohudun kavrulmasıyla yapılan sarı çerez|Leblebi
+L|b|Kat kat yassı makarna, kıyma ve beşamelle fırında yapılan İtalyan yemeği|Lazanya/Lasagna
+L|b|Ekşi bir narenciyenin suyu, su ve şekerle hazırlanan serinletici yaz içeceği|Limonata
+L|b|Peynir altı suyundan elde edilen, tuzsuz, yumuşak beyaz peynir|Lor/Lor peyniri
+L|b|Kültür balıkçılığında çipurayla birlikte en çok yetiştirilen beyaz etli balık|Levrek
+L|b|Dürümlerde kullanılan, tandırda pişen ince yassı ekmek|Lavaş
+L|b|Sarması ve turşusu yapılan, kat kat yapraklı sebze|Lahana
+L|b|Espresso üzerine bol sıcak süt eklenerek yapılan kahve|Latte/Latte macchiato
+M|b|Kayseri'nin yoğurtlu küçük hamur bohçaları|Mantı
+M|b|Domates, biber ve yumurtayla tavada yapılan kahvaltı yemeği|Menemen
+M|b|Çorbası en yaygın olan, kırmızısı ve yeşili bulunan baklagil|Mercimek
+M|b|Kabuğuna baharatlı pilav doldurulan, sokakta limonla satılan deniz ürünü|Midye dolma/Midye
+M|b|Süt, şeker ve pirinç unu ya da nişastayla yapılan kaşık tatlısı|Muhallebi/Mahallebi
+M|b|Penne, fusilli gibi çeşitleri olan, durum buğdayından yapılan hamur ürünü|Makarna
+M|b|Yumurta sarısı ve yağın çırpılmasıyla yapılan soğuk beyaz sos|Mayonez
+M|b|Patlamışı sinemada yenen sarı taneli tahıl|Mısır
+M|b|Rendelenmiş kabaktan yapılan, tavada kızartılan yemek|Mücver
+M|b|Yabani fıstık ağacının meyvesinden yapılan, Güneydoğu'ya özgü kahve|Menengiç/Menengiç kahvesi
+N|b|Humusun ana malzemesi olan baklagil|Nohut
+N|b|Kurusu çorbaların üstüne serpilen, serinletici kokulu yeşillik|Nane
+N|b|Taneleri kırmızı, ekşisi salata sosu olarak kullanılan meyve|Nar
+N|b|Mısır ya da buğdaydan elde edilen, muhallebiye kıvam veren beyaz toz|Nişasta
+N|b|Bal ya da şeker, yumurta akı ve kuruyemişle yapılan şekerleme|Nuga
+N|b|Kayseri'nin tahinli, cevizli şerbetli tatlısı|Nevzine
+N|b|Panelenip kızartılan küçük tavuk parçaları|Nugget/Naget
+N|b|Portakal, mandalina ve limonun genel adı|Narenciye
+N|b|Suşi sarmak için kullanılan kurutulmuş deniz yosunu yaprağı|Nori
+N|b|Erimiş peynir ve sosla servis edilen Meksika usulü mısır cipsi|Nachos/Naços
+O|b|Çırpılmış yumurtanın tavada pişirilmesi|Omlet
+O|b|Sıcak suyla hazırlanan, toz hâlindeki portakal aromalı içecek|Oralet
+O|b|Van'ın içine yabani bitkiler katılan peyniri|Otlu peynir
+O|b|Ton balığının diğer adı|Orkinos
+O|b|Yufka açmak için kullanılan uzun, ince çubuk|Oklava
+O|b|Ana yemekten önce sunulan, Fransızca kökenli adıyla meze tabağı|Ordövr
+O|b|Kuzu eti, bezelye, patates ve havuçla pişirilen yahni|Orman kebabı/Orman kebap
+O|b|Kebabın müşterinin önündeki mangalda pişirildiği restoran türü|Ocakbaşı/Ocak başı
+O|b|Arpa şehriyeye benzeyen, pirinç taneli İtalyan makarnası|Orzo
+O|b|Yeşil ve siyah çay arasında kalan, yarı fermente Çin çayı|Oolong/Ulong
+Ö|b|Pekin usulü pişirilen ünlü kümes hayvanı|Ördek
+Ö|b|Saç örgüsü biçiminde örülen, Diyarbakır'ın çörekotlu peyniri|Örgü peyniri
+Ö|b|Gün ortasında yenen öğün|Öğle yemeği/Öğlen yemeği
+Ö|b|Elazığ'ın kırmızı şaraplık üzüm çeşidi|Öküzgözü/Öküz gözü
+Ö|b|Tahılı, kahveyi ya da baharatı değirmende toz hâline getirmek|Öğütmek/Öğütme
+Ö|i|Su, sigara ve kol çeşitleri olan, yufkayla yapılan tuzlu hamur işi|Börek
+Ö|i|Kıymanın yoğrulup şekil verilerek pişirildiği yemek; İnegöl ve Tekirdağ çeşitleri ünlü|Köfte
+Ö|i|Simit ve poğaçaların üzerine serpilen küçük siyah tohum|Çörekotu/Çörek otu
+Ö|i|Soğuk servis edilen haşlanmış et ya da doğranmış çiğ sebze|Söğüş
+Ö|i|Tavuk eti didiklenerek yapılan sütlü Osmanlı tatlısı|Tavuk göğsü
+P|b|Napoli'den dünyaya yayılan domatesli, peynirli yuvarlak hamur|Pizza
+P|b|Karadeniz'in kayık biçimli, kıymalı ya da kaşarlı fırın hamuru|Pide
+P|b|Pirinç ya da bulgurla yapılan tane tane yemek|Pilav
+P|b|Kayseri'nin çemenle kaplı kurutulmuş eti|Pastırma
+P|b|İzmit'in pamuk gibi ince telli tatlısı|Pişmaniye
+P|b|Üzüm şırasının kaynatılıp koyulaştırılmasıyla yapılan tatlı besin|Pekmez
+P|b|Karnıyarık ve imam bayıldının ana sebzesi|Patlıcan
+P|b|Kahvaltıda yenen, yumuşak, içi peynirli olabilen küçük hamur işi|Poğaça
+P|b|Safranlı pirinç ve deniz ürünleriyle yayvan tavada yapılan İspanyol yemeği|Paella/Paelya
+P|b|İçi kremalı küçük hamur toplarına çikolata sos dökülen tatlı|Profiterol
+R|b|İrmikle yapılan şerbetli tatlı|Revani
+R|b|Anasonlu, suyla beyazlaşan Türk alkollü içkisi|Rakı
+R|b|Meyvenin şekerle kaynatılmasıyla yapılan kahvaltılık|Reçel
+R|b|Yaprakları hafif acımsı, salatası yapılan yeşillik|Roka
+R|b|Arborio pirinciyle yapılan kremamsı İtalyan yemeği|Risotto/Rizotto
+R|b|Peynir ve sebzeyi ufalamak için kullanılan delikli mutfak aleti|Rende
+R|b|İtalyan mantısı olarak bilinen, dolgulu kare makarna|Ravioli/Ravyoli
+R|b|Fırında ya da tencerede bütün hâlde pişirilip dilimlenen et|Rosto
+R|b|Et suyu ve buğday eriştesiyle yapılan Japon çorbası|Ramen
+R|b|Anason kokulu, soğanı salatalarda kullanılan bitki|Rezene
+S|b|Asma ya da lahana yaprağına pirinç harcı sarılarak yapılan yemek|Sarma/Yaprak sarma
+S|b|Susamlı, halka biçimli, çıtır sokak ekmeği|Simit
+S|b|Kıymanın baharatla bağırsağa doldurulup kurutulduğu, Afyon'un ünlü ürünü|Sucuk
+S|b|Fırında da yapılabilen, pirinç ve sütle hazırlanan tatlı|Sütlaç
+S|b|Kebap yanındaki soğana serpilen ekşi, mor-kırmızı baharat|Sumak
+S|b|Orkide yumrusundan yapılan, tarçınla içilen sıcak kış içeceği|Salep/Sahlep
+S|b|Sirkeli pirinç ve çiğ balıkla yapılan Japon yemeği|Suşi/Sushi
+S|b|Bir çiğdem türünün tepeciklerinden elde edilen, dünyanın en pahalı baharatı|Safran
+S|b|İnce, uzun çubuk biçimli İtalyan makarnası|Spagetti/Spaghetti
+S|b|Tahinin yapıldığı küçük yağlı tohum|Susam
+Ş|b|Adana'da kebapla içilen, mor havuçtan yapılan ekşi içecek|Şalgam/Şalgam suyu
+Ş|b|Et parçalarının metal çubuğa dizilip közde pişirildiği kebap|Şiş kebap/Şiş
+Ş|b|Ortasına badem konan, şerbetli irmikli kurabiye tatlısı|Şekerpare
+Ş|b|Çorbaya ve pilava konan, arpa biçimli küçük makarna|Şehriye
+Ş|b|Tüylü kabuklu, Bursa'nın sulu yaz meyvesi|Şeftali
+Ş|b|Baklava gibi tatlıların üzerine dökülen şekerli su|Şerbet
+Ş|b|Gaziantep'in kaymaklı, fıstıklı üçgen baklava türü|Şöbiyet
+Ş|b|Kızartılmış patlıcan ve biberin domates soslu soğuk mezesi|Şakşuka
+Ş|b|Üzüm suyunun fermente edilmesiyle yapılan alkollü içki|Şarap
+Ş|b|İnce dövülüp pane edilen Avusturya usulü et|Şnitzel/Schnitzel
+T|b|Yoğurt ve unun kurutulmasıyla yapılan geleneksel çorba|Tarhana
+T|b|Susamın öğütülmesiyle elde edilen yağlı ezme|Tahin
+T|b|Mersin'in pamuk yağında sotelenen ince doğranmış et dürümü|Tantuni
+T|b|Hamurun kızartılıp şerbete batırıldığı oluklu, parmak biçimli tatlı|Tulumba/Tulumba tatlısı
+T|b|Ağaç kabuğundan elde edilen, sütlaç üzerine serpilen baharat|Tarçın
+T|b|Sebzelerin tuzlu ve sirkeli suda bekletilmesiyle yapılan yiyecek|Turşu
+T|b|Kahveye batırılmış bisküvi ve mascarponeyle yapılan İtalyan tatlısı|Tiramisu
+T|b|Kızartma yapılan saplı, yayvan pişirme kabı|Tava
+T|b|U biçiminde katlanmış tortillaya harç konan Meksika yemeği|Taco/Tako
+T|b|Toprağa gömülü fırında saatlerce pişen kuzu eti|Tandır/Kuzu tandır
+U|b|Buğdayın öğütülmesiyle elde edilen, ekmeğin ana malzemesi|Un
+U|b|Adana kebabına benzeyen ama acısız yapılan kebap|Urfa kebap/Urfa kebabı
+U|b|Dolması yapılan, sırtı çizgili mavimsi balık|Uskumru
+U|b|Yunanistan'ın anasonlu ulusal içkisi|Uzo/Ouzo
+U|b|Kalın buğday eriştesiyle yapılan Japon yemeği|Udon
+U|b|Kuzunun boyun bölgesindeki bezden oluşan, ızgarası sevilen sakatat|Uykuluk
+U|b|Tatlı, tuzlu, ekşi ve acıdan sonra beşinci temel tat|Umami
+U|b|Ağızda dağılan, pudra şekerli, yumurtasız kurabiye|Un kurabiyesi
+U|i|İrmik tanelerinden yapılan Kuzey Afrika kökenli yemek|Kuskus
+U|i|Üçgen biçiminde katlanan böreğe verilen ad|Muska böreği/Muska
+Ü|b|Kurusu da yenen, pekmezi yapılan meyve|Üzüm
+Ü|b|Kurusu yapılan, sarı renkli bir erik çeşidi|Üryani eriği/Üryani
+Ü|i|Yemekten sonra diş aralarını temizlemeye yarayan ince çubuk|Kürdan
+Ü|i|Balık ya da eti dumanda bekleterek lezzet ve dayanıklılık kazandırma|Tütsüleme/Füme
+Ü|i|Sütlü şerbetle hazırlanan, fındıklı ya da fıstıklı baklava türü|Sütlü nuriye
+Ü|i|Isparta'nın kokulu çiçek yapraklarından yapılan reçeli|Gül reçeli
+Ü|i|Haşlanmış patatesin ezilip süt ve tereyağıyla krema kıvamına getirilmesi|Püre/Patates püresi
+Ü|i|Cezvede pişirilip telvesiyle fincanda sunulan, UNESCO listesindeki kahve|Türk kahvesi
+Ü|i|İstanbul Boğazı'nın sonbaharda sevilen göçmen balığı; küçüğüne çinekop denir|Lüfer
+Ü|i|Makarnanın suyunu süzmek için kullanılan delikli kap|Süzgeç/Kevgir
+V|b|Bir orkide türünden elde edilen tatlı aroması|Vanilya
+V|b|Ekşi, koyu kırmızı, kirazdan küçük meyve; reçeli ve şurubu yapılır|Vişne
+V|b|Otlu peynir ve murtuğanın yer aldığı, zenginliğiyle ünlü doğu kahvaltısı|Van kahvaltısı
+V|b|İskoçya'nın tahıldan yapılıp meşe fıçıda dinlendirilen alkollü içkisi|Viski
+V|b|Trabzon'un iri, odun fırınında pişen ünlü ekmeği|Vakfıkebir ekmeği
+V|b|Hiçbir hayvansal ürün tüketmeyen beslenme biçimi|Vegan
+V|b|Et yemeyen ama süt ve yumurta tüketebilen kişi|Vejetaryen/Vejeteryan
+V|b|Rusya ile özdeşleşmiş renksiz, kokusuz damıtılmış içki|Votka/Vodka
+V|b|Suşiyle servis edilen keskin acılı yeşil Japon sosu|Vasabi/Wasabi
+V|b|Aromatik otlarla tatlandırılmış, kokteyllerde kullanılan şarap|Vermut
+Y|b|Börek için ince açılmış hamur|Yufka
+Y|b|Sütün mayalanmasıyla elde edilen, adı Türkçeden dünyaya geçen besin|Yoğurt
+Y|b|Yoğurt, pirinç ve kuru naneyle yapılan çorba|Yayla çorbası
+Y|b|Tavuğun verdiği, omlet ve menemenin ana malzemesi|Yumurta
+Y|b|Toprak altında yetişen, ezmesi yapılan kuruyemiş|Yer fıstığı/Yerfıstığı
+Y|b|Etin soğan ve salçayla az suda pişirildiği yemek|Yahni
+Y|b|Gaziantep'in yoğurtlu, nohutlu, minik köfteli çorbası|Yuvalama/Yuvarlama
+Y|b|Mavi, küçük, antioksidanı bol orman meyvesi|Yaban mersini/Yabanmersini
+Y|b|Fermente edilmeden kurutulan, matcha da bir türü olan çay|Yeşil çay
+Y|b|Kayseri'nin kat kat yufka arasına kıymalı harç konan yemeği|Yağlama
+Z|b|Akdeniz mutfağının vazgeçilmez yağı|Zeytinyağı/Zeytin yağı
+Z|b|Safranla sarıya boyanan, pirinçli, geleneksel düğün tatlısı|Zerde
+Z|b|Keskin, acımsı kök baharat; kurabiyesi Noel'de yapılır|Zencefil
+Z|b|Gemlik'in ünlü siyah kahvaltılık meyvesi|Zeytin
+Z|b|Hatay mutfağında kullanılan yabani kekik ve bunun susamlı baharat karışımı|Zahter
+Z|b|Köriye sarı rengini veren kök baharat|Zerdeçal
+Z|b|Konuklara verilen bol yemekli büyük sofra|Ziyafet
+Z|i|Tandırı ve kapaması yapılan, koyunun yavrusu|Kuzu
+Z|i|Anamur'da da yetişen, sarı kabuklu tropikal meyve|Muz
+Z|i|Sofrada karabiberle yan yana duran beyaz mineral|Tuz

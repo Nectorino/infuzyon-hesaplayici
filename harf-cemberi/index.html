@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harf Çemberi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap">
+<style>
+/* VOICE occasion: a lively studio quiz, bright but tidy
+   IDEA the letter wheel of a TV word game desk, lit tokens around a glowing hub
+   PICTURE the 28-letter ring itself, tokens lighting green / red / yellow as you play
+   COLOUR cobalt studio ground, white tokens, coral for the live letter, green/red/yellow status
+   TYPE Baloo 2 for letters and titles, Nunito for questions
+   LAYOUT laptop: ring left, question card right; phone: title, ring, card stacked */
+:root{color-scheme:dark;--bg:#1533c4;--bg2:#0e2496;--ink:#fff;--soft:#c9d3ff;--card:#fff;--cink:#14183a;--hot:#ff5a4e;--ok:#18c473;--bad:#ff3d5e;--pas:#ffc83a;--line:rgba(255,255,255,.22)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;min-height:100%}
+body{min-height:100svh}
+html{background:#0e2496}
+body{background:radial-gradient(120% 90% at 30% 20%,var(--bg) 0%,var(--bg2) 100%) fixed;color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(16px,3vw,36px) max(4vw,16px) 40px}
+h1{font:800 clamp(32px,5vw,48px)/1.05 "Baloo 2",system-ui,sans-serif;margin:0;letter-spacing:-.02em}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;margin-bottom:18px}
+.top p{margin:0;color:var(--soft)}
+button{font:inherit;cursor:pointer;border:0;border-radius:14px;min-height:44px;padding:0 18px;font-weight:800}
+button:focus-visible,input:focus-visible{outline:3px solid var(--pas);outline-offset:2px}
+.btn{background:var(--hot);color:#fff;box-shadow:0 4px 0 #b8322a}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 #b8322a}
+.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.pasb{background:var(--pas);color:#3a2a00;box-shadow:0 4px 0 #b98a10}
+.game{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center}
+.ring{position:relative;width:min(100%,560px);aspect-ratio:1;margin:0 auto;container-type:inline-size}
+.rays{position:absolute;inset:-8%;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.07) 0 5deg,transparent 5deg 10deg);-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent);mask-image:radial-gradient(closest-side,#000 55%,transparent);animation:spin 90s linear infinite;pointer-events:none}
+.track{position:absolute;inset:1.2%;border-radius:50%;background:radial-gradient(closest-side,transparent 80.5%,#0a1a6e 81%,#1838c8 88%,#2446dc 91%,#0c1f86 98.5%,rgba(255,255,255,.35) 99.2%,transparent 100%);box-shadow:0 1.6cqw 3cqw rgba(0,0,0,.35)}
+.bulb{position:absolute;width:1.25%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:#ffe9a8;box-shadow:0 0 .8cqw #ffd36b;opacity:.25;animation:chase 1.6s linear infinite}
+.arc{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);pointer-events:none}
+.arc circle{fill:none;stroke-width:1.5}
+.arc .bgc{stroke:rgba(255,255,255,.12)}
+.arc .fg{stroke:var(--ok);stroke-linecap:round;transition:stroke-dashoffset 1s linear,stroke .4s}
+.arc .fg.mid{stroke:var(--pas)}
+.arc .fg.low{stroke:var(--bad)}
+.needle{position:absolute;left:50%;top:50%;width:0;height:0;transition:transform .55s cubic-bezier(.34,1.45,.5,1);z-index:1}
+.needle i{position:absolute;left:-2.4cqw;top:-38.6cqw;width:4.8cqw;height:7.6cqw;background:linear-gradient(180deg,#ffb1a8,var(--hot) 45%,#c9362c);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.ring.idle .needle,.ring.idle .arc{display:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes chase{0%,100%{opacity:.25}10%{opacity:1}30%{opacity:.25}}
+@keyframes ping{0%{transform:scale(.85);opacity:.9}100%{transform:scale(1.55);opacity:0}}
+@keyframes pop{0%{transform:translate(-50%,-50%) scale(1)}35%{transform:translate(-50%,-50%) scale(1.6) rotate(-8deg)}70%{transform:translate(-50%,-50%) scale(.92)}100%{transform:translate(-50%,-50%) scale(1)}}
+@keyframes drop{0%{transform:scale(.6);opacity:0}60%{transform:scale(1.08);opacity:1}100%{transform:scale(1)}}
+.tok{position:absolute;width:8.4%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;font:800 4.3cqw/1 "Baloo 2",sans-serif;color:#1533c4;--g1:#ffffff;--g2:#dfe5ff;--g3:#aab6ef;--rim:#0a1766;background:radial-gradient(circle at 34% 28%,var(--g1) 0 18%,var(--g2) 52%,var(--g3) 100%);box-shadow:inset 0 -.55cqw 0 rgba(0,0,0,.16),inset 0 .35cqw 0 rgba(255,255,255,.7),0 .55cqw 0 var(--rim),0 1cqw 1.4cqw rgba(0,0,0,.35);transition:transform .3s cubic-bezier(.34,1.45,.5,1);z-index:2}
+.tok::before{content:"";position:absolute;left:22%;top:12%;width:40%;height:22%;border-radius:50%;background:rgba(255,255,255,.55);transform:rotate(-20deg)}
+.tok.c{--g1:#9ff0c6;--g2:#22c97b;--g3:#0e8f52;--rim:#075a33;color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.25)}
+.tok.w{--g1:#ffb3c0;--g2:#ff3d5e;--g3:#c0153a;--rim:#7a0c24;color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.25)}
+.tok.p{--g1:#fff3c4;--g2:#ffc83a;--g3:#d99a0b;--rim:#8a6000;color:#4a3300}
+.tok.now{--g1:#ffc2bb;--g2:#ff5a4e;--g3:#d33a2f;--rim:#8c1f17;color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.25);transform:translate(-50%,-50%) scale(1.4);z-index:3}
+.tok.now::after{content:"";position:absolute;inset:-18%;border-radius:50%;border:.5cqw solid #ffb1a8;animation:ping 1.3s ease-out infinite}
+.tok.pop{animation:pop .55s ease-out}
+.hub{position:absolute;inset:20%;border-radius:50%;background:radial-gradient(circle at 38% 26%,rgba(255,255,255,.28),rgba(255,255,255,0) 38%),repeating-radial-gradient(circle,rgba(255,255,255,.035) 0 1.2cqw,transparent 1.2cqw 2.4cqw),radial-gradient(circle at 40% 30%,#3a5cf2,#0b1d7e 75%);box-shadow:inset 0 0 0 1cqw rgba(255,255,255,.07),inset 0 -2cqw 4cqw rgba(0,0,0,.35),0 2cqw 5cqw rgba(0,0,0,.45);display:grid;place-items:center;text-align:center;padding:6%}
+.big{font:800 22cqw/0.9 "Baloo 2",sans-serif;text-shadow:0 1cqw 0 rgba(0,0,0,.25)}
+.big.in{animation:drop .4s ease-out}
+.rule{font-size:3.6cqw;font-weight:800;color:var(--soft)}
+.clock{font:800 7cqw/1 "Baloo 2",sans-serif;font-variant-numeric:tabular-nums}
+.clock.low{color:var(--pas)}
+.score{display:flex;gap:3cqw;justify-content:center;font-weight:800;font-size:3.6cqw;margin-top:2cqw}
+.dot{display:inline-block;width:.8em;height:.8em;border-radius:50%;vertical-align:-.05em;margin-right:.3em}
+.card{background:var(--card);color:var(--cink);border-radius:24px;padding:clamp(18px,3vw,30px);box-shadow:0 14px 0 rgba(0,0,0,.18)}
+.tag{display:inline-flex;align-items:center;gap:6px;background:#eef1ff;color:#1533c4;font-weight:800;border-radius:99px;padding:4px 12px;font-size:14px}
+.q{font-size:clamp(19px,2.2vw,23px);font-weight:700;line-height:1.35;margin:14px 0 18px;text-wrap:pretty}
+.hint{font-weight:800;color:#5b628a;font-size:15px;margin-top:12px}
+form{display:flex;gap:10px;flex-wrap:wrap}
+input[type=text]{flex:1 1 200px;font:700 18px Nunito,sans-serif;border:2px solid #cfd5f2;border-radius:14px;padding:10px 14px;min-height:50px;color:var(--cink);background:#fff}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.fb{margin-top:16px;border-radius:14px;padding:10px 14px;font-weight:700;display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.fb.ok{background:#dcf7e9;color:#0b5b34}
+.fb.bad{background:#ffe1e6;color:#8a1027}
+.fb.pas{background:#fff2cf;color:#6b4d00}
+.fb button{min-height:36px;padding:0 12px;font-size:14px;background:#fff;color:inherit;border:2px solid currentColor}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 18px}
+.opt{background:rgba(255,255,255,.1);color:#fff;border:2px solid var(--line)}
+.opt[aria-pressed=true]{background:#fff;color:var(--bg)}
+.lbl{font-weight:800;margin:0 0 6px}
+.bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin-bottom:18px}
+.bar .opts{margin:0}
+.barr{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.selname{font:800 20px/1.1 "Baloo 2",sans-serif;color:var(--soft)}
+.go{font-size:18px;min-height:52px;padding:0 26px}
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.cat{position:relative;display:block;padding:0;aspect-ratio:4/3;border-radius:20px;overflow:hidden;background:#0b1d7e;color:#fff;text-align:left;box-shadow:0 6px 0 rgba(0,0,0,.22);transition:transform .18s,box-shadow .18s}
+.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.cat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,40,0) 38%,rgba(8,12,40,.55) 64%,rgba(8,12,40,.9) 100%)}
+.cat .cap{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:12px 16px 14px}
+.cat b{display:block;font:800 clamp(21px,2.2vw,26px)/1.05 "Baloo 2",sans-serif;letter-spacing:-.01em;text-shadow:0 2px 8px rgba(0,0,0,.4)}
+.cat small{display:block;font-size:13px;font-weight:700;color:#dfe5ff;margin-top:3px}
+.cat:hover{transform:translateY(-3px)}
+.cat:hover img{transform:scale(1.05)}
+.cat[aria-pressed=true]{box-shadow:0 0 0 4px var(--hot),0 10px 24px rgba(0,0,0,.35);transform:translateY(-3px)}
+.cat .chk{position:absolute;top:10px;right:10px;z-index:2;width:34px;height:34px;border-radius:50%;background:var(--hot);display:none;place-items:center;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.cat[aria-pressed=true] .chk{display:grid}
+.cat.feat{grid-column:span 3;aspect-ratio:auto}
+.cat.feat{background:linear-gradient(180deg,#1d3fd6,#0f2590)}
+.cat.feat img{left:auto;right:0;width:auto;height:100%;aspect-ratio:4/3;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
+.cat.feat::after{background:linear-gradient(90deg,rgba(8,12,40,.55) 0%,rgba(8,12,40,0) 60%),linear-gradient(180deg,rgba(8,12,40,0) 55%,rgba(8,12,40,.6))}
+.cat.feat b{font-size:clamp(30px,4vw,44px)}
+.cat.feat small{font-size:15px}
+.rules{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:var(--soft)}
+.rules p{margin:0;max-width:760px}
+.rules b{color:#fff}
+.pool{font-weight:800;white-space:nowrap}
+.qban{margin:calc(-1*clamp(18px,3vw,30px)) calc(-1*clamp(18px,3vw,30px)) 16px;height:110px;position:relative;border-radius:24px 24px 0 0;overflow:hidden}
+.qban img{width:100%;height:100%;object-fit:cover;display:block}
+.qban::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,40,0) 30%,rgba(8,12,40,.75))}
+.qban .tag{position:absolute;left:16px;bottom:12px;z-index:1}
+.res h2{font:800 clamp(28px,4vw,40px)/1.05 "Baloo 2",sans-serif;margin:4px 0 6px}
+.tbl{overflow-x:auto;margin-top:14px;max-height:52vh}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid #e3e6f5;vertical-align:top}
+th{position:sticky;top:0;background:#fff;font-size:13px;color:#5b628a}
+td.l{font:800 18px "Baloo 2",sans-serif}
+.st-c{color:#0b8a4c;font-weight:800}.st-w{color:#c0153a;font-weight:800}.st-b{color:#8a6a00;font-weight:800}
+.hide{display:none!important}
+.note{color:var(--soft);font-size:14px;margin-top:14px}
+@media(max-width:860px){.game{grid-template-columns:minmax(0,1fr)}.ring{width:min(100%,440px)}.cats{grid-template-columns:repeat(3,minmax(0,1fr))}.cat.feat{grid-column:span 2}}
+@media(max-width:600px){.cats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cat b{font-size:19px}.cat small{display:none}.cat.feat{grid-column:span 1;aspect-ratio:4/3}.cat.feat img{width:100%;-webkit-mask-image:none;mask-image:none}.cat.feat::after{background:linear-gradient(180deg,rgba(8,12,40,0) 38%,rgba(8,12,40,.9))}.cat.feat b{font-size:22px}.bar{position:sticky;bottom:0;order:2}#setup{display:flex;flex-direction:column}#setup.hide{display:none}.bar{position:sticky;bottom:0;z-index:5;margin:14px calc(-1*max(4vw,16px)) 0;padding:12px max(4vw,16px) calc(12px + env(safe-area-inset-bottom,0px));background:var(--bg2);box-shadow:0 -6px 20px rgba(0,0,0,.3)}.barr{width:100%;justify-content:space-between}.rules{order:3}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid #e3e6f5}.stack td{border:0;padding:2px 0;display:flex;gap:10px}.stack td::before{content:attr(data-l);color:#5b628a;font-weight:800;min-width:6.5em;font:700 13px Nunito}}
+@media(prefers-reduced-motion:reduce){.tok,.needle{transition:none}.rays,.bulb,.tok.now::after,.tok.pop,.big.in{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><h1>Harf Çemberi</h1><p id="sub">Bir kategori seç, süreyi ayarla, çemberi tamamla.</p></div>
+
+  <section id="setup">
+    <div class="bar">
+      <div class="barl"><p class="lbl">Süre</p><div class="opts" id="times"></div></div>
+      <div class="barr"><span id="selname" class="selname">Karışık</span><button class="btn go" id="start" type="button">Oyunu başlat</button></div>
+    </div>
+    <div class="cats" id="cats"></div>
+    <div class="rules">
+      <p><b>Nasıl oynanır?</b> Her harf için bir tanım gelir. Cevap o harfle <b>başlar</b>; zor harflerde sadece o harfi <b>içerir</b>, kartta yazar. Bilmiyorsan <b>Pas</b> de, harf turun sonunda geri gelir. Küçük yazım hatalarını kabul ederim; yanlış saydığım doğru bir cevabı <b>Doğru say</b> ile düzeltebilirsin.</p>
+      <p id="pool" class="pool">Soru havuzu yükleniyor…</p>
+    </div>
+  </section>
+
+  <section id="game" class="game hide">
+    <div class="ring" id="ring" aria-label="Harf çemberi">
+      <div class="hub"><div>
+        <div class="big" id="hl">A</div>
+        <div class="rule" id="hr">ile başlar</div>
+        <div class="clock" id="clock">2:30</div>
+        <div class="score"><span><i class="dot" style="background:var(--ok)"></i><b id="sc">0</b></span><span><i class="dot" style="background:var(--bad)"></i><b id="sw">0</b></span><span><i class="dot" style="background:var(--pas)"></i><b id="sp">0</b></span></div>
+      </div></div>
+    </div>
+    <div class="card" id="qcard">
+      <div class="qban"><img id="qimg" src="img/karisik.svg" alt=""><span class="tag" id="qtag">Sağlık</span></div>
+      <p class="hint" id="qrule">A harfiyle başlar</p>
+      <p class="q" id="qtext">…</p>
+      <form id="f" autocomplete="off">
+        <input type="text" id="ans" placeholder="Cevabını yaz" aria-label="Cevap" autocapitalize="off" spellcheck="false">
+        <button class="btn" type="submit">Cevapla</button>
+      </form>
+      <div class="acts">
+        <button class="pasb" id="pas" type="button">Pas</button>
+        <button class="ghost" id="pause" type="button" style="color:#1533c4">Duraklat</button>
+        <button class="ghost" id="quit" type="button" style="color:#8a1027">Bitir</button>
+      </div>
+      <div id="fb"></div>
+    </div>
+  </section>
+
+  <section id="end" class="game hide">
+    <div class="ring" id="ring2"></div>
+    <div class="card res">
+      <div class="qban"><img id="rimg" src="img/karisik.svg" alt=""><span class="tag" id="rtag">Sonuç</span></div>
+      <h2 id="rtitle">…</h2>
+      <p id="rline" style="margin:0;color:#5b628a;font-weight:700"></p>
+      <div class="acts">
+        <button class="btn" id="again" type="button">Aynı kategoride tekrar</button>
+        <button class="ghost" id="menu" type="button" style="color:#1533c4">Kategori değiştir</button>
+      </div>
+      <div class="tbl"><table class="stack"><thead><tr><th>Harf</th><th>Senin cevabın</th><th>Doğru cevap</th></tr></thead><tbody id="rows"></tbody></table></div>
+    </div>
+  </section>
+  <p class="note">Soruları Claude hazırladı; hatalı bulduğun bir soru olursa söyle, düzeltelim.</p>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const LET='A B C Ç D E F G H I İ J K L M N O Ö P R S Ş T U Ü V Y Z'.split(' ');
+/* Her satır: harf|b(başlar) ya da i(içerir)|soru|cevap1/cevap2 */
+const RAW={
+genel:['Genel Kültür','Her şeyden biraz',`A|b|Topuğu tek zayıf noktası olan, Truva Savaşı'nın ünlü Yunan kahramanı|Aşil/Akhilleus/Achilles
+B|b|Görme engellilerin parmak uçlarıyla okuduğu kabartma yazı sistemi|Braille/Brail/Breyl
+C|b|Müslümanların toplu ibadet ettiği yapı|Cami
+Ç|b|Seddi ile ünlü, 2023'e kadar dünyanın en kalabalık ülkesi|Çin
+D|b|Siyah ve beyaz taşların çapraz atlanarak alındığı tahta oyunu|Dama
+E|b|Paris'in simgesi olan demir kule|Eyfel/Eiffel/Eyfel Kulesi
+F|b|Küllerinden yeniden doğduğuna inanılan efsanevi kuş|Feniks/Phoenix/Fenix
+G|b|Hindistan'ın bağımsızlık önderi, şiddetsiz direnişin sembolü|Gandi/Gandhi/Mahatma Gandi
+H|b|Yunan mitolojisinde 12 görevi yerine getiren güçlü kahraman|Herkül/Herakles/Herkules
+I|b|Prizmadan geçince renklerine ayrılan, gökkuşağını oluşturan şey|Işık/Güneş ışığı
+İ|b|Pisa Kulesi'nin bulunduğu ülke|İtalya
+J|b|Bir yarışmada kazananı belirleyen değerlendirme kurulu|Jüri
+K|b|Satrançta mat edilince oyunun bittiği taş|Kral/Şah
+L|b|Mona Lisa'nın sergilendiği Paris müzesi|Louvre/Luvr/Luvre
+M|b|Eski Mısır'da sargılarla korunan cesetler|Mumya/Mumyalar
+N|b|Adını dinamitin mucidinden alan, barış ve edebiyat dallarında da verilen ödül|Nobel
+O|b|Dört yılda bir düzenlenen, beş halkalı bayrağı olan spor organizasyonu|Olimpiyat/Olimpiyatlar/Olimpiyat Oyunları
+Ö|b|Kişinin eğitim ve iş deneyimini özetleyen belge, CV|Özgeçmiş
+P|b|Gize'deki dev firavun mezarları|Piramit/Piramitler
+R|b|"Yeniden doğuş" anlamına gelen, Leonardo ve Michelangelo'nun dönemi|Rönesans/Renaissance
+S|b|Gize'deki aslan gövdeli, insan başlı dev heykel|Sfenks/Sfinks/Sphinx
+Ş|b|Ölçülü ve kafiyeli dizelerden oluşan edebi tür|Şiir
+T|b|1912'de ilk seferinde buzdağına çarpıp batan gemi|Titanik/Titanic
+U|b|Tanımlanamayan uçan cisim, İngilizce kısaltması|UFO
+Ü|b|Lise sonrası yükseköğretim kurumu|Üniversite
+V|b|M.S. 79'da Pompeii'yi küller altında bırakan yanardağ|Vezüv/Vezüv Yanardağı/Vesuvius
+Y|b|Lav püskürten dağ|Yanardağ/Yanar dağ
+Z|b|Tavlada atılan küp|Zar`],
+tr:['Türkiye','Şehirler, yerler, değerler',`A|b|Türkiye'nin başkenti|Ankara
+B|b|Uludağ'ın ve İskender kebabın şehri|Bursa
+C|b|29 Ekim 1923'te ilan edilen yönetim biçimi|Cumhuriyet
+Ç|b|1915'te "geçilmez" denilen cephenin bulunduğu şehir|Çanakkale
+D|b|Fırat ile birlikte Mezopotamya'yı sulayan, Türkiye'den doğan nehir|Dicle
+E|b|Mimar Sinan'ın Selimiye Camii'nin bulunduğu şehir|Edirne
+F|b|Atatürk Barajı'nın kurulu olduğu nehir|Fırat
+G|b|Baklavası ve fıstığıyla ünlü şehir|Gaziantep/Antep
+H|b|Antakya'nın bağlı olduğu il|Hatay
+I|b|Gül yağı ve halısıyla ünlü Göller Bölgesi ili|Isparta
+İ|b|Türkiye'nin en kalabalık şehri|İstanbul
+J|b|Kırsal bölgelerde güvenliği sağlayan kolluk kuvveti|Jandarma
+K|b|Peri bacalarıyla ünlü bölge|Kapadokya
+L|b|1928 Harf Devrimi'yle kabul edilen alfabenin kökeni|Latin/Latin alfabesi
+M|b|Tamamen Türkiye topraklarında kalan iç deniz|Marmara/Marmara Denizi
+N|b|Kapadokya'nın merkezi sayılan, N ile başlayan il|Nevşehir
+O|b|Fındığıyla ünlü, adı askeri bir kelime olan Karadeniz ili|Ordu
+Ö|b|Fethiye'de yamaç paraşütüyle ünlü lagün plajı|Ölüdeniz
+P|b|Denizli'deki beyaz traverten basamakları|Pamukkale
+R|b|Çayı ve Kaçkar Dağları'yla ünlü il|Rize
+S|b|Mustafa Kemal'in 19 Mayıs 1919'da çıktığı şehir|Samsun
+Ş|b|Göbeklitepe'nin bulunduğu il|Şanlıurfa/Urfa
+T|b|Sümela Manastırı'nın bulunduğu il|Trabzon
+U|b|Bursa'daki kayak merkezi olan dağ|Uludağ
+Ü|b|Nevşehir'e bağlı, kaya otelleriyle ünlü ilçe|Ürgüp
+V|b|Türkiye'nin en büyük gölü|Van/Van Gölü
+Y|b|Türk bayrağında ayın yanındaki simge|Yıldız
+Z|b|Kömür madenleriyle ünlü Batı Karadeniz ili|Zonguldak`],
+tek:['Teknoloji ve Oyun','Bilgisayar, internet, oyunlar',`A|b|Bilgisayarın ana devre kartı, İngilizcesi motherboard|Anakart/Ana kart
+B|b|Kablosuz kulaklıkların kullandığı kısa mesafe bağlantı teknolojisi|Bluetooth/Bluetut
+C|b|Google'ın web tarayıcısı|Chrome/Krom/Google Chrome
+Ç|b|Sitelerin tarayıcıda sakladığı küçük veri dosyaları, İngilizcesi cookie|Çerez/Çerezler
+D|b|Oyuncuların sesli ve yazılı sohbet ettiği, sunucu tabanlı platform|Discord
+E|b|Rekabetçi video oyunlarının profesyonel spor olarak oynanması|E-spor/Espor/Esports/E-sports
+F|b|Oyunlarda saniyede gösterilen kare sayısı, kısaltma|FPS
+G|b|Ekran kartının İngilizce kısaltması|GPU
+H|b|Sistemlere izinsiz sızan bilgisayar korsanı|Hacker/Hekır
+I|i|Donanımın karşıtı, bilgisayar programlarının genel adı|Yazılım/Software
+İ|b|CPU'nun Türkçesi|İşlemci
+J|b|Web sayfalarını etkileşimli yapan popüler programlama dili|JavaScript/Java Script/JS
+K|b|Tuşlarla yazı yazmaya yarayan giriş aygıtı|Klavye
+L|b|Maskotu penguen olan açık kaynak işletim sistemi|Linux
+M|b|Bloklarla dünya inşa edilen, tüm zamanların en çok satan oyunlarından biri|Minecraft
+N|b|Mario ve Zelda'nın yapımcısı Japon şirket|Nintendo
+O|b|ChatGPT'yi geliştiren yapay zekâ şirketi|OpenAI/Open AI
+Ö|b|İşlemcinin sık kullanılan veriyi tuttuğu hızlı bellek, İngilizcesi cache|Önbellek/Ön bellek
+P|b|Sony'nin oyun konsolu|PlayStation/Play Station/PS/PS5
+R|b|Bilgisayarın geçici çalışma belleği, kısaltma|RAM
+S|b|HDD'den çok daha hızlı, yarı iletken depolama birimi|SSD
+Ş|b|Hesaplara girmek için kullanılan gizli karakter dizisi|Şifre/Parola
+T|b|Telefondan büyük, dokunmatik ekranlı taşınabilir cihaz|Tablet
+U|b|Bilgisayara harici cihaz takılan yaygın bağlantı standardı|USB
+Ü|b|Bir siteye hesap açarak katılma durumu|Üyelik/Üye
+V|b|Bilgisayara zarar veren kötü amaçlı program|Virüs/Virus
+Y|b|Google'a ait video paylaşım platformu|YouTube/Youtube
+Z|b|Pandemide yaygınlaşan görüntülü toplantı uygulaması|Zoom`],
+sin:['Sinema ve Diziler','Türk ve yabancı yapımlar',`A|b|James Cameron'ın mavi tenli Na'vi'leri anlatan filmi|Avatar
+B|b|Mumbai merkezli Hint film endüstrisi|Bollywood/Bolivud
+C|b|Bastonu, melon şapkası ve bıyığıyla sessiz sinemanın efsanesi, Şarlo|Chaplin/Charlie Chaplin/Çaplin
+Ç|b|Aras Bulut İynemli'nin Koçovalı Yamaç'ı oynadığı mahalle dizisi|Çukur
+D|b|Harry Potter'da Hogwarts'ın müdürü|Dumbledore/Dambıldor/Dumbıldor
+E|b|Spielberg'in 1982 yapımı, eve dönmek isteyen uzaylı filmi|E.T./ET
+F|b|Yüzüklerin Efendisi'nde Yüzük Taşıyıcısı hobbit|Frodo/Frodo Baggins
+G|b|Russell Crowe'un Roma arenasında dövüştüğü 2000 yapımı film|Gladyatör/Gladiator
+H|b|Alnında şimşek izi olan büyücü çocuk|Harry Potter/Harry/Hari Potır
+I|i|Cem Yılmaz ve Ozan Güven'in vahşi batı komedisi|Yahşi Batı
+İ|b|Şahan Gökbakar'ın kaba saba karakteri Recep'in soyadı|İvedik/Recep İvedik
+J|b|Batman'in baş düşmanı, 2019'da Joaquin Phoenix'e Oscar getiren karakter|Joker
+K|b|Polat Alemdar'ın başrolde olduğu dizi|Kurtlar Vadisi
+L|b|Yüzüklerin Efendisi'nin elf okçusu|Legolas
+M|b|Demir Adam ve Örümcek Adam'ın evreni olan stüdyo|Marvel
+N|b|"Stranger Things"i yayınlayan dijital platform|Netflix
+O|b|Sinemanın en prestijli ödülü, Akademi Ödülü|Oscar/Oskar
+Ö|b|Peter Parker'ın süper kahraman kimliği (Türkçe)|Örümcek Adam/Örümcekadam
+P|b|Yalan söyledikçe burnu uzayan tahta kukla|Pinokyo/Pinokio/Pinocchio
+R|b|Stallone'un canlandırdığı Philadelphialı boksör|Rocky/Roki/Rocky Balboa
+S|b|Darth Vader'ın yer aldığı uzay destanı serisi (İngilizce adı)|Star Wars/Starwars
+Ş|b|Bataklıkta yaşayan yeşil, sevimli dev|Şrek/Shrek
+T|b|Kemal Sunal'ın Tellioğulları ile Seferoğulları arasında kaldığı film|Tosun Paşa/Tosunpaşa
+U|b|Pixar'ın balonlarla uçan evli filmi (orijinal adı, 2 harf)|Up
+Ü|i|Tolkien'in eserinden uyarlanan, Frodo'nun yolculuğunu anlatan üçleme|Yüzüklerin Efendisi
+V|b|Star Wars'un kötü karakteri Darth …|Vader/Darth Vader
+Y|b|Türk sinemasının 1950-80 arası altın çağının adı|Yeşilçam
+Z|b|Kılıcıyla Z harfi çizen maskeli kahraman|Zorro/Zoro`],
+spor:['Futbol ve Spor','Kulüpler, yıldızlar, kurallar',`A|b|Messi'nin milli takımı|Arjantin
+B|b|Pota ve beşer kişilik takımlarla oynanan spor|Basketbol/Basket
+C|b|"CR7" lakaplı Portekizli yıldızın ilk adı|Cristiano/Kristiano/Kristiyano
+Ç|b|Turnuvalarda yarı finalden önceki tur|Çeyrek final/Çeyrek
+D|b|Oklarla hedef tahtasına atış yapılan, 180'in en yüksek seri olduğu oyun|Dart
+E|b|Manchester City'nin Norveçli golcüsü Haaland'ın ilk adı|Erling
+F|b|Dünya futbolunun yönetim örgütü|FIFA
+G|b|2000'de UEFA Kupası'nı kazanan Türk kulübü|Galatasaray/GS/Cimbom
+H|b|Elle oynanan, kalesi olan yedi kişilik takım sporu|Hentbol/Handball
+I|i|Ceza sahasındaki faule verilen, 11 metreden atış|Penaltı/Penalti
+İ|b|Modern futbolun anavatanı sayılan ülke|İngiltere
+J|b|Kimonoyla yapılan Japon kökenli olimpik dövüş sporu|Judo/Cudo
+K|b|Topu elle tutabilen futbolcu|Kaleci
+L|b|Messi'nin ilk adı|Lionel/Leo
+M|b|"Tanrı'nın Eli" golüyle bilinen Arjantinli efsane|Maradona/Diego Maradona
+N|b|"Toprak kortun kralı" İspanyol tenisçi Rafael …|Nadal/Rafael Nadal
+O|b|Pas anında son savunmacının gerisinde kalma ihlali|Ofsayt/Offside
+Ö|i|Euroleague'in son dört takımla oynanan final organizasyonu (Türkçe)|Dörtlü Final/Final Four
+P|b|İngiltere'nin en üst futbol ligi|Premier Lig/Premier League/Premier
+R|b|Santiago Bernabéu'da oynayan İspanyol devi|Real Madrid/Real
+S|b|Formula 1'de 7 kez şampiyon olan Alman pilot Michael …|Schumacher/Şumahır/Şumaher
+Ş|b|Fenerbahçe'nin Kadıköy'deki stadının adı|Şükrü Saracoğlu/Saracoğlu
+T|b|Raket, file ve sarı topla oynanan spor|Tenis
+U|b|Şampiyonlar Ligi'ni düzenleyen Avrupa futbol birliği|UEFA
+Ü|b|Türkiye'nin 2002 Dünya Kupası'nda elde ettiği derece|Üçüncülük/Üçüncü
+V|b|"Filenin Sultanları"nın oynadığı spor|Voleybol
+Y|b|Havuzda yapılan olimpik spor|Yüzme
+Z|b|2006 Dünya Kupası finalinde Materazzi'ye kafa atan Fransız yıldız|Zidane/Zidan/Zinedine Zidane`],
+cog:['Coğrafya','Ülkeler, başkentler, doğa',`A|b|Dünyanın en büyük yağmur ormanının adını aldığı Güney Amerika nehri|Amazon
+B|b|Belçika'nın başkenti|Brüksel/Brussels
+C|b|Başkentiyle aynı adı taşıyan, Afrika'nın en büyük yüzölçümlü ülkesi|Cezayir
+Ç|b|Afrika'nın ortasında, gölüyle aynı adı taşıyan ülke|Çad
+D|b|Nehrin denize döküldüğü yerde oluşan üçgen biçimli alan|Delta
+E|b|Dünyanın en yüksek dağı|Everest
+F|b|Başkenti Helsinki olan ülke|Finlandiya
+G|b|Başkenti Tiflis olan komşumuz|Gürcistan
+H|b|Everest'in bulunduğu sıradağlar|Himalaya/Himalayalar
+I|b|Başkenti Bağdat olan ülke|Irak
+İ|b|Başkenti Reykjavik olan ada ülkesi|İzlanda
+J|b|Usain Bolt'un ülkesi, başkenti Kingston|Jamaika
+K|b|Afrika'nın en yüksek dağı|Kilimanjaro/Kilimancaro
+L|b|Portekiz'in başkenti|Lizbon
+M|b|Lemurlarıyla ünlü, Afrika'nın doğusundaki dev ada|Madagaskar
+N|b|Dünyanın en uzun nehri olarak bilinen Afrika nehri|Nil
+O|b|Avustralya ve Yeni Zelanda'nın bulunduğu kıta bölgesi|Okyanusya
+Ö|b|Başkenti Taşkent olan Orta Asya ülkesi|Özbekistan
+P|b|Dünyanın en büyük okyanusu|Pasifik/Büyük Okyanus
+R|b|Yüzölçümü en büyük ülke|Rusya
+S|b|Dünyanın en büyük sıcak çölü|Sahra/Sahara
+Ş|b|And Dağları boyunca uzanan, upuzun Güney Amerika ülkesi|Şili
+T|b|Antik Kartaca'nın kalıntılarını barındıran Kuzey Afrika ülkesi|Tunus
+U|b|Başkenti Kiev olan ülke|Ukrayna
+Ü|b|Afrika'nın güneyindeki ünlü burun, eski adı Fırtınalar Burnu|Ümit Burnu
+V|b|Dünyanın en yüksek şelalesi Angel'ın bulunduğu ülke|Venezuela
+Y|b|Ege'nin karşı kıyısındaki komşumuz|Yunanistan
+Z|b|Victoria Şelalesi'ni Zambiya ile paylaşan ülke|Zimbabve/Zimbabwe`],
+yemek:['Yemek ve Mutfak','Türk ve dünya mutfağı',`A|b|Yoğurt, su ve tuzla yapılan içecek|Ayran
+B|b|Kat kat yufkalı, şerbetli, fıstıklı tatlı|Baklava
+C|b|Yoğurt, salatalık ve sarımsakla yapılan soğuk meze|Cacık
+Ç|b|Rize'de yetişen, en çok içtiğimiz sıcak içecek|Çay
+D|b|Dikey şişte pişip ince ince kesilen et yemeği|Döner
+E|b|Kırmızı mercimek ve bulgurla yapılan, adını bir gelinden alan çorba|Ezogelin
+F|b|Nohuttan yapılan, kızartılan Orta Doğu köftesi|Falafel
+G|b|Sacda pişen, içine peynir ya da patates konan katlanmış hamur|Gözleme
+H|b|Karadeniz'in en sevilen küçük balığı|Hamsi
+I|b|Kömür ateşinde, telin üstünde pişirme yöntemi|Izgara
+İ|b|Bursa'nın tereyağlı, yoğurtlu, pideli kebabı|İskender/İskender kebap
+J|b|Jelatinle yapılan titrek kıvamlı tatlı|Jöle
+K|b|Ortası yarılıp kıymayla doldurulan patlıcan yemeği|Karnıyarık
+L|b|İnce hamura kıymalı harç sürülüp fırında pişirilen yemek|Lahmacun
+M|b|Kayseri'nin yoğurtlu küçük hamur bohçaları|Mantı
+N|b|Humusun ana malzemesi olan baklagil|Nohut
+O|b|Çırpılmış yumurtanın tavada pişirilmesi|Omlet
+Ö|b|Pekin usulü pişirilen ünlü kümes hayvanı|Ördek
+P|b|Napoli'den dünyaya yayılan domatesli, peynirli yuvarlak hamur|Pizza
+R|b|İrmikle yapılan şerbetli tatlı|Revani
+S|b|Asma ya da lahana yaprağına pirinç harcı sarılarak yapılan yemek|Sarma/Yaprak sarma
+Ş|b|Adana'da kebapla içilen, mor havuçtan yapılan ekşi içecek|Şalgam/Şalgam suyu
+T|b|Yoğurt ve unun kurutulmasıyla yapılan geleneksel çorba|Tarhana
+U|b|Buğdayın öğütülmesiyle elde edilen, ekmeğin ana malzemesi|Un
+Ü|b|Kurusu da yenen, pekmezi yapılan meyve|Üzüm
+V|b|Bir orkide türünden elde edilen tatlı aroması|Vanilya
+Y|b|Börek için ince açılmış hamur|Yufka
+Z|b|Akdeniz mutfağının vazgeçilmez yağı|Zeytinyağı/Zeytin yağı`],
+muzik:['Müzik','Sanatçılar, çalgılar, terimler',`A|b|Aynı anda çalınan üç ya da daha fazla nota|Akor
+B|b|"Gülpembe" ve "Dağlar Dağlar"ın bıyıklı efsanesi|Barış Manço/Barış
+C|b|"Tamirci Çırağı"nı söyleyen Anadolu rock efsanesi|Cem Karaca
+Ç|b|Kemandan büyük, oturarak çalınan yaylı çalgı|Çello/Viyolonsel
+D|b|Düğünlerde zurnayla çalınan büyük vurmalı çalgı|Davul
+E|b|Türkiye'nin 2003'te Sertab Erener'le kazandığı şarkı yarışması|Eurovision/Avrovizyon
+F|b|Yan tutularak üflenen nefesli çalgı|Flüt
+G|b|Altı telli, rock müziğin temel çalgısı|Gitar
+H|b|Ağızla çalınan küçük delikli çalgı, mızıka|Harmonika/Mızıka
+I|i|Tarkan'ın dünyaca ünlenen "öpücüklü" şarkısı|Şımarık
+İ|b|"İmparator" lakaplı "Mavi Mavi"nin sahibi|İbrahim Tatlıses/İbo/Tatlıses
+J|b|"Thriller" albümüyle Pop'un Kralı'nın soyadı|Jackson/Michael Jackson
+K|b|Çeneye dayanarak yayla çalınan dört telli çalgı|Keman
+L|b|"Poker Face" ve "Shallow" şarkılarının Amerikalı yıldızı|Lady Gaga
+M|b|Beş yaşında beste yapan, "Sihirli Flüt"ün bestecisi|Mozart
+N|b|Sesleri kâğıda yazmaya yarayan işaret|Nota
+O|b|Şefin yönettiği büyük çalgı topluluğu|Orkestra
+Ö|i|2008 Eurovision'da "Deli" ile Türkiye'yi temsil eden rock grubu|Mor ve Ötesi
+P|b|88 tuşlu klavyeli çalgı|Piyano
+R|b|Sözlerin ritim üzerine hızla söylendiği müzik türü|Rap/Hip hop
+S|b|"Minik Serçe" lakaplı Türk popunun efsanesi|Sezen Aksu/Sezen
+Ş|b|Orkestrayı bagetle yöneten kişi|Şef/Orkestra şefi
+T|b|Halk müziğinde anonim ya da ozanların söylediği halk şarkısı|Türkü
+U|b|Mızrapla çalınan, armut gövdeli perdesiz çalgı|Ud
+Ü|i|"Müslüm Baba" lakaplı arabesk sanatçının tam adı|Müslüm Gürses
+V|b|"Dört Mevsim"in İtalyan bestecisi|Vivaldi
+Y|b|Keman tellerine sürtülen at kılı çubuk|Yay
+Z|b|Davulla çalınan keskin sesli nefesli halk çalgısı|Zurna`],
+bilim:['Bilim ve Doğa','Hayvanlar, uzay, keşifler',`A|b|Maddenin en küçük yapı taşı|Atom
+B|b|Dünyanın en büyük hayvanını da içeren deniz memelisi grubu|Balina/Mavi balina
+C|b|Oda sıcaklığında sıvı olan tek metal|Cıva/Civa
+Ç|b|Karada en hızlı koşan hayvan|Çita
+D|b|Yaklaşık 66 milyon yıl önce soyu tükenen dev sürüngenler|Dinozor/Dinozorlar
+E|b|E=mc² formülüyle bilinen bilim insanı|Einstein/Aynştayn/Albert Einstein
+F|b|Bitkilerin güneş ışığıyla besin üretmesi|Fotosentez
+G|b|Güneş Sistemi'nin merkezindeki yıldız|Güneş
+H|b|Periyodik tablonun 1 numaralı, evrende en bol bulunan elementi|Hidrojen
+I|b|Işığın bir yılda aldığı yol, astronomik uzaklık birimi|Işık yılı/Işıkyılı
+İ|b|Kozasından ipek elde edilen böcek|İpek böceği/İpekböceği
+J|b|Güneş Sistemi'nin en büyük gezegeni|Jüpiter
+K|b|Bitkilerin fotosentezde havadan aldığı gaz|Karbondioksit/Karbon dioksit/CO2
+L|b|Yanardağdan çıkan erimiş kaya|Lav
+M|b|"Kızıl gezegen"|Mars
+N|b|Elma efsanesiyle anılan, yerçekimi yasasını bulan bilim insanı|Newton/Nivtın/Isaac Newton
+O|b|Havanın yaklaşık %21'ini oluşturan, solunduğumuz gaz|Oksijen
+Ö|b|Sekiz bacaklı, ağ ören canlı|Örümcek
+P|b|Antarktika'da yaşayan uçamayan kuş|Penguen
+R|b|Deprem büyüklüğünü ölçen ölçeğe adını veren sismolog|Richter/Rihter/Rihtır
+S|b|Halkalarıyla ünlü gezegen|Satürn
+Ş|b|Fırtınada bulutlar arasında çakan elektrik ışığı|Şimşek
+T|b|Sıcaklığı ölçen alet|Termometre
+U|b|Yan yatmış ekseniyle dönen buz devi gezegen|Uranüs
+Ü|i|Yılan, kertenkele ve timsahın dahil olduğu hayvan sınıfı|Sürüngen/Sürüngenler
+V|b|Güneş Sistemi'nin en sıcak gezegeni|Venüs
+Y|b|Ses yankısıyla yön bulan, uçabilen tek memeli|Yarasa
+Z|b|Boynu en uzun kara hayvanı|Zürafa`],
+jp:['Japonya','Kültür, yemek, şehirler',`A|b|Japon çizgi filmi ve animasyonu|Anime
+B|b|Saksıda minyatür ağaç yetiştirme sanatı|Bonsai
+C|i|Sahibini yıllarca istasyonda bekleyen sadık Akita köpeği|Hachiko/Haçiko/Hachikō
+Ç|b|"Sado" seremonisiyle hazırlanan içecek|Çay/Yeşil çay/Matcha
+D|b|Cebinden her şeyi çıkaran mavi robot kedi|Doraemon
+E|b|Tokyo'nun eski adı|Edo
+F|b|Japonya'nın en yüksek dağı ve simgesi|Fuji/Fuji Dağı/Fujiyama
+G|b|Japon filmlerinin radyoaktif dev canavarı|Godzilla/Gojira
+H|b|1945'te atom bombası atılan ilk şehir|Hiroşima/Hiroshima
+I|b|Kahramanın başka bir dünyaya düştüğü anime türü|Isekai
+İ|b|Japonya'nın tahttaki hükümdarının unvanı|İmparator/Tenno
+J|b|"Esnek yol" anlamına gelen Japon dövüş sporu|Judo/Cudo
+K|b|Japonların geleneksel uzun giysisi|Kimono
+L|i|Sanrio'nun ağzı olmayan, fiyonklu beyaz kedisi|Hello Kitty
+M|b|Japon çizgi romanı|Manga
+N|b|Siyah giysili, gizlilikle bilinen Japon casus savaşçı|Ninja
+O|b|Kâğıt katlama sanatı|Origami
+Ö|i|Japonya'nın ana ada sayısı (Honşu, Hokkaido, Kyuşu, Şikoku)|Dört/4
+P|b|Pikachu'nun dahil olduğu dünyaca ünlü oyun ve anime serisi|Pokemon/Pokémon
+R|b|Japon erişte çorbası|Ramen
+S|b|Feodal Japonya'nın kılıçlı savaşçı sınıfı|Samuray/Samurai
+Ş|b|Feodal Japonya'da ülkeyi yöneten askeri lider|Şogun/Shogun
+T|b|Japonya'nın başkenti|Tokyo
+U|b|Japonca "lezzetli" anlamına gelen beşinci temel tat|Umami
+Ü|i|Japonya için "Doğan …'in Ülkesi" denir|Güneş
+V|i|Japonca "kawaii" kelimesinin Türkçe karşılığı|Sevimli/Tatlı
+Y|b|Japon para birimi|Yen
+Z|b|Meditasyona dayalı Japon Budizmi akımı|Zen`],
+tarih:['Tarih','Osmanlı, Cumhuriyet, dünya',`A|b|1402'de Osmanlı ile Timur arasında yapılan savaş (bir şehir adıyla)|Ankara Savaşı/Ankara
+B|b|1453'te İstanbul'un fethiyle yıkılan imparatorluk|Bizans/Doğu Roma
+C|b|Moğol İmparatorluğu'nun kurucusu|Cengiz Han/Cengiz
+Ç|b|1514'te Osmanlı ile Safeviler arasında yapılan meydan savaşı|Çaldıran
+D|b|30 Ağustos 1922 Başkomutanlık Meydan Muharebesi'nin yapıldığı yer|Dumlupınar
+E|b|Osman Bey'in babası|Ertuğrul/Ertuğrul Gazi/Ertuğrul Bey
+F|b|İstanbul'u fetheden II. Mehmet'in unvanı|Fatih/Fatih Sultan Mehmet
+G|b|Orhun Yazıtları'nı diken Türk devleti|Göktürk/Göktürkler/Kök Türk
+H|b|Attila'nın hükümdarı olduğu Türk devleti|Hun/Hunlar/Avrupa Hun
+I|i|1402'de Timur'a esir düşen Osmanlı padişahı|Yıldırım Bayezid/Yıldırım Bayezit/Yıldırım
+İ|b|İsmet Paşa'ya soyadını veren, iki kez kazanılan muharebe|İnönü
+J|b|15 Mart'ta suikastle öldürülen Romalı lider (Latince adı)|Julius Caesar/Jül Sezar/Julius Sezar/Julius
+K|b|Osmanlı'nın en uzun süre tahtta kalan padişahının unvanı|Kanuni/Kanuni Sultan Süleyman
+L|b|1923'te imzalanan, yeni Türkiye'yi tanıyan antlaşma|Lozan/Lozan Antlaşması
+M|b|1071'de Anadolu'nun kapılarını Türklere açan savaş|Malazgirt/Malazgirt Savaşı
+N|b|Waterloo'da yenilen Fransız imparator|Napolyon/Napoleon
+O|b|Osmanlı Devleti'nin kurucusu|Osman/Osman Bey/Osman Gazi
+Ö|i|Osmanlı Beyliği'nin kurulduğu kasaba|Söğüt
+P|b|1513'te ünlü dünya haritasını çizen Osmanlı denizcisi|Piri Reis
+R|b|Fatih'in fetihten önce Boğaz'a yaptırdığı hisar|Rumeli Hisarı/Rumelihisarı
+S|b|22 gün 22 gece süren 1921 meydan muharebesi|Sakarya/Sakarya Meydan Muharebesi
+Ş|b|Osman Bey'in manevi danışmanı ve kayınpederi|Şeyh Edebali/Edebali
+T|b|Tahta at hilesiyle düşen antik kent|Truva/Troya/Troia
+U|b|Yerleşik hayata geçen ilk Türk topluluğu|Uygur/Uygurlar
+Ü|i|Kahramanmaraş'ta işgalcilere ilk kurşunu sıkan kahraman|Sütçü İmam
+V|b|Osmanlı'nın 1529 ve 1683'te kuşattığı şehir|Viyana
+Y|b|Mısır seferiyle halifeliği Osmanlı'ya getiren padişah|Yavuz/Yavuz Sultan Selim
+Z|b|30 Ağustos'ta kutlanan bayram|Zafer Bayramı/Zafer`],
+saglik:['Sağlık','Anatomi, hastalıklar, tıp',`A|b|Kalbin sol karıncığından çıkan, vücudun en büyük atardamarı|Aort
+B|b|Kanı süzerek idrar üreten organ|Böbrek/Böbrekler
+C|b|Vücudun en büyük organı|Cilt/Deri
+Ç|b|Aşıyla dünyadan tamamen yok edilen ilk hastalık|Çiçek/Çiçek hastalığı
+D|b|Kan şekerinin sürekli yüksek seyrettiği kronik hastalık|Diyabet/Diabet/Şeker hastalığı
+E|b|Oksijen taşıyan kırmızı kan hücresi|Eritrosit/Eritrositler/Alyuvar
+F|b|Vücudun en uzun kemiği|Femur/Uyluk kemiği
+G|b|Vücudun temel enerji kaynağı olan basit şeker|Glukoz/Glikoz
+H|b|Alyuvarlarda oksijeni bağlayan demirli protein|Hemoglobin
+I|i|Vücudu mikroplara karşı koruyan sistem|Bağışıklık/Bağışıklık sistemi/İmmün sistem
+İ|b|Kan şekerini düşüren, tip 1 diyabette eksik olan hormon|İnsülin
+J|b|Kadın hastalıkları bilim dalı|Jinekoloji
+K|b|Vücudun en büyük iç organı, safra üretir|Karaciğer
+L|b|Enfeksiyonla savaşan beyaz kan hücresi|Lökosit/Lökositler/Akyuvar
+M|b|Genellikle başın bir yanında zonklayan, atak hâlinde gelen baş ağrısı|Migren
+N|b|Kalp atışlarının atardamarlarda hissedilmesi|Nabız
+O|b|Kemik erimesinin tıbbi adı|Osteoporoz
+Ö|b|Dokularda sıvı birikmesiyle oluşan şişlik|Ödem
+P|b|Hem insülin hem sindirim enzimi salgılayan organ|Pankreas
+R|b|X ışınıyla yapılan görüntüleme|Röntgen/Rontgen
+S|b|Kalp ve akciğer seslerini dinlemeye yarayan alet|Stetoskop/Steteskop
+Ş|b|İğneyle ilaç enjekte etmeye yarayan alet|Şırınga/Enjektör
+T|b|Kan basıncının halk arasındaki adı|Tansiyon
+U|b|Ses dalgalarıyla yapılan, gebelikte de kullanılan görüntüleme|Ultrason/Ultrasonografi/USG
+Ü|b|Kaşıntılı kabarıklıklarla seyreden döküntü, kurdeşen|Ürtiker
+V|b|Kanı kalbe geri taşıyan damar|Ven/Toplardamar
+Y|b|Kritik hastaların sürekli izlendiği hastane birimi|Yoğun bakım/YBÜ/Yoğun bakım ünitesi
+Z|b|Akciğer iltihabının halk arasındaki adı, pnömoni|Zatürre/Zatürree/Pnömoni`],
+unlu:['Ünlüler','Sanat, bilim, ekran, sahne',`A|b|"Süperstar" lakaplı Türk pop divası|Ajda Pekkan/Ajda
+B|b|Microsoft'un kurucusu|Bill Gates
+C|b|G.O.R.A. ve A.R.O.G. filmleriyle ünlü komedyen|Cem Yılmaz
+Ç|b|"Medcezir" ve "İçerde" dizilerinin başrol oyuncusu|Çağatay Ulusoy
+D|b|Mona Lisa'nın ressamı Leonardo …|Da Vinci/Davinci
+E|b|Tesla ve SpaceX'in patronu|Elon Musk/Elon
+F|b|Dünyaca ünlü Türk piyanist ve besteci|Fazıl Say
+G|b|Dünya'nın Güneş etrafında döndüğünü savunduğu için yargılanan İtalyan|Galileo/Galileo Galilei/Galilei
+H|b|"Sen Çal Kapımı" dizisinin kadın başrol oyuncusu|Hande Erçel
+I|i|"Aşk-ı Memnu"da Behlül'ü canlandıran oyuncu|Kıvanç Tatlıtuğ/Kıvanç
+İ|b|"Bir Ömür Nasıl Yaşanır" kitabıyla bilinen tarihçi|İlber Ortaylı/İlber
+J|b|Amazon'un kurucusu|Jeff Bezos/Bezos
+K|b|"İnek Şaban" karakteriyle Yeşilçam efsanesi|Kemal Sunal
+L|b|"Titanik"in Jack'i, 2016'da "Diriliş" ile Oscar kazanan oyuncu|Leonardo DiCaprio/Leonardo/DiCaprio
+M|b|Türkiye Cumhuriyeti'nin kurucusu|Mustafa Kemal/Mustafa Kemal Atatürk/Atatürk
+N|b|Eşeğine ters binen fıkra kahramanı|Nasreddin Hoca/Nasrettin Hoca/Nasreddin
+O|b|Nobel Edebiyat Ödülü'nü kazanan ilk Türk yazar|Orhan Pamuk
+Ö|b|"Kaşağı" öyküsünün yazarı|Ömer Seyfettin
+P|b|Kübizmin öncüsü, "Guernica"nın ressamı|Picasso/Pikaso/Pablo Picasso
+R|b|"Umbrella" şarkısının Barbadoslu yıldızı|Rihanna/Rihana
+S|b|"Hamlet" ve "Romeo ve Juliet"in yazarı|Shakespeare/Şekspir
+Ş|b|"Eşkıya" ve "Züğürt Ağa"nın usta oyuncusu|Şener Şen
+T|b|"Megastar" lakaplı pop yıldızı|Tarkan
+U|b|100 metre dünya rekortmeni Jamaikalı atlet|Usain Bolt/Bolt
+Ü|i|"Sanat Güneşi" lakaplı sanatçı|Zeki Müren
+V|b|"Yıldızlı Gece" tablosunun ressamı|Van Gogh/Vincent van Gogh/Vangog
+Y|b|"İnce Memed" romanının yazarı|Yaşar Kemal
+Z|b|Facebook'un kurucusu Mark …|Zuckerberg/Mark Zuckerberg`]
+};
+const CATS={};
+const parse=(txt,name)=>{const qs={};txt.trim().split('\n').forEach(line=>{const[l,t,q,a]=line.split('|');if(!a)return;(qs[l]=qs[l]||[]).push({l,t,q,a:a.split('/'),cat:name})});return qs};
+for(const k in RAW){const[name,desc,txt]=RAW[k];CATS[k]={name,desc,qs:parse(txt,name)}}
+const poolSize=()=>Object.values(CATS).reduce((n,c)=>n+Object.values(c.qs).reduce((m,a)=>m+a.length,0),0);
+const setPool=()=>{const e=$('pool');if(e)e.textContent=`Soru havuzu: ${poolSize().toLocaleString('tr')} soru`};
+let seen={};try{seen=JSON.parse(localStorage.getItem('harf-seen')||'{}')}catch(e){}
+const saveSeen=()=>{try{localStorage.setItem('harf-seen',JSON.stringify(seen))}catch(e){}};
+const pick=(k,l)=>{const arr=CATS[k].qs[l];const key=k+':'+l;let used=seen[key]||[];let free=arr.map((_,i)=>i).filter(i=>!used.includes(i));if(!free.length){used=[];free=arr.map((_,i)=>i)}const i=free[Math.floor(Math.random()*free.length)];seen[key]=[...used,i];return arr[i]};
+const ORDER=['karisik',...Object.keys(RAW)];
+const TIMES=[[150,'2,5 dk'],[240,'4 dk'],[360,'6 dk'],[0,'Süresiz']];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fold=s=>s.toLocaleLowerCase('tr').replace(/[çğıöşüâîûé]/g,c=>({ç:'c',ğ:'g',ı:'i',ö:'o',ş:'s',ü:'u',â:'a',î:'i',û:'u',é:'e'}[c])).replace(/[^a-z0-9]/g,'');
+const lev=(a,b)=>{const d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]===b[j-1]?0:1));p=t}}return d[b.length]};
+const isRight=(inp,ans)=>{const u=fold(inp);if(!u)return false;return ans.some(a=>{const f=fold(a);if(u===f)return true;const tol=f.length>=9?2:f.length>=5?1:0;return tol&&lev(u,f)<=tol})};
+
+let S;let timer=null;
+const fresh=()=>({phase:'setup',cat:'karisik',time:240,qs:{},queue:[],st:{},given:{},left:240,paused:false,last:null});
+
+let needleRot=null;
+function decorate(el){
+  if(el.dataset.deco)return;el.dataset.deco=1;
+  const N=LET.length,B=N*2;let h='<div class="rays"></div><div class="track"></div>';
+  for(let i=0;i<B;i++){const a=-Math.PI/2+(i+.5)*2*Math.PI/B;h+=`<i class="bulb" style="left:${50+48.9*Math.cos(a)}%;top:${50+48.9*Math.sin(a)}%;animation-delay:${(-(B-i)*1.6/B).toFixed(3)}s"></i>`}
+  h+='<svg class="arc" viewBox="0 0 100 100" aria-hidden="true"><circle class="bgc" cx="50" cy="50" r="32.2"/><circle class="fg" cx="50" cy="50" r="32.2" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0"/></svg><div class="needle"><i></i></div>';
+  el.insertAdjacentHTML('afterbegin',h);
+  LET.forEach((l,i)=>{const a=-Math.PI/2+i*2*Math.PI/N;const d=document.createElement('div');d.className='tok';d.dataset.l=l;d.textContent=l;d.style.left=(50+44*Math.cos(a))+'%';d.style.top=(50+44*Math.sin(a))+'%';el.appendChild(d)});
+}
+function buildRing(el,cur,popL){
+  decorate(el);el.classList.toggle('idle',!cur);
+  el.querySelectorAll('.tok').forEach(t=>{const l=t.dataset.l;t.className='tok '+(S.st[l]||'')+(l===cur?' now':'');if(l===popL){void t.offsetWidth;t.classList.add('pop')}});
+  if(cur){let tgt=LET.indexOf(cur)*360/LET.length;if(needleRot===null)needleRot=tgt;else{while(tgt<needleRot)tgt+=360;needleRot=tgt}el.querySelector('.needle').style.transform=`rotate(${needleRot}deg)`}
+  arc();
+}
+function arc(){const f=$('ring').querySelector('.arc .fg');if(!f)return;const r=S.time?S.left/S.time:1;f.style.strokeDashoffset=(100*(1-r)).toFixed(2);f.classList.toggle('mid',S.time&&r<=.5&&S.left>20);f.classList.toggle('low',S.time&&S.left<=20)}
+function renderSetup(){
+  const card=(k,n,d,f)=>`<button type="button" class="cat${f?' feat':''}" data-k="${k}" aria-pressed="${S.cat===k}"><img src="img/${k}.svg" alt="" loading="lazy"><span class="chk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="cap"><b>${esc(n)}</b><small>${esc(d)}</small></span></button>`;
+  $('cats').innerHTML=ORDER.map(k=>k==='karisik'?card('karisik','Karışık','13 kategoriden rastgele sorular',1):card(k,CATS[k].name,CATS[k].desc)).join('');
+  $('selname').textContent=S.cat==='karisik'?'Karışık':CATS[S.cat].name;
+  $('times').innerHTML=TIMES.map(([v,t])=>`<button type="button" class="opt" data-t="${v}" aria-pressed="${S.time===v}">${t}</button>`).join('');
+}
+const fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+function counts(){let c=0,w=0,p=0;for(const l of LET){if(S.st[l]==='c')c++;else if(S.st[l]==='w')w++;else if(S.st[l]==='p')p++}return{c,w,p}}
+function renderGame(){
+  const l=S.queue[0];const q=S.qs[l];
+  const prevL=$('hl').textContent;buildRing($('ring'),l,S.last&&S.last.l);if(prevL!==l){$('hl').classList.remove('in');void $('hl').offsetWidth;$('hl').classList.add('in')}
+  $('hl').textContent=l;$('hr').textContent=q.t==='i'?'içerir':'ile başlar';
+  $('clock').textContent=S.time?fmt(S.left):'∞';$('clock').classList.toggle('low',S.time&&S.left<=20);
+  const k=counts();$('sc').textContent=k.c;$('sw').textContent=k.w;$('sp').textContent=k.p;
+  $('qtag').textContent=q.cat;const ik=Object.keys(CATS).find(k=>CATS[k].name===q.cat)||'karisik';if(!$('qimg').src.endsWith('img/'+ik+'.svg'))$('qimg').src='img/'+ik+'.svg';$('qrule').textContent=q.t==='i'?`İçinde ${l} harfi geçer`:`${l} harfiyle başlar`;
+  $('qtext').textContent=S.paused?'Oyun duraklatıldı. Devam etmek için "Devam" düğmesine bas.':q.q;
+  $('pause').textContent=S.paused?'Devam':'Duraklat';$('ans').disabled=S.paused;
+  const f=S.last;
+  $('fb').innerHTML=!f?'':f.r==='c'?`<div class="fb ok"><span>${esc(f.l)}: Doğru! <b>${esc(f.a)}</b></span></div>`:f.r==='p'?`<div class="fb pas"><span>${esc(f.l)} harfi pas geçildi, sonra tekrar gelecek.</span></div>`:`<div class="fb bad"><span>${esc(f.l)}: Yanlış. Doğrusu <b>${esc(f.a)}</b>${f.g?` (sen: ${esc(f.g)})`:''}</span><button type="button" id="fix">Doğru say</button></div>`;
+}
+function renderEnd(){
+  stopT();buildRing($('ring2'),null);
+  const k=counts();const blank=LET.length-k.c-k.w;
+  const name=S.cat==='karisik'?'Karışık':CATS[S.cat].name;
+  $('rtag').textContent=name;$('rimg').src='img/'+S.cat+'.svg';
+  $('rtitle').textContent=`${k.c} / ${LET.length} doğru`;
+  $('rline').textContent=`${k.w} yanlış, ${blank} boş${S.time?` · kalan süre ${fmt(S.left)}`:''}`;
+  $('rows').innerHTML=LET.map(l=>{const q=S.qs[l];const s=S.st[l];const cls=s==='c'?'st-c':s==='w'?'st-w':'st-b';const g=S.given[l];return `<tr><td class="l">${l}</td><td class="${cls}">${s==='c'||s==='w'?esc(g||'—'):'Boş'}</td><td>${esc(q.a[0])}<br><small style="color:#5b628a">${esc(q.q)}</small></td></tr>`}).join('');
+}
+function show(){
+  $('setup').classList.toggle('hide',S.phase!=='setup');$('game').classList.toggle('hide',S.phase!=='play');$('end').classList.toggle('hide',S.phase!=='end');
+  $('sub').textContent=S.phase==='setup'?'Bir kategori seç, süreyi ayarla, çemberi tamamla.':S.phase==='play'?(S.cat==='karisik'?'Karışık':CATS[S.cat].name)+' turu':'Tur bitti';
+  if(S.phase==='setup')renderSetup();else if(S.phase==='play'){renderGame();startT()}else renderEnd();
+}
+function stopT(){if(timer){clearInterval(timer);timer=null}}
+function startT(){stopT();if(!S.time)return;timer=setInterval(()=>{if(S.phase!=='play'||S.paused)return;S.left--;if(S.left<=0){S.left=0;finish();return}$('clock').textContent=fmt(S.left);$('clock').classList.toggle('low',S.left<=20);arc()},1000)}
+function finish(){S.phase='end';show()}
+function start(){
+  const qs={};const keys=Object.keys(RAW);
+  LET.forEach(l=>{const k=S.cat==='karisik'?keys[Math.floor(Math.random()*keys.length)]:S.cat;qs[l]=pick(k,l)});saveSeen();
+  Object.assign(S,{phase:'play',qs,queue:[...LET],st:{},given:{},left:S.time,paused:false,last:null});show();focusIn();
+}
+function focusIn(){setTimeout(()=>{const i=$('ans');if(i&&!i.disabled&&matchMedia('(hover:hover)').matches)i.focus()},30)}
+function answer(txt){
+  const l=S.queue[0];if(!l||S.paused)return;const q=S.qs[l];
+  if(!txt.trim()||fold(txt)==='pas'){S.queue.push(S.queue.shift());S.st[l]='p';S.last={l,r:'p'}}
+  else{const ok=isRight(txt,q.a);S.st[l]=ok?'c':'w';S.given[l]=txt.trim();S.queue.shift();S.last={l,r:ok?'c':'w',a:q.a[0],g:txt.trim()}}
+  $('ans').value='';
+  if(!S.queue.length){finish();return}
+  renderGame();focusIn();
+}
+document.addEventListener('click',e=>{
+  const c=e.target.closest('.cat');if(c){S.cat=c.dataset.k;renderSetup();return}
+  const t=e.target.closest('.opt');if(t){S.time=+t.dataset.t;renderSetup();return}
+  if(e.target.id==='fix'&&S.last&&S.last.r==='w'){S.st[S.last.l]='c';S.last.r='c';renderGame();focusIn()}
+});
+$('start').onclick=start;
+$('f').addEventListener('submit',e=>{e.preventDefault();answer($('ans').value)});
+$('pas').onclick=()=>answer('');
+$('pause').onclick=()=>{S.paused=!S.paused;renderGame();if(!S.paused)focusIn()};
+$('quit').onclick=finish;
+$('again').onclick=start;
+$('menu').onclick=()=>{S.phase='setup';show()};
+fetch('data/questions.json').then(r=>r.ok?r.json():null).then(j=>{if(j)for(const k in j)if(CATS[k])CATS[k].qs=parse(j[k],CATS[k].name);setPool()}).catch(()=>setPool());
+const boot=d=>{S=Object.assign(fresh(),d&&d.phase?d:{});if(S.phase==='play'&&!S.queue.length)S.phase='setup';show();setPool()};
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

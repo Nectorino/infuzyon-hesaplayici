@@ -1,0 +1,280 @@
+A|b|James Cameron'ın mavi tenli Na'vi'leri anlatan filmi|Avatar
+A|b|Baba'da Michael Corleone'yi canlandıran Scarface'in ABD'li yıldızı|Al Pacino/Pacino
+A|b|Beren Saat ile Kıvanç Tatlıtuğ'un Bihter ile Behlül'ü oynadığı Halit Ziya uyarlaması dizi|Aşk-ı Memnu/Aşkı Memnu
+A|b|Zafer Ergin'in Rıza Baba'yı oynadığı uzun soluklu polisiye dizi|Arka Sokaklar
+A|b|Kuşlar ve Arka Pencere filmlerinin İngiliz gerilim ustası yönetmeni|Alfred Hitchcock/Hitchcock
+A|b|Antalya'da verilen Türkiye'nin en köklü film ödülü|Altın Portakal
+A|b|Cem Yılmaz'ın Arif'inin taş devrine gittiği 2008 filmi|Arog/A.R.O.G
+A|b|Yüzüklerin Efendisi'nde Viggo Mortensen'in canlandırdığı Gondor'un kralı|Aragorn
+A|b|Audrey Tautou'nun Montmartre'da başkalarını mutlu etmeye çalışan garsonu oynadığı 2001 filmi|Amélie/Amelie
+A|b|Türkçesi Yenilmezler olan Marvel kahramanları ekibi|Avengers/The Avengers
+B|b|Mumbai merkezli Hint film endüstrisi|Bollywood/Bolivud
+B|b|Coppola'nın Marlon Brando'lu mafya klasiği The Godfather'ın Türkçe adı|Baba/The Godfather
+B|b|Gotham'ın kara pelerinli koruyucusu Bruce Wayne|Batman/Betmen
+B|b|Erdal Beşikçioğlu'nun huysuz Ankaralı komiseri oynadığı polisiye dizi|Behzat Ç./Behzat Ç/Behzat
+B|b|Kimya öğretmeni Walter White'ın uyuşturucu baronuna dönüşmesini anlatan dizi|Breaking Bad
+B|b|Altın Ayı ödülünü veren Almanya'daki film festivali|Berlin/Berlinale/Berlin Film Festivali
+B|b|Yedinci Mühür'ün İsveçli yönetmeni Ingmar|Bergman/Ingmar Bergman
+B|b|007 numaralı İngiliz gizli ajan James|Bond/James Bond
+B|b|Nuri Bilge Ceylan'ın bozkırda bir cesedi arayan ekibi anlatan 2011 filmi|Bir Zamanlar Anadolu'da/Bir Zamanlar Anadoluda
+B|b|Çağan Irmak'ın Fikret Kuşkan ve Çetin Tekindor'lu 2005 duygusal filmi|Babam ve Oğlum
+C|b|Bastonu melon şapkası ve bıyığıyla sessiz sinemanın efsanesi Şarlo|Chaplin/Charlie Chaplin/Çaplin
+C|b|Humphrey Bogart ile Ingrid Bergman'ın Fas'ta geçen 1942 klasiği|Casablanca/Kazablanka
+C|b|G.O.R.A. ve Hokkabaz'ın komedyen yıldızı|Cem Yılmaz
+C|b|Altın Palmiye'yi veren Fransız film festivali|Cannes/Kan/Cannes Film Festivali
+C|b|Malkoçoğlu ve Kara Murat'ın efsane jönü|Cüneyt Arkın
+C|b|Başlangıç ve Oppenheimer'ın İngiliz yönetmeni|Christopher Nolan/Nolan
+C|b|Mel Gibson'ın İskoç William Wallace'ı oynadığı 1995 filmi (Türkçe adı)|Cesur Yürek/Braveheart
+C|b|Bir filmin oyuncu kadrosu için kullanılan İngilizce kökenli terim|Cast/Kast
+C|b|Pixar'ın Meksika'da Ölüler Günü'nde geçen müzisyen çocuk Miguel'li filmi|Coco/Koko
+C|b|Peaky Blinders'ın Thomas Shelby'si olan İrlandalı oyuncu|Cillian Murphy/Murphy
+Ç|b|Aras Bulut İynemli'nin Koçovalı Yamaç'ı oynadığı mahalle dizisi|Çukur
+Ç|b|Issız Adam ve Babam ve Oğlum'un yönetmeni|Çağan Irmak
+Ç|b|Şener Şen'in minibüsçü Abbas'ı oynadığı 1982 Sinan Çetin komedisi|Çiçek Abbas
+Ç|b|Ahmet Kural ve Murat Cemcir'in düğün müzisyenlerini oynadığı 2011 komedisi|Çalgı Çengi
+Ç|b|Babam ve Oğlum'da dede Hüseyin'i canlandıran usta oyuncu|Çetin Tekindor
+Ç|b|Mustafa Akkad'ın İslam'ın doğuşunu anlatan 1976 filmi|Çağrı/The Message
+Ç|b|Haluk Bilginer'in başrolde olduğu Haluk ile Meltem çiftinin aile komedisi dizisi|Çocuklar Duymasın
+Ç|b|Yılmaz Güney'in Yeşilçam'daki lakabı|Çirkin Kral
+Ç|b|Reşat Nuri'nin Feride'sini anlatan ve Aydan Şener'li 1986 dizisine uyarlanan eser|Çalıkuşu
+Ç|b|Dört işsiz arkadaşın başına gelenleri anlatan 2010'da başlayan komedi film serisi|Çakallarla Dans
+D|b|Harry Potter'da Hogwarts'ın müdürü|Dumbledore/Dambıldor/Dumbıldor
+D|b|Bram Stoker'ın Transilvanyalı vampir kontu|Drakula/Dracula/Kont Drakula
+D|b|Engin Altan Düzyatan'ın Kayı Boyu beyini oynadığı tarihi dizi|Diriliş Ertuğrul/Diriliş
+D|b|Game of Thrones'ta Ejderhaların Annesi|Daenerys/Daenerys Targaryen/Denerys
+D|b|Gündüz adli tıp uzmanı gece seri katil olan Miamili dizi karakteri|Dexter/Dexter Morgan
+D|b|Vizontele'de Siti'yi ve Eyvah Eyvah'ta Firuzan'ı oynayan kadın oyuncu|Demet Akbağ
+D|b|Filmin seslerinin başka bir dilde yeniden seslendirilmesi|Dublaj
+D|b|Denis Villeneuve'ün Arrakis çölünde geçen bilimkurgu uyarlaması|Dune/Dün
+D|b|Titanik'in Jack'i olan ve Diriliş ile Oscar kazanan oyuncu Leonardo|DiCaprio/Leonardo DiCaprio/Dikaprio
+D|b|Winden kasabasında zaman yolculuğunu anlatan Alman Netflix dizisi|Dark
+E|b|Spielberg'in 1982 yapımı eve dönmek isteyen uzaylı filmi|E.T./ET
+E|b|Kenan İmirzalıoğlu'nun intikam peşindeki Ömer'i oynadığı dizi|Ezel
+E|b|Şener Şen'in Baran'ı oynadığı 1996 Yavuz Turgul filmi|Eşkıya
+E|b|Ata Demirer'in klarnetçi Hüseyin'i oynadığı 2010 komedisi|Eyvah Eyvah
+E|b|Televizyon dünyasının en prestijli ödülü|Emmy/Emi
+E|b|Hababam Sınıfı ve Bizim Aile'nin yapımcı-yönetmeni|Ertem Eğilmez
+E|b|Kirli Harry ve Dolar Üçlemesi'nin oyuncusu Clint|Eastwood/Clint Eastwood
+E|b|Karlar Ülkesi'nin buz güçlerine sahip kraliçesi|Elsa
+E|b|La La Land ile Oscar kazanan kadın oyuncu|Emma Stone
+E|b|Cem Yılmaz'ın Yeşilçam'da film çeken yönetmen karakteri ve dizisi|Erşan Kuneri
+F|b|Yüzüklerin Efendisi'nde Yüzük Taşıyıcısı hobbit|Frodo/Frodo Baggins
+F|b|Beren Saat'in tecavüze uğrayan genç kızı oynadığı dizi|Fatmagül'ün Suçu Ne/Fatmagül'ün Suçu Ne?/Fatmagül
+F|b|Tom Hanks'in "Hayat bir kutu çikolata gibidir" dediği 1994 filmi|Forrest Gump/Forest Gump
+F|b|Bir filmin tanıtım amaçlı kısa gösterimi|Fragman/Fragmen
+F|b|Duvara Karşı ile Altın Ayı kazanan Alman-Türk yönetmen|Fatih Akın
+F|b|Ross ile Rachel ve Monica ile Chandler'ın dizisi|Friends/Frends
+F|b|Tatlı Hayat ve 8½ filmlerinin İtalyan yönetmeni|Fellini/Federico Fellini
+F|b|Türkan Şoray ve Hülya Koçyiğit ile "dört yapraklı yonca"yı oluşturan Filiz|Filiz Akın
+F|b|Brad Pitt ve Edward Norton'lı "birinci kuralı" ünlü 1999 filmi|Fight Club/Dövüş Kulübü
+F|b|Coen kardeşlerin karlı Minnesota'da geçen 1996 suç filmi|Fargo
+G|b|Russell Crowe'un Roma arenasında dövüştüğü 2000 yapımı film|Gladyatör/Gladiator
+G|b|Cem Yılmaz'ın halı tüccarı Arif'inin uzaya kaçırıldığı 2004 filmi|G.O.R.A./GORA
+G|b|Westeros'ta Demir Taht mücadelesini anlatan HBO dizisi|Game of Thrones/Taht Oyunları
+G|b|Yüzüklerin Efendisi'nde Ian McKellen'ın oynadığı büyücü|Gandalf
+G|b|"Kıymetlim" diyen yüzük takıntılı yaratık|Gollum/Golum
+G|b|Japon sinemasının dev kertenkele canavarı|Godzilla/Godzila/Gojira
+G|b|Songül Öden'in başrolde olduğu ve Arap dünyasında "Noor" adıyla ünlenen dizi|Gümüş
+G|b|Münir Özkul'un beş kızlı babayı oynadığı Ertem Eğilmez komedisi|Gülen Gözler
+G|b|Sinema biletlerinin satıldığı yer; hasılat için de kullanılır|Gişe
+G|b|Ben Kingsley'e Oscar getiren 1982 biyografik film|Gandhi/Gandi
+H|b|Alnında şimşek izi olan büyücü çocuk|Harry Potter/Harry/Hari Potır
+H|b|Kel Mahmut ve İnek Şaban'ın okul komedisi|Hababam Sınıfı
+H|b|Cem Yılmaz'ın sihirbaz İskender'i oynadığı 2006 filmi|Hokkabaz
+H|b|2019'da Uluslararası Emmy'de en iyi erkek oyuncu seçilen Türk oyuncu|Haluk Bilginer
+H|b|Sinirlenince yeşil deve dönüşen Bruce Banner|Hulk/Halk
+H|b|Lütfi Akad'ın Gelin filminin başrolündeki Yeşilçam yıldızı|Hülya Koçyiğit
+H|b|Bilbo Baggins'in maceralarını anlatan Peter Jackson üçlemesi|Hobbit/The Hobbit
+H|b|ABD film endüstrisinin Los Angeles'taki merkezi|Hollywood/Holivud
+H|b|Kara Şövalye'deki Joker rolüyle ölümünden sonra Oscar alan oyuncu|Heath Ledger/Ledger
+H|b|Star Wars'ta Harrison Ford'un oynadığı kaçakçı pilot|Han Solo/Han
+I|i|Cem Yılmaz ve Ozan Güven'in vahşi batı komedisi|Yahşi Batı
+I|b|Çağan Irmak'ın Cemal Hünal ve Melis Birkan'lı 2008 romantik filmi|Issız Adam
+I|i|Halit Ergenç'in Kanuni Sultan Süleyman'ı oynadığı dizi|Muhteşem Yüzyıl
+I|i|Matthew McConaughey'nin solucan deliğinden geçtiği 2014 Nolan filmi (Türkçe adı)|Yıldızlararası/Interstellar
+I|i|Anthony Hopkins'in Hannibal Lecter'ı oynadığı 1991 filmi (Türkçe adı)|Kuzuların Sessizliği
+I|i|Türkan Şoray ve Kadir İnanır'ın Asya ile İlyas'ı oynadığı Atıf Yılmaz filmi|Selvi Boylum Al Yazmalım
+I|i|Nuri Bilge Ceylan'a 2014'te Altın Palmiye kazandıran film|Kış Uykusu
+I|i|Umut ve Arkadaş filmlerinin yönetmen-oyuncusu olan efsane sinemacı|Yılmaz Güney
+I|i|Pixar'ın kaybolan palyaço balığını arayan babayı anlatan filmi (Türkçe adı)|Kayıp Balık Nemo/Nemo
+I|i|Gülse Birsel'in yazdığı Burhan Altıntop'lu Cihangir dizisi|Avrupa Yakası
+İ|b|Şahan Gökbakar'ın kaba saba karakteri Recep'in soyadı|İvedik/Recep İvedik
+İ|b|Kemal Sunal'ın Hababam Sınıfı'ndaki unutulmaz tembel öğrencisi|İnek Şaban/Şaban
+İ|b|Harrison Ford'un kamçılı arkeolog karakteri|İndiana Jones/Indiana Jones
+İ|b|Şener Şen ile Çiçek Abbas'ta Cafer'i oynayan oyuncu|İlyas Salman
+İ|b|Aras Bulut İynemli ile Çağatay Ulusoy'un iki kardeşi oynadığı polisiye dizi|İçerde
+İ|b|Sergio Leone'nin Clint Eastwood'lu 1966 spagetti western klasiği|İyi Kötü ve Çirkin/İyi Kötü Çirkin
+İ|b|Scorsese'nin De Niro ve Pacino'lu 2019 Netflix filmi (Türkçe adı)|İrlandalı/The Irishman
+İ|b|Türkan Şoray ile Şener Şen'in başrolü paylaştığı 1998 lokanta dizisi|İkinci Bahar
+İ|b|Altın Lale ödüllerini veren ve her nisan düzenlenen festival|İstanbul Film Festivali/İstanbul
+İ|b|Onur Ünlü'nün bir cinayeti araştıran imamı anlatan 2014 polisiye komedisi|İtirazım Var
+J|b|Batman'in baş düşmanı; 2019'da Joaquin Phoenix'e Oscar getiren karakter|Joker
+J|b|Spielberg'in Amity adasındaki köpekbalığını anlatan 1975 filmi (orijinal adı)|Jaws
+J|b|Spielberg'in dinozorların yeniden yaratıldığı 1993 filmi|Jurassic Park/Jurasik Park
+J|b|Karayip Korsanları'nda Johnny Depp'in canlandırdığı kaptan|Jack Sparrow/Sparrow
+J|b|Star Wars'ta Güç'ü kullanan şövalye tarikatı|Jedi
+J|b|Maske ve Truman Show'un lastik suratlı komedyeni|Jim Carrey/Carrey
+J|b|Game of Thrones'ta Kit Harington'ın canlandırdığı Gece Nöbetçisi|Jon Snow
+J|b|Festivalde ödülleri belirleyen kurul|Jüri
+J|b|Pretty Woman ve Erin Brockovich'in yıldızı kadın oyuncu|Julia Roberts
+J|b|Tom'la kovalamaca yaşayan çizgi film faresi|Jerry
+K|b|Polat Alemdar'ın başrolde olduğu dizi|Kurtlar Vadisi
+K|b|Kapıcılar Kralı ve Şabaniye'nin efsane komedyeni|Kemal Sunal
+K|b|Christopher Nolan'ın Heath Ledger'lı 2008 Batman filmi (Türkçe adı)|Kara Şövalye/The Dark Knight
+K|b|Kıvanç Tatlıtuğ ile Buğra Gülsoy'un rakip kardeşleri oynadığı dizi|Kuzey Güney
+K|b|Cinnet ve 2001: Bir Uzay Destanı'nın yönetmeni Stanley|Kubrick/Stanley Kubrick
+K|b|Yedi Samuray'ın Japon yönetmeni Akira|Kurosawa/Akira Kurosawa
+K|b|Çekilen görüntülerin birleştirilmesi işi; montaj|Kurgu/Montaj
+K|b|Başlık parası derdindeki köylü Feyzo'yu anlatan 1978 Atıf Yılmaz komedisi|Kibar Feyzo
+K|b|Empire State binasına tırmanan dev goril|King Kong/Kingkong
+K|b|Uluslararası Emmy kazanan ve Kemal ile Nihan'ın aşkını anlatan dizi|Kara Sevda
+L|b|Yüzüklerin Efendisi'nin elf okçusu|Legolas
+L|b|Erdal Bakkal ve İsmail Abi'nin yer aldığı absürt komedi dizisi|Leyla ile Mecnun/Leyla ve Mecnun
+L|b|Star Wars'un yaratıcısı yönetmen George|Lucas/George Lucas
+L|b|Jean Reno'nun kiralık katili oynadığı Natalie Portman'lı 1994 Luc Besson filmi|Leon/Léon
+L|b|Sinematografı icat eden Fransız kardeşler|Lumière/Lumiere/Lümyer
+L|b|Ryan Gosling'in caz piyanisti Sebastian'ı oynadığı 2016 müzikali|La La Land
+L|b|Uçağı düşen yolcuların gizemli bir adada hayatta kalmasını anlatan dizi|Lost
+L|b|Star Wars'ta Darth Vader'ın Jedi olan oğlu|Luke Skywalker/Luke/Luk
+L|b|Gelin ile Düğün ve Diyet üçlemesinin usta yönetmeni|Lütfi Akad/Ömer Lütfi Akad
+L|b|Angelina Jolie'nin Tomb Raider'daki arkeolog karakteri|Lara Croft/Lara
+M|b|Demir Adam ve Örümcek Adam'ın evreni olan stüdyo|Marvel
+M|b|Keanu Reeves'in Neo'yu oynadığı 1999 bilimkurgu filmi|Matrix/The Matrix/Matriks
+M|b|Hababam Sınıfı'nın Mahmut Hoca'sı olan usta oyuncu|Münir Özkul
+M|b|Walt Disney'in kırmızı şortlu ünlü faresi|Mickey Mouse/Mickey/Miki Maus
+M|b|Yavuz Turgul'un Şener Şen'li ve türkücü olmak isteyen Ali Nazik'li 1987 filmi|Muhsin Bey
+M|b|Taksi Şoförü ve Kızgın Boğa'nın yönetmeni|Martin Scorsese/Scorsese
+M|b|Bazıları Sıcak Sever'in sarışın ikonu|Marilyn Monroe/Monroe
+M|b|Mel Gibson ve sonra Tom Hardy'nin oynadığı kıyamet sonrası yol savaşçısı|Mad Max/Max
+M|b|En çok Oscar adaylığı olan ve Sophie'nin Seçimi'nin yıldızı kadın oyuncu|Meryl Streep
+M|b|Zeki Alasya'nın ayrılmaz komedi ortağı|Metin Akpınar
+N|b|"Stranger Things"i yayınlayan dijital platform|Netflix
+N|b|Ahlat Ağacı ve Kasaba'nın yönetmeni|Nuri Bilge Ceylan
+N|b|Matrix'te Keanu Reeves'in oynadığı "seçilmiş kişi"|Neo
+N|b|C. S. Lewis'in dolabın içinden girilen büyülü ülkesi|Narnia
+N|b|Kurtlar Vadisi'nde Polat Alemdar'ı canlandıran oyuncu|Necati Şaşmaz
+N|b|1922 yapımı Alman dışavurumcu vampir filmi|Nosferatu
+N|b|Siyah Kuğu ile Oscar kazanan kadın oyuncu|Natalie Portman/Portman
+N|b|Adile Naşit ile Münir Özkul'un ayrılan bir çifti oynadığı 1978 Ertem Eğilmez filmi|Neşeli Günler
+N|b|Karamsar atmosferli suç temalı film türü (Fransızca)|Noir/Film Noir/Kara Film
+N|b|Cinnet'te "Here's Johnny!" diye bağıran oyuncu Jack|Nicholson/Jack Nicholson
+O|b|Sinemanın en prestijli ödülü Akademi Ödülü|Oscar/Oskar
+O|b|Yılmaz Erdoğan'ın Asım Noyan çetesini anlatan 2005 filmi|Organize İşler
+O|b|Atom bombasının babasını anlatan 2023 Nolan filmi|Oppenheimer
+O|b|Star Wars'ta Alec Guinness ve Ewan McGregor'ın oynadığı Jedi ustası|Obi-Wan Kenobi/Obi-Wan/Obi Wan
+O|b|Dorothy'nin sarı tuğlalı yolda yürüdüğü 1939 müzikali|Oz Büyücüsü/The Wizard of Oz
+O|b|Yurttaş Kane'in yönetmeni ve başrol oyuncusu|Orson Welles/Welles
+O|b|Woody ile Buzz Lightyear'ın Pixar filmi (Türkçe adı)|Oyuncak Hikayesi/Oyuncak Hikâyesi/Toy Story
+O|b|Park Chan-wook'un 15 yıl hapsedilen adamı anlatan 2003 Kore filmi|Oldboy/Old Boy
+O|b|Transformers'ın Autobot lideri|Optimus Prime/Optimus
+O|b|Alex ve çetesinin şiddetini anlatan 1971 Kubrick filmi (Türkçe adı)|Otomatik Portakal/A Clockwork Orange
+Ö|b|Peter Parker'ın süper kahraman kimliği (Türkçe)|Örümcek Adam/Örümcekadam
+Ö|b|Vizontele'yi Yılmaz Erdoğan'la birlikte yöneten Yahşi Batı'nın yönetmeni|Ömer Faruk Sorak
+Ö|b|Ali Atay'ın yönettiği ve kiralık katil Mermer ailesini anlatan 2018 komedisi|Ölümlü Dünya
+Ö|b|Patlama ve uzay sahnesi gibi görüntüleri yaratmak için kullanılan teknikler|Özel Efekt/Özel Efektler
+Ö|b|Ali Kaptan ve ailesinin 1960'larda başlayan hikâyesini anlatan nostaljik dizi|Öyle Bir Geçer Zaman Ki
+Ö|b|Hamam ve Harem Suare'nin İtalya'da yaşayan Türk yönetmeni Ferzan|Özpetek/Ferzan Özpetek
+Ö|b|Robin Williams'ın edebiyat öğretmeni Keating'i oynadığı 1989 filmi (Türkçe adı)|Ölü Ozanlar Derneği/Dead Poets Society
+Ö|b|Bir Başkadır'da Meryem'i oynayan oyuncu|Öykü Karayel
+Ö|b|Filmin vizyondan önce basına ve davetlilere yapılan gösterimi|Ön Gösterim/Öngösterim
+Ö|b|Kadın dizisinde Bahar'ı oynayan oyuncu|Özge Özpirinçci
+P|b|Yalan söyledikçe burnu uzayan tahta kukla|Pinokyo/Pinokio/Pinocchio
+P|b|Tarantino'nun Travolta ve Uma Thurman'lı 1994 filmi|Pulp Fiction/Ucuz Roman
+P|b|Birminghamlı Shelby ailesinin çete dizisi|Peaky Blinders
+P|b|Lamba logolu animasyon stüdyosu; Toy Story'nin yapımcısı|Pixar/Piksar
+P|b|Star Wars'ta Carrie Fisher'ın oynadığı prenses|Prenses Leia/Leia
+P|b|Hitchcock'un Bates Moteli'nde geçen 1960 filmi (orijinal adı)|Psycho/Sapık
+P|b|Michael Scofield'ın abisini kurtarmak için hapishaneye girdiği dizi|Prison Break
+P|b|Agatha Christie'nin Belçikalı dedektifi Hercule|Poirot/Hercule Poirot/Puaro
+P|b|Sinan Çetin'in sınırla ikiye bölünen köyü anlatan Kemal Sunal'lı 1999 filmi|Propaganda
+P|b|Peter Sellers'ın Müfettiş Clouseau'yu oynadığı seri (Türkçe adı)|Pembe Panter/Pink Panther
+R|b|Stallone'un canlandırdığı Philadelphialı boksör|Rocky/Roki/Rocky Balboa
+R|b|Stallone'un canlandırdığı Vietnam gazisi John|Rambo
+R|b|Paris'te şef olmak isteyen fare Remy'nin Pixar filmi|Ratatouille/Ratatuy
+R|b|Mrs. Doubtfire'ın yıldızı ve Aladdin'in Cin'ini seslendiren komedyen|Robin Williams
+R|b|Scarlett O'Hara'nın hikâyesini anlatan 1939 klasiği|Rüzgar Gibi Geçti/Rüzgâr Gibi Geçti/Gone with the Wind
+R|b|Yönetmenlik işinin Fransızca kökenli adı|Reji
+R|b|Drive'ın sürücüsü ve Barbie'nin Ken'i olan Kanadalı oyuncu|Ryan Gosling/Gosling
+R|b|Taksi Şoförü'nün Travis Bickle'ını oynayan oyuncu|Robert De Niro/De Niro
+R|b|Ezel'de Tuncel Kurtiz'in canlandırdığı karakter|Ramiz Dayı/Ramiz Karaeski/Ramiz
+R|b|Piyanist ile Oscar kazanan Polonya asıllı yönetmen|Roman Polanski/Polanski
+S|b|Darth Vader'ın yer aldığı uzay destanı serisi (İngilizce adı)|Star Wars/Starwars
+S|b|Jaws ve Schindler'in Listesi'nin yönetmeni Steven|Spielberg/Steven Spielberg
+S|b|Metin Erksan'a 1964'te Berlin'de Altın Ayı kazandıran film|Susuz Yaz
+S|b|Homer ve Marge ile Bart'ın Springfield'daki çizgi dizisi|Simpsonlar/The Simpsons/Simpsons
+S|b|Filmin diyalog ve sahnelerini içeren yazılı metin|Senaryo
+S|b|Baker Sokağı 221B'de oturan ünlü dedektif|Sherlock Holmes/Sherlock/Şerlok
+S|b|Bal ile Berlin'de Altın Ayı kazanan Türk yönetmen|Semih Kaplanoğlu
+S|b|James Gandolfini'nin New Jerseyli mafya babasını oynadığı HBO dizisi|Sopranos/The Sopranos
+S|b|Kriptonlu ve gazeteci Clark Kent kimliğindeki kahraman|Superman/Süpermen
+S|b|Borçlu insanların ölümcül çocuk oyunlarında yarıştığı Kore dizisi|Squid Game/Kalamar Oyunu
+Ş|b|Bataklıkta yaşayan yeşil sevimli dev|Şrek/Shrek
+Ş|b|Kabadayı ve Gönül Yarası'nın usta oyuncusu|Şener Şen
+Ş|b|Haluk Bilginer'in Alzheimer hastası Agâh'ı oynadığı dizi|Şahsiyet
+Ş|b|Recep İvedik'i yaratan komedyen|Şahan Gökbakar/Şahan
+Ş|b|Metin Erksan'ın 1974 yapımı Türk Exorcist uyarlaması|Şeytan
+Ş|b|Gargamel'in peşinde olduğu mavi cüceler|Şirinler/Smurfs
+Ş|b|Arabalar filminin kırmızı yarış arabası (Türkçe adı)|Şimşek McQueen/Lightning McQueen/McQueen
+Ş|b|Anne Hathaway'in moda dergisinde asistan olduğu 2006 filmi (Türkçe adı)|Şeytan Marka Giyer/The Devil Wears Prada
+Ş|b|Binbir Gece dizisinde Bergüzar Korel'in oynadığı karakter|Şehrazat/Şehrazad
+Ş|b|Kameranın üzerine konduğu ve raylarda kayan araç|Şaryo/Dolly
+T|b|Kemal Sunal'ın Tellioğulları ile Seferoğulları arasında kaldığı film|Tosun Paşa/Tosunpaşa
+T|b|Yeşilçam'ın "Sultan"ı|Türkan Şoray
+T|b|Jack ile Rose'un batan gemideki aşkını anlatan film|Titanik/Titanic
+T|b|Kill Bill ve Rezervuar Köpekleri'nin yönetmeni Quentin|Tarantino/Quentin Tarantino
+T|b|Er Ryan'ı Kurtarmak ve Yeşil Yol'un yıldız oyuncusu|Tom Hanks
+T|b|Schwarzenegger'in "I'll be back" dediği robot|Terminatör/Terminator
+T|b|Marvel'ın çekiçli Asgardlı kahramanı|Thor/Tor
+T|b|Maden ve Sürü'nün usta oyuncusu|Tarık Akan
+T|b|Makas Eller ve Ölü Gelin'in yönetmeni|Tim Burton/Burton
+T|b|Brad Pitt'in Aşil'i oynadığı 2004 filmi|Truva/Troy
+U|b|Pixar'ın balonlarla uçan evli filmi (orijinal adı 2 harf)|Up
+U|b|Yılmaz Güney'in arabacı Cabbar'ı oynadığı 1970 filmi|Umut
+U|b|2003'te Cannes Büyük Ödülü'nü kazanan Nuri Bilge Ceylan filmi|Uzak
+U|b|Muhsin Bey'de Ali Nazik'i oynayan ve Yazı Tura'yı yöneten oyuncu|Uğur Yücel
+U|b|Kill Bill'de Gelin'i oynayan kadın oyuncu|Uma Thurman
+U|b|Kaptan Kirk ve Spock'un bilimkurgu serisi (Türkçe adı)|Uzay Yolu/Star Trek
+U|b|Tunç Başaran'ın cezaevindeki küçük çocuğu anlatan 1989 filmi|Uçurtmayı Vurmasınlar
+U|b|Emily Brontë'nin Heathcliff'ini anlatan çok kez filme çekilmiş romanı (Türkçe adı)|Uğultulu Tepeler
+U|b|Disney'in Prenses Aurora'lı 1959 masal filmi (Türkçe adı)|Uyuyan Güzel
+U|b|Clint Eastwood'a en iyi film ve yönetmen Oscar'ı getiren 1992 westerni (orijinal adı)|Unforgiven/Affedilmeyen
+Ü|i|Tolkien'in eserinden uyarlanan ve Frodo'nun yolculuğunu anlatan üçleme|Yüzüklerin Efendisi
+Ü|b|Cinleri konu alan Türk korku film serisi|Üç Harfliler
+Ü|i|Ertem Eğilmez'in 1976 yapımı Kemal Sunal'lı tarihi komedisi|Süt Kardeşler
+Ü|i|Demet Akbağ'ın köyün kadın muhtarını oynadığı 2013 komedisi|Hükümet Kadın
+Ü|i|Cüneyt Arkın'ın uzayda dövüştüğü 1982 kült filmi|Dünyayı Kurtaran Adam
+Ü|i|Zeki Ökten'in Tarık Akan'lı 1978 göçebe aile dramı|Sürü
+Ü|i|Ahmet Kural ile Murat Cemcir'in köyde düğün hazırlığını anlatan 2013 komedisi|Düğün Dernek
+Ü|i|Mahsun Kırmızıgül'ün yönettiği 2009 göç dramı|Güneşi Gördüm
+Ü|i|Yavuz Turgul'un Şener Şen'in emekli öğretmen Nazım'ı oynadığı 2005 filmi|Gönül Yarası
+Ü|i|Kemal Sunal'ın klarnetçiyi oynadığı 1988 Zeki Ökten filmi|Düttürü Dünya
+V|b|Star Wars'un kötü karakteri Darth …|Vader/Darth Vader
+V|b|Yılmaz Erdoğan'ın köye ilk televizyonun gelişini anlatan 2001 filmi|Vizontele
+V|b|Harry Potter'ın "adı anılmaması gereken" düşmanı|Voldemort/Lord Voldemort
+V|b|Altın Aslan ödülünü veren İtalyan film festivali|Venedik/Venedik Film Festivali/Venice
+V|b|Bir filmin sinemalarda gösterime girmesi|Vizyon
+V|b|Baba'da Marlon Brando'nun oynadığı mafya lideri|Vito Corleone/Don Corleone/Vito
+V|b|Hitchcock'un James Stewart'lı yükseklik korkusu filmi|Vertigo/Ölüm Korkusu
+V|b|Ragnar Lothbrok'un maceralarını anlatan tarihi dizi|Vikings/Vikingler
+V|b|Eddie Brock'la birleşen Marvel ortakyaşar karakteri|Venom
+V|b|Halit Ergenç'in Cevdet'i oynadığı Kurtuluş Savaşı dizisi|Vatanım Sensin
+Y|b|Türk sinemasının 1950-80 arası altın çağının adı|Yeşilçam
+Y|b|Vizontele ve Organize İşler'in yazar-yönetmeni|Yılmaz Erdoğan
+Y|b|Eşkıya ve Muhsin Bey'in yönetmeni|Yavuz Turgul
+Y|b|Star Wars'un yeşil ve küçük Jedi ustası|Yoda
+Y|b|Ali Rıza Bey ve kızlarını anlatan Reşat Nuri uyarlaması dizi|Yaprak Dökümü
+Y|b|Tom Hanks'in idam koğuşu gardiyanını oynadığı 1999 filmi (Türkçe adı)|Yeşil Yol/The Green Mile
+Y|b|Filmin çekimini yöneten kişi|Yönetmen
+Y|b|Yılmaz Güney'in senaryosunu cezaevinde yazdığı Altın Palmiyeli 1982 filmi|Yol
+Y|b|Bulutları Beklerken ve Pandora'nın Kutusu'nun kadın yönetmeni|Yeşim Ustaoğlu
+Y|b|Godard ve Truffaut'nun öncülük ettiği Fransız sinema akımı|Yeni Dalga/Nouvelle Vague
+Z|b|Kılıcıyla Z harfi çizen maskeli kahraman|Zorro/Zoro
+Z|b|Metin Akpınar'la Devekuşu Kabare'yi kuran komedyen|Zeki Alasya
+Z|b|Ölüp dirilen ve insan eti yiyen korku filmi yaratığı|Zombi/Zombie
+Z|b|Şener Şen'in parası tükenen köy ağasını oynadığı 1985 filmi|Züğürt Ağa
+Z|b|Kemal Sunal'ın fırsatçı politikacıyı oynadığı 1980 Aziz Nesin uyarlaması|Zübük
+Z|b|300 ve Man of Steel'in yönetmeni|Zack Snyder/Snyder
+Z|b|Anthony Quinn'in sirtaki oynadığı 1964 filmi|Zorba/Zorba the Greek
+Z|b|Kameranın görüntüyü yaklaştırıp uzaklaştırması|Zoom/Zum
+Z|b|Tavşan polis Judy Hopps'un Disney filmi|Zootropolis/Zootopia
+Z|b|Geleceğe Dönüş ve Forrest Gump'ın yönetmeni Robert|Zemeckis/Robert Zemeckis

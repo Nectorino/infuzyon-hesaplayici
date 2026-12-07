@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sg-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3cc9b5"/>
+      <stop offset="1" stop-color="#12a594"/>
+    </linearGradient>
+    <linearGradient id="sg-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d8577"/>
+      <stop offset="1" stop-color="#0a5a53"/>
+    </linearGradient>
+    <radialGradient id="sg-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sg-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#9fb0c4"/>
+    </linearGradient>
+    <pattern id="sg-dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.4" fill="#ffffff"/>
+    </pattern>
+    <path id="sg-heart" d="M 200,204 C 150,170 116,142 116,108 C 116,83 135,66 158,66 C 177,66 192,77 200,92 C 208,77 223,66 242,66 C 265,66 284,83 284,108 C 284,142 250,170 200,204 Z"/>
+    <clipPath id="sg-heart-clip">
+      <use xlink:href="#sg-heart"/>
+    </clipPath>
+    <path id="sg-plus" d="M 164,22 H 236 Q 244,22 244,30 V 84 H 298 Q 306,84 306,92 V 156 Q 306,164 298,164 H 244 V 218 Q 244,226 236,226 H 164 Q 156,226 156,218 V 164 H 102 Q 94,164 94,156 V 92 Q 94,84 102,84 H 156 V 30 Q 156,22 164,22 Z"/>
+    <g id="sg-cap">
+      <rect x="-17" y="-6.5" width="34" height="13" rx="6.5" fill="#ffffff"/>
+      <path d="M 0,-6.5 H 10.5 A 6.5,6.5 0 0 1 10.5,6.5 H 0 Z" fill="#e63946"/>
+      <path d="M 0,2 H 17 A 6.5,6.5 0 0 1 10.5,6.5 H 0 Z" fill="#b8222f"/>
+      <path d="M -17,0 A 6.5,6.5 0 0 1 -10.5,-6.5 H 0 V 2 H -17 Z" fill="#ffffff"/>
+      <path d="M -17,2 A 6.5,6.5 0 0 0 -10.5,6.5 H 0 V 2 Z" fill="#cfe3e0"/>
+      <rect x="-12" y="-4" width="18" height="2" rx="1" fill="#ffffff" opacity="0.7"/>
+    </g>
+    <g id="sg-tab">
+      <circle r="9" fill="#ffffff"/>
+      <path d="M 9,0 A 9,9 0 0 1 -6.4,6.4 A 9,9 0 0 0 6.4,-6.4 A 9,9 0 0 1 9,0 Z" fill="#cfe3e0"/>
+      <rect x="-6" y="-0.9" width="12" height="1.8" rx="0.9" fill="#9cc7c0" transform="rotate(-35)"/>
+    </g>
+    <path id="sg-x" d="M -2,-6 H 2 V -2 H 6 V 2 H 2 V 6 H -2 V 2 H -6 V -2 H -2 Z"/>
+  </defs>
+
+  <!-- background -->
+  <rect width="400" height="300" fill="url(#sg-bg)"/>
+  <rect width="400" height="210" fill="url(#sg-dots)" opacity="0.1"/>
+  <circle cx="200" cy="120" r="150" fill="url(#sg-glow)"/>
+
+  <!-- tiny repeating crosses -->
+  <g fill="#ffffff" opacity="0.35">
+    <use xlink:href="#sg-x" x="40" y="34"/>
+    <use xlink:href="#sg-x" x="352" y="40"/>
+    <use xlink:href="#sg-x" x="70" y="160" transform="scale(1)"/>
+    <use xlink:href="#sg-x" x="336" y="120"/>
+    <use xlink:href="#sg-x" x="372" y="176"/>
+    <use xlink:href="#sg-x" x="24" y="102"/>
+  </g>
+
+  <!-- medical cross -->
+  <use xlink:href="#sg-plus" fill="#0c8c7e" transform="translate(8,8)"/>
+  <use xlink:href="#sg-plus" fill="#e9fbf8"/>
+  <path d="M 156,84 V 30 Q 156,22 164,22 H 236 M 94,156 V 92 Q 94,84 102,84 H 156" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 244,84 H 298 Q 306,84 306,92 V 156 Q 306,164 298,164 H 244 V 218 Q 244,226 236,226 H 164" fill="none" stroke="#bfe6e0" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- floor -->
+  <rect x="0" y="206" width="400" height="94" fill="url(#sg-floor)"/>
+  <rect x="0" y="206" width="400" height="3" fill="#2bb5a3"/>
+
+  <!-- ECG pulse line -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 0,128 H 30 L 38,118 L 46,128 H 52 L 58,92 L 66,160 L 72,128 H 94" stroke="#0c7b6f" stroke-width="5" transform="translate(2,3)"/>
+    <path d="M 0,128 H 30 L 38,118 L 46,128 H 52 L 58,92 L 66,160 L 72,128 H 94" stroke="#ffffff" stroke-width="4"/>
+    <path d="M 306,128 H 322 L 330,116 L 338,128 H 344 L 351,86 L 359,166 L 366,128 H 400" stroke="#0c7b6f" stroke-width="5" transform="translate(2,3)"/>
+    <path d="M 306,128 H 322 L 330,116 L 338,128 H 344 L 351,86 L 359,166 L 366,128 H 400" stroke="#ffffff" stroke-width="4"/>
+  </g>
+  <circle cx="400" cy="128" r="5" fill="#ffffff"/>
+
+  <!-- ground shadow -->
+  <ellipse cx="206" cy="214" rx="82" ry="8" fill="#063f3a" opacity="0.45"/>
+
+  <!-- heart -->
+  <use xlink:href="#sg-heart" fill="#b8222f"/>
+  <g clip-path="url(#sg-heart-clip)">
+    <use xlink:href="#sg-heart" fill="#e63946" transform="translate(-9,-10) translate(200,120) scale(0.98) translate(-200,-120)"/>
+    <path d="M 120,100 C 122,80 138,70 156,70" fill="none" stroke="#f47c85" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="152" cy="94" rx="15" ry="9" fill="#ffffff" opacity="0.55" transform="rotate(-35 152 94)"/>
+  <circle cx="171" cy="80" r="3.5" fill="#ffffff" opacity="0.7"/>
+  <path d="M 236,82 C 250,80 262,88 266,100" fill="none" stroke="#f47c85" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- stethoscope: tube -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 112,96 C 86,140 100,206 170,214 C 232,221 296,212 312,188" stroke="#14183a" stroke-width="8"/>
+    <path d="M 112,96 C 86,140 100,206 170,214 C 232,221 296,212 312,188" stroke="#2f3d72" stroke-width="5"/>
+    <path d="M 104,120 C 96,150 106,196 160,208" stroke="#5a6aa6" stroke-width="1.6"/>
+  </g>
+  <!-- binaurals -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 86,38 C 82,64 98,84 112,96" stroke="#7d8ea4" stroke-width="5"/>
+    <path d="M 138,28 C 140,56 126,82 112,96" stroke="#7d8ea4" stroke-width="5"/>
+    <path d="M 86,38 C 82,64 98,84 112,96" stroke="url(#sg-metal)" stroke-width="3"/>
+    <path d="M 138,28 C 140,56 126,82 112,96" stroke="url(#sg-metal)" stroke-width="3"/>
+  </g>
+  <ellipse cx="86" cy="34" rx="6" ry="7.5" fill="#14183a"/>
+  <ellipse cx="84.5" cy="32" rx="2" ry="2.5" fill="#4a5890"/>
+  <ellipse cx="139" cy="24" rx="6" ry="7.5" fill="#14183a"/>
+  <ellipse cx="137.5" cy="22" rx="2" ry="2.5" fill="#4a5890"/>
+  <circle cx="112" cy="97" r="6" fill="#14183a"/>
+  <circle cx="110.5" cy="95.5" r="2.5" fill="#d9e2ec"/>
+  <!-- chest piece -->
+  <rect x="306" y="166" width="10" height="20" rx="3" fill="#8597ad" transform="rotate(20 311 176)"/>
+  <circle cx="320" cy="160" r="21" fill="#14183a"/>
+  <circle cx="318" cy="158" r="19" fill="#8597ad"/>
+  <circle cx="316" cy="156" r="17" fill="url(#sg-metal)"/>
+  <circle cx="318" cy="158" r="11" fill="#c4d0dd"/>
+  <circle cx="318" cy="158" r="11" fill="none" stroke="#7d8ea4" stroke-width="1.5"/>
+  <path d="M 304,150 A 14,14 0 0 1 314,143" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- pills -->
+  <use xlink:href="#sg-cap" transform="translate(64,190) rotate(-28)"/>
+  <use xlink:href="#sg-cap" transform="translate(354,214) rotate(18) scale(0.9)"/>
+  <use xlink:href="#sg-cap" transform="translate(304,62) rotate(40) scale(0.85)"/>
+  <use xlink:href="#sg-tab" transform="translate(40,222)"/>
+  <use xlink:href="#sg-tab" transform="translate(372,240) scale(0.8)"/>
+  <use xlink:href="#sg-tab" transform="translate(338,90) scale(0.7)"/>
+  <ellipse cx="66" cy="203" rx="16" ry="2.5" fill="#063f3a" opacity="0.3"/>
+  <ellipse cx="40" cy="232" rx="10" ry="2" fill="#063f3a" opacity="0.3"/>
+</svg>

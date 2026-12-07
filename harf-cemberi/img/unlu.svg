@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="un-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a1330"/>
+      <stop offset="1" stop-color="#3a0918"/>
+    </linearGradient>
+    <linearGradient id="un-fold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14183a" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#14183a" stop-opacity="0.35"/>
+    </linearGradient>
+    <pattern id="un-folds" width="22" height="300" patternUnits="userSpaceOnUse">
+      <rect width="22" height="300" fill="url(#un-fold)"/>
+    </pattern>
+    <linearGradient id="un-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b0a19"/>
+      <stop offset="1" stop-color="#1a0509"/>
+    </linearGradient>
+    <linearGradient id="un-beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6dc" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff6dc" stop-opacity="0.06"/>
+    </linearGradient>
+    <radialGradient id="un-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff3cf" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#fff3cf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="un-flash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="0.35" stop-color="#fff2c4" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#fff2c4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="un-chrome" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#c9ccd8"/>
+      <stop offset="1" stop-color="#6c6f86"/>
+    </linearGradient>
+    <linearGradient id="un-curtain" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8c1838"/>
+      <stop offset="1" stop-color="#5a0c22"/>
+    </linearGradient>
+    <path id="un-spark" d="M 0,-8 C 1,-2 2,-1 8,0 C 2,1 1,2 0,8 C -1,2 -2,1 -8,0 C -2,-1 -1,-2 0,-8 Z"/>
+    <g id="un-burst">
+      <circle r="24" fill="url(#un-flash)"/>
+      <g stroke="#ffffff" stroke-linecap="round" stroke-width="2" opacity="0.85">
+        <line x1="0" y1="-20" x2="0" y2="-9"/>
+        <line x1="0" y1="20" x2="0" y2="9"/>
+        <line x1="-20" y1="0" x2="-9" y2="0"/>
+        <line x1="20" y1="0" x2="9" y2="0"/>
+        <line x1="-12" y1="-12" x2="-6" y2="-6" stroke-width="1.5"/>
+        <line x1="12" y1="12" x2="6" y2="6" stroke-width="1.5"/>
+        <line x1="12" y1="-12" x2="6" y2="-6" stroke-width="1.5"/>
+        <line x1="-12" y1="12" x2="-6" y2="6" stroke-width="1.5"/>
+      </g>
+      <circle r="4.5" fill="#ffffff"/>
+    </g>
+    <path id="un-scallop" d="M 0,0 H 40 V 22 Q 20,38 0,22 Z"/>
+  </defs>
+
+  <!-- back wall curtain -->
+  <rect width="400" height="300" fill="url(#un-bg)"/>
+  <rect width="400" height="206" fill="url(#un-folds)"/>
+
+  <!-- spotlight beams -->
+  <path d="M 84,16 L 112,16 L 266,212 L 132,212 Z" fill="url(#un-beam)"/>
+  <path d="M 288,16 L 316,16 L 268,212 L 134,212 Z" fill="url(#un-beam)"/>
+
+  <!-- stage floor -->
+  <rect x="0" y="204" width="400" height="96" fill="url(#un-floor)"/>
+  <g stroke="#14183a" stroke-width="1.2" opacity="0.55">
+    <line x1="200" y1="204" x2="200" y2="300"/>
+    <line x1="170" y1="204" x2="110" y2="300"/>
+    <line x1="140" y1="204" x2="20" y2="300"/>
+    <line x1="110" y1="204" x2="-70" y2="300"/>
+    <line x1="230" y1="204" x2="290" y2="300"/>
+    <line x1="260" y1="204" x2="380" y2="300"/>
+    <line x1="290" y1="204" x2="470" y2="300"/>
+  </g>
+  <rect x="0" y="204" width="400" height="4" fill="#f5b301" opacity="0.85"/>
+  <rect x="0" y="208" width="400" height="3" fill="#14183a" opacity="0.5"/>
+  <ellipse cx="200" cy="218" rx="120" ry="16" fill="url(#un-pool)"/>
+
+  <!-- side curtains -->
+  <path d="M 0,0 H 64 C 54,70 40,140 46,206 H 0 Z" fill="url(#un-curtain)"/>
+  <path d="M 0,0 H 64 C 54,70 40,140 46,206 H 0 Z" fill="url(#un-folds)" opacity="0.9"/>
+  <path d="M 64,0 C 54,70 40,140 46,206" fill="none" stroke="#c23a5c" stroke-width="2"/>
+  <path d="M 400,0 H 336 C 346,70 360,140 354,206 H 400 Z" fill="#4c0a1d"/>
+  <path d="M 400,0 H 336 C 346,70 360,140 354,206 H 400 Z" fill="url(#un-folds)" opacity="0.9"/>
+  <path d="M 336,0 C 346,70 360,140 354,206" fill="none" stroke="#8c1838" stroke-width="2"/>
+
+  <!-- spot lamps -->
+  <g>
+    <rect x="80" y="2" width="36" height="20" rx="4" fill="#14183a" transform="rotate(-18 98 12)"/>
+    <ellipse cx="102" cy="21" rx="15" ry="5" fill="#fff8e0" transform="rotate(-18 102 21)"/>
+    <rect x="284" y="2" width="36" height="20" rx="4" fill="#14183a" transform="rotate(18 302 12)"/>
+    <ellipse cx="298" cy="21" rx="15" ry="5" fill="#fff8e0" transform="rotate(18 298 21)"/>
+  </g>
+
+  <!-- valance -->
+  <g fill="#7a1430">
+    <use xlink:href="#un-scallop" x="0"/><use xlink:href="#un-scallop" x="40"/>
+    <use xlink:href="#un-scallop" x="80"/><use xlink:href="#un-scallop" x="120"/>
+    <use xlink:href="#un-scallop" x="160"/><use xlink:href="#un-scallop" x="200"/>
+    <use xlink:href="#un-scallop" x="240"/><use xlink:href="#un-scallop" x="280"/>
+    <use xlink:href="#un-scallop" x="320"/><use xlink:href="#un-scallop" x="360"/>
+  </g>
+  <g fill="none" stroke="#f5b301" stroke-width="2.5">
+    <path d="M 0,22 Q 20,38 40,22 Q 60,38 80,22 Q 100,38 120,22 Q 140,38 160,22 Q 180,38 200,22 Q 220,38 240,22 Q 260,38 280,22 Q 300,38 320,22 Q 340,38 360,22 Q 380,38 400,22"/>
+  </g>
+  <rect x="0" y="0" width="400" height="8" fill="#4c0a1d"/>
+  <rect x="0" y="8" width="400" height="2" fill="#f5b301"/>
+
+  <!-- microphone stand -->
+  <ellipse cx="200" cy="216" rx="36" ry="5" fill="#14183a" opacity="0.6"/>
+  <path d="M 200,196 L 172,216 M 200,196 L 228,216 M 200,196 L 200,218" stroke="#14183a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 200,196 L 173,215 M 200,196 L 227,215" stroke="#9a9db3" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="196" y="110" width="8" height="88" fill="url(#un-chrome)"/>
+  <rect x="194" y="150" width="12" height="7" rx="2" fill="#f5b301"/>
+  <rect x="194" y="150" width="12" height="2" fill="#ffd970"/>
+  <!-- yoke -->
+  <path d="M 178,84 C 178,112 222,112 222,84" fill="none" stroke="#14183a" stroke-width="7"/>
+  <path d="M 178,84 C 178,112 222,112 222,84" fill="none" stroke="url(#un-chrome)" stroke-width="4"/>
+  <circle cx="179" cy="84" r="4.5" fill="#f5b301"/>
+  <circle cx="221" cy="84" r="4.5" fill="#c48a00"/>
+  <!-- capsule -->
+  <rect x="181" y="42" width="38" height="66" rx="19" fill="#14183a"/>
+  <rect x="183" y="44" width="34" height="62" rx="17" fill="url(#un-chrome)"/>
+  <g fill="#3e4160" opacity="0.8">
+    <rect x="188" y="54" width="24" height="2.4" rx="1.2"/>
+    <rect x="186" y="60" width="28" height="2.4" rx="1.2"/>
+    <rect x="186" y="66" width="28" height="2.4" rx="1.2"/>
+    <rect x="186" y="72" width="28" height="2.4" rx="1.2"/>
+    <rect x="186" y="78" width="28" height="2.4" rx="1.2"/>
+    <rect x="186" y="84" width="28" height="2.4" rx="1.2"/>
+    <rect x="186" y="90" width="28" height="2.4" rx="1.2"/>
+    <rect x="188" y="96" width="24" height="2.4" rx="1.2"/>
+  </g>
+  <rect x="182" y="74" width="36" height="5" fill="#f5b301"/>
+  <rect x="182" y="77" width="36" height="2" fill="#c48a00"/>
+  <path d="M 188,52 C 189,47 193,45 197,45" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- walk-of-fame star tile -->
+  <g transform="translate(200,252)">
+    <path d="M -96,-26 H 96 L 112,26 H -112 Z" fill="#2a0a14"/>
+    <path d="M -96,-26 H 96 L 112,26 H -112 Z" fill="none" stroke="#14183a" stroke-width="2"/>
+    <path d="M -86,-21 H 86 L 99,21 H -99 Z" fill="none" stroke="#f5b301" stroke-width="1.5" opacity="0.6"/>
+    <g transform="scale(1.45,0.48)">
+      <!-- star: light/dark facets, light from top-left -->
+      <path d="M 0,-44 L 12.9,-17.8 L 0,0 Z" fill="#c48a00"/>
+      <path d="M 0,-44 L -12.9,-17.8 L 0,0 Z" fill="#ffd34d"/>
+      <path d="M 41.8,-13.6 L 20.9,6.8 L 0,0 Z" fill="#c48a00"/>
+      <path d="M 41.8,-13.6 L 12.9,-17.8 L 0,0 Z" fill="#f5b301"/>
+      <path d="M 25.9,35.6 L 0,22 L 0,0 Z" fill="#9c6c00"/>
+      <path d="M 25.9,35.6 L 20.9,6.8 L 0,0 Z" fill="#c48a00"/>
+      <path d="M -25.9,35.6 L -20.9,6.8 L 0,0 Z" fill="#f5b301"/>
+      <path d="M -25.9,35.6 L 0,22 L 0,0 Z" fill="#c48a00"/>
+      <path d="M -41.8,-13.6 L -12.9,-17.8 L 0,0 Z" fill="#ffd34d"/>
+      <path d="M -41.8,-13.6 L -20.9,6.8 L 0,0 Z" fill="#f5b301"/>
+    </g>
+  </g>
+
+  <!-- flash bursts -->
+  <use xlink:href="#un-burst" transform="translate(96,150)"/>
+  <use xlink:href="#un-burst" transform="translate(318,112) scale(1.2)"/>
+  <use xlink:href="#un-burst" transform="translate(34,226) scale(0.8)"/>
+  <use xlink:href="#un-burst" transform="translate(372,186) scale(0.9)"/>
+
+  <!-- sparkles -->
+  <g fill="#f5b301">
+    <use xlink:href="#un-spark" transform="translate(150,56)"/>
+    <use xlink:href="#un-spark" transform="translate(256,62) scale(1.3)"/>
+    <use xlink:href="#un-spark" transform="translate(130,118) scale(0.7)"/>
+    <use xlink:href="#un-spark" transform="translate(274,140) scale(0.9)"/>
+    <use xlink:href="#un-spark" transform="translate(78,70) scale(0.8)"/>
+    <use xlink:href="#un-spark" transform="translate(330,64) scale(0.7)"/>
+  </g>
+  <g fill="#ffffff">
+    <use xlink:href="#un-spark" transform="translate(236,100) scale(0.7)"/>
+    <use xlink:href="#un-spark" transform="translate(160,170) scale(0.6)"/>
+    <use xlink:href="#un-spark" transform="translate(240,182) scale(0.5)"/>
+    <use xlink:href="#un-spark" transform="translate(118,40) scale(0.5)"/>
+    <use xlink:href="#un-spark" transform="translate(296,38) scale(0.55)"/>
+  </g>
+</svg>
